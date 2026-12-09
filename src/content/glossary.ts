@@ -37,8 +37,26 @@ export const glossary: GlossaryEntry[] = [
     term: { zh: '对称加密', en: 'symmetric encryption' },
     alias: { zh: '共享密钥加密', en: 'shared-key encryption' },
     definition: {
-      zh: '加密和解密使用同一把密钥，速度快，适合处理大量数据。AES 与 ChaCha20 是今天的常用算法。',
-      en: 'One key both locks and unlocks. Fast, and the right tool for bulk data; AES and ChaCha20 are the common choices.',
+      zh: '加密和解密使用同一把密钥，速度快，适合处理大量数据。AES 与 ChaCha20 是今天的常用算法；它们和「位移」这类教具的共同点只有「共用一把钥匙」。',
+      en: 'One key both locks and unlocks. Fast, and the right tool for bulk data; AES and ChaCha20 are the common choices, and the only thing they share with letter-shifting toys is the single key.',
+    },
+  },
+  {
+    id: 'key-space',
+    term: { zh: '钥匙空间', en: 'key space' },
+    alias: { zh: '密钥空间', en: 'keyspace' },
+    definition: {
+      zh: '一种密码所有可能钥匙的集合。凯撒位移只有 25 把钥匙，AES-256 有 2²⁵⁶ 把。空间越大，穷举越不可行，安全强度就越高。',
+      en: 'The set of all keys a cipher accepts. A Caesar cipher has 25, AES-256 has 2²⁵⁶. The larger the space, the less feasible brute force becomes — that is where security strength comes from.',
+    },
+  },
+  {
+    id: 'caesar-cipher',
+    term: { zh: '凯撒位移', en: 'Caesar cipher' },
+    alias: { zh: '凯撒密码', en: 'shift cipher' },
+    definition: {
+      zh: '把每个字母按固定位数平移的替换密码，只有 25 把钥匙。今天毫无安全性，本站只用它演示「钥匙、变换、穷举」三个零件。',
+      en: 'A substitution cipher that shifts every letter by a fixed amount, with only 25 keys. It has no security today; this site uses it purely to show how key, transformation and brute force fit together.',
     },
   },
   {

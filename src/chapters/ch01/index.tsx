@@ -1,19 +1,21 @@
 import { useMemo, useState } from 'react';
 import { useLocale } from '../../i18n';
 import { useDemoPlayback } from '../../lib/demo';
+import {
+  CAESAR_KEYS,
+  CAESAR_KEY_COUNT,
+  caesarDecrypt,
+  caesarShift,
+  countLetters,
+} from '../../lib/caesar';
 import { StepControls } from '../../components/ui/StepControls';
 import { RangeControl } from '../../components/ui/RangeControl';
 import { StatusPill } from '../../components/ui/StatusPill';
 import { Button } from '../../components/ui/Button';
 import { cn } from '../../lib/cn';
 
-/** Printable ASCII is 95 code points, from 32 (space) to 126 (~). */
-const PRINTABLE_START = 32;
-const PRINTABLE_COUNT = 95;
 const MAX_LENGTH = 40;
-const DEFAULT_TEXT = '明天下午三点，老地方';
-const ASCII_SAMPLE = 'Meet me at the old place, 3pm.';
-const SHIFT_CANDIDATES = Array.from({ length: 25 }, (_, i) => i + 1);
+const DEFAULT_TEXT = 'meet me at the old place at 3pm';
 
 type Display = 'idle' | 'cipher' | 'plain';
 type Channel = 'secure' | 'tapped';
@@ -39,32 +41,32 @@ const STEPS = [
     id: 'key',
     label: { zh: '共享密钥', en: 'Shared key' },
     detail: {
-      zh: '加密和解密用同一个数：1 到 25 的位移量。问题是，这个数怎么让对方也拿到？',
-      en: 'The same number locks and unlocks: a shift from 1 to 25. The trouble is getting it to the other side.',
+      zh: '字母表有 26 个字母，位移 0 和 26 都等于没动，所以真正不同的钥匙只有 1 到 25 这 25 把。加密和解密用同一把。',
+      en: 'The alphabet has 26 letters, and shifts 0 and 26 leave the text unchanged, so only 25 distinct keys exist: 1 through 25. The same key locks and unlocks.',
     },
   },
   {
     id: 'encrypt',
     label: { zh: '加密', en: 'Encrypt' },
     detail: {
-      zh: '每个可打印字符的码位加上钥匙，在 95 个可打印 ASCII 里折回：(码位 − 32 + 位移) mod 95 + 32。',
-      en: 'Add the key to each code, wrapping inside the 95 printable ASCII slots: (code − 32 + shift) mod 95 + 32.',
+      zh: '每个字母往后挪 k 位，越过 Z 就绕回 A；大小写保留，空格、数字、标点不动。这就是凯撒位移的全部规则。',
+      en: 'Move every letter k places forward, wrapping from Z back to A. Case is preserved; spaces, digits and punctuation stay put. That is the entire Caesar rule.',
     },
   },
   {
     id: 'ciphertext',
     label: { zh: '密文', en: 'Ciphertext' },
     detail: {
-      zh: '密文看起来像乱码，可它只是同一段文字被整体挪动。拿着钥匙的人一秒钟就能还原。',
-      en: 'The output looks like noise, yet it is the same text nudged along. Whoever holds the key restores it in a second.',
+      zh: '密文看起来像乱码，其实只是每个字母被整体挪了相同距离。拿着钥匙的人一秒钟就能还原。',
+      en: 'The output looks like noise, but every letter was nudged by the same distance. Whoever holds the key restores it in a second.',
     },
   },
   {
     id: 'channel',
     label: { zh: '信道', en: 'The wire' },
     detail: {
-      zh: '切到「被窃听」：Eve 抄走密文，也拿到了钥匙。位移只有 25 种可能，她挨个试一遍用不了一秒。',
-      en: 'Switch to “Tapped”. Eve copies the ciphertext and gets the key too. With only 25 possible shifts, trying each takes under a second.',
+      zh: '切到「被窃听」：Eve 抄走密文。如果钥匙也在这条信道上送过，她连钥匙一起拿到；就算没有，25 把钥匙挨个试也用不了一毫秒。',
+      en: 'Switch to “Tapped”: Eve copies the ciphertext. If the key travelled the same wire she has it too; even if not, trying all 25 takes under a millisecond.',
     },
   },
   {
@@ -83,12 +85,16 @@ const COPY = {
   key: { zh: '共享密钥', en: 'Shared key' },
   channel: { zh: '信道', en: 'Channel' },
   inputAria: { zh: '要发送的明文', en: 'Plaintext to send' },
-  asciiOnly: {
-    zh: '只有可打印 ASCII 会被移位，中文原样保留。',
-    en: 'Only printable ASCII shifts; other characters stay as they are.',
+  toyBadge: { zh: '凯撒位移 · 教学玩具', en: 'Caesar shift · teaching toy' },
+  keySpaceBadge: { zh: '钥匙空间 25', en: 'key space: 25' },
+  lettersOnly: {
+    zh: '只移位英文字母；空格、数字、标点、中文原样保留。',
+    en: 'Only Latin letters shift; spaces, digits, punctuation and Chinese stay as they are.',
   },
-  useSample: { zh: '换成 ASCII 示例', en: 'Use an ASCII sample' },
-  allShiftable: { zh: '全部字符都可移位。', en: 'Every character can shift.' },
+  noLetters: {
+    zh: '这段里没有英文字母，位移不会改变它——试试上面那句英文。',
+    en: 'No Latin letters here, so the shift changes nothing — try the English sentence above.',
+  },
   emptyHint: { zh: '最多 40 个字符。', en: 'Up to 40 characters.' },
   counterLabel: { zh: '字数', en: 'Characters' },
   pillIdle: { zh: '未加密', en: 'Not encrypted' },
@@ -101,9 +107,9 @@ const COPY = {
     zh: '看起来像乱码——只是同一段文字被整体挪了位。',
     en: 'It looks like noise — the same text, nudged along.',
   },
-  passthroughNote: {
-    zh: '这句话没有可移位的 ASCII 字符，密文与原文相同。',
-    en: 'No printable ASCII here, so the ciphertext equals the original.',
+  noLettersNote: {
+    zh: '没有可移位的英文字母，密文与原文相同。',
+    en: 'No Latin letters to move, so the ciphertext equals the original.',
   },
   recoveredNote: {
     zh: '逐字比对：解密结果与原文完全一致。',
@@ -113,7 +119,10 @@ const COPY = {
   decrypt: { zh: '解密', en: 'Decrypt' },
   statusIdle: { zh: '尚未加密', en: 'Not encrypted yet' },
   keyLabel: { zh: '位移量（密钥）', en: 'Shift (the key)' },
-  keyHint: { zh: '双方必须事先拥有同一个数', en: 'Both sides must already hold the same number' },
+  keyHint: {
+    zh: '26 个字母 → 只有 25 把不同的钥匙（0 和 26 等于不加密）',
+    en: '26 letters → only 25 distinct keys (0 and 26 leave the text unchanged)',
+  },
   secure: { zh: '安全信道', en: 'Secure' },
   tapped: { zh: '被窃听', en: 'Tapped' },
   channelSecureHint: { zh: 'Eve 看不到任何东西。', en: 'Eve sees nothing.' },
@@ -122,17 +131,28 @@ const COPY = {
   evePill: { zh: '截获成功', en: 'Captured' },
   eveCipherLabel: { zh: '截获密文：', en: 'Ciphertext: ' },
   eveKeyLabel: { zh: '截获密钥：', en: 'Key: ' },
-  eve25: {
-    zh: '位移只有 1–25 共 25 种可能，一眼就能试完。',
-    en: 'The shift is one of only 25 values; one glance tries them all.',
+  eveKeyNote: {
+    zh: '钥匙在同一条信道上送过去，她也抄到了。',
+    en: 'The key travelled the same wire, so she copied it too.',
   },
-  trialSummary: { zh: '替她把 25 种位移都试一遍', en: 'Let her try all 25 shifts' },
+  eveNoKey: {
+    zh: `就算没抄到钥匙：凯撒位移只有 ${CAESAR_KEY_COUNT} 把，挨个试一遍用不了一毫秒。`,
+    en: `Even without the key: a Caesar shift has only ${CAESAR_KEY_COUNT} keys, and trying them all takes under a millisecond.`,
+  },
+  trialSummary: {
+    zh: `替她把 ${CAESAR_KEY_COUNT} 把钥匙都试一遍`,
+    en: `Let her try all ${CAESAR_KEY_COUNT} keys`,
+  },
   trialLabel: { zh: '试解', en: 'Try' },
   trialMatch: { zh: '与原文一致——钥匙被猜中。', en: 'Matches the original — the key was guessed.' },
   trialMiss: { zh: '仍是乱码。', en: 'Still noise.' },
   trialFlat: {
-    zh: '没有可移位字符，每种位移结果都一样。',
-    en: 'No shiftable characters, so every shift gives the same text.',
+    zh: '没有可移位的字母，每种钥匙结果都一样。',
+    en: 'No shiftable letters, so every key gives the same text.',
+  },
+  aesCompare: {
+    zh: '真实世界的 AES-256 有 2²⁵⁶ ≈ 1.16×10⁷⁷ 把钥匙：同一套穷举思路，代价变成宇宙尺度。',
+    en: 'AES-256 in the real world has 2²⁵⁶ ≈ 1.16×10⁷⁷ keys: the same brute-force idea, priced at cosmic scale.',
   },
   knotTitle: { zh: '死结', en: 'The deadlock' },
   knot: {
@@ -140,26 +160,6 @@ const COPY = {
     en: 'The key has to arrive safely by some other route. That is the deadlock public-key cryptography exists to break.',
   },
 };
-
-function isPrintableAscii(code: number): boolean {
-  return code >= PRINTABLE_START && code < PRINTABLE_START + PRINTABLE_COUNT;
-}
-
-/**
- * Toy shift over printable ASCII: ((code - 32) + shift) % 95 + 32.
- * Code points outside that range are passed through untouched, so the toy
- * stays perfectly reversible for mixed-language input.
- */
-function shiftText(text: string, shift: number): string {
-  return Array.from(text)
-    .map((char) => {
-      const code = char.codePointAt(0) ?? 0;
-      if (!isPrintableAscii(code)) return char;
-      const moved = ((code - PRINTABLE_START + shift) % PRINTABLE_COUNT) + PRINTABLE_START;
-      return String.fromCharCode(moved);
-    })
-    .join('');
-}
 
 function panelClass(active: boolean): string {
   return cn(
@@ -171,7 +171,7 @@ function panelClass(active: boolean): string {
 export default function Demo() {
   const { locale, pick } = useLocale();
   const [text, setText] = useState(DEFAULT_TEXT);
-  const [shift, setShift] = useState(7);
+  const [shift, setShift] = useState(3);
   const [overrides, setOverrides] = useState<Overrides | null>(null);
   const playback = useDemoPlayback('ch01', STEPS.length);
   const index = playback.index;
@@ -181,39 +181,38 @@ export default function Demo() {
   const display: Display = scoped?.display ?? (index >= 2 ? 'cipher' : 'idle');
   const channel: Channel = scoped?.channel ?? (index === 4 ? 'tapped' : 'secure');
 
-  const ciphertext = useMemo(() => shiftText(text, shift), [text, shift]);
-  const recovered = useMemo(() => shiftText(ciphertext, PRINTABLE_COUNT - shift), [ciphertext, shift]);
-
-  const characters = Array.from(text);
-  const shiftableCount = characters.filter((char) => isPrintableAscii(char.codePointAt(0) ?? 0)).length;
-  const hasPassthrough = shiftableCount < characters.length;
+  const ciphertext = useMemo(() => caesarShift(text, shift), [text, shift]);
+  const recovered = useMemo(() => caesarDecrypt(ciphertext, shift), [ciphertext, shift]);
+  const letters = useMemo(() => countLetters(text), [text]);
 
   const trial = scoped?.trial;
-  const trialText = trial === undefined ? '' : shiftText(ciphertext, PRINTABLE_COUNT - trial);
+  const trialText = trial === undefined ? '' : caesarDecrypt(ciphertext, trial);
   const trialMatches = trial === shift;
 
   const patch = (next: Partial<Omit<Overrides, 'step'>>) => {
     setOverrides({ ...scoped, step: index, ...next });
-  };
-  const useAsciiSample = () => {
-    setText(ASCII_SAMPLE);
-    setOverrides(null);
   };
 
   const statusText =
     display === 'plain'
       ? pick({ zh: '已解密 · 与原文逐字一致', en: 'Decrypted · identical to the original' })
       : display === 'cipher'
-        ? shiftableCount > 0
-          ? pick({
-              zh: `已加密 · ${shiftableCount} 个 ASCII 字符被移位`,
-              en: `Encrypted · ${shiftableCount} ASCII characters shifted`,
-            })
-          : pick({ zh: '没有可移位的 ASCII 字符', en: 'No printable ASCII to shift' })
+        ? letters > 0
+          ? pick({ zh: `已加密 · ${letters} 个字母被移位`, en: `Encrypted · ${letters} letters shifted` })
+          : pick({ zh: '没有可移位的字母', en: 'No Latin letters to shift' })
         : pick(COPY.statusIdle);
 
   return (
     <div className="space-y-3">
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="rounded-sm border border-line-2 px-2 py-0.5 label-micro text-paper-faint">
+          {pick(COPY.toyBadge)}
+        </span>
+        <span className="rounded-sm border border-line-1 px-2 py-0.5 label-micro text-paper-faint">
+          {pick(COPY.keySpaceBadge)}
+        </span>
+      </div>
+
       <div className="grid gap-3 sm:grid-cols-2">
         <section aria-label={pick(COPY.plaintext)} className={panelClass(index === 0)}>
           <div className="flex items-baseline justify-between gap-2">
@@ -240,29 +239,11 @@ export default function Demo() {
             className="mt-2 h-9 w-full rounded-md border border-white/15 bg-ink-950/60 px-2.5 font-mono text-sm text-paper transition-colors duration-200 focus-visible:border-cyan/70 motion-reduce:transition-none"
           />
           <p id="ch01-input-hint" className="mt-2 text-[11px] leading-snug text-paper-dim">
-            {characters.length === 0 ? (
-              pick(COPY.emptyHint)
-            ) : hasPassthrough ? (
-              <>
-                {pick(COPY.asciiOnly)}{' '}
-                <button
-                  type="button"
-                  onClick={useAsciiSample}
-                  className="text-cyan underline decoration-cyan/50 underline-offset-2 transition-colors hover:text-paper motion-reduce:transition-none"
-                >
-                  {pick(COPY.useSample)}
-                </button>
-              </>
-            ) : (
-              pick(COPY.allShiftable)
-            )}
+            {text.length === 0 ? pick(COPY.emptyHint) : letters === 0 ? pick(COPY.noLetters) : pick(COPY.lettersOnly)}
           </p>
         </section>
 
-        <section
-          aria-label={pick(COPY.ciphertext)}
-          className={panelClass(index === 2 || index === 3)}
-        >
+        <section aria-label={pick(COPY.ciphertext)} className={panelClass(index === 2 || index === 3)}>
           <div className="flex items-center justify-between gap-2">
             <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">
               {pick(COPY.ciphertext)}
@@ -272,7 +253,7 @@ export default function Demo() {
                 display === 'plain'
                   ? 'ok'
                   : display === 'cipher'
-                    ? shiftableCount > 0
+                    ? letters > 0
                       ? 'bad'
                       : 'idle'
                     : 'idle'
@@ -281,7 +262,7 @@ export default function Demo() {
               {display === 'plain'
                 ? pick(COPY.pillPlain)
                 : display === 'cipher'
-                  ? shiftableCount > 0
+                  ? letters > 0
                     ? pick(COPY.pillCipher)
                     : pick(COPY.pillUnshifted)
                   : pick(COPY.pillIdle)}
@@ -293,46 +274,29 @@ export default function Demo() {
               display === 'idle' ? 'text-paper-dim' : 'text-paper',
             )}
           >
-            {display === 'idle'
-              ? pick(COPY.idleText)
-              : display === 'cipher'
-                ? ciphertext || '—'
-                : recovered || '—'}
+            {display === 'idle' ? pick(COPY.idleText) : display === 'cipher' ? ciphertext || '—' : recovered || '—'}
           </p>
           <p className="mt-1 text-[11px] leading-snug text-paper-dim">
             {display === 'plain'
               ? pick(COPY.recoveredNote)
               : display === 'idle'
                 ? pick(COPY.idleNote)
-                : shiftableCount > 0
+                : letters > 0
                   ? pick(COPY.gibberishNote)
-                  : (
-                    <>
-                      {pick(COPY.passthroughNote)}{' '}
-                      <button
-                        type="button"
-                        onClick={useAsciiSample}
-                        className="text-cyan underline decoration-cyan/50 underline-offset-2 transition-colors hover:text-paper motion-reduce:transition-none"
-                      >
-                        {pick(COPY.useSample)}
-                      </button>
-                    </>
-                  )}
+                  : pick(COPY.noLettersNote)}
           </p>
         </section>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">
         <section aria-label={pick(COPY.key)} className={panelClass(index === 1)}>
-          <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">
-            {pick(COPY.key)}
-          </p>
+          <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{pick(COPY.key)}</p>
           <RangeControl
             className="mt-2"
             label={pick(COPY.keyLabel)}
             value={shift}
             min={1}
-            max={25}
+            max={CAESAR_KEY_COUNT}
             onChange={(next) => {
               setShift(next);
               setOverrides(null);
@@ -343,9 +307,7 @@ export default function Demo() {
         </section>
 
         <section aria-label={pick(COPY.channel)} className={panelClass(index === 4)}>
-          <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">
-            {pick(COPY.channel)}
-          </p>
+          <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{pick(COPY.channel)}</p>
           <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={pick(COPY.channel)}>
             <Button
               variant={channel === 'secure' ? 'primary' : 'ghost'}
@@ -384,17 +346,16 @@ export default function Demo() {
           </p>
           <p className="mt-1 text-[11px] leading-snug text-paper-dim">
             {pick(COPY.eveKeyLabel)}
-            <span className="font-mono text-paper">+{shift}</span> · {pick(COPY.eve25)}
+            <span className="font-mono text-paper">+{shift}</span> · {pick(COPY.eveKeyNote)}
           </p>
+          <p className="mt-1 text-[11px] leading-snug text-paper-dim">{pick(COPY.eveNoKey)}</p>
           <details className="mt-2">
-            <summary className="cursor-pointer font-mono text-[11px] text-cyan">
-              {pick(COPY.trialSummary)}
-            </summary>
+            <summary className="cursor-pointer font-mono text-[11px] text-cyan">{pick(COPY.trialSummary)}</summary>
             <div className="mt-2 flex flex-wrap items-center gap-1">
               <span className="mr-1 font-mono text-[10px] tracking-[0.14em] text-paper-dim uppercase">
                 {pick(COPY.trialLabel)}
               </span>
-              {SHIFT_CANDIDATES.map((candidate) => (
+              {CAESAR_KEYS.map((candidate) => (
                 <button
                   key={candidate}
                   type="button"
@@ -416,37 +377,28 @@ export default function Demo() {
               <p className="mt-2 font-mono text-[11px] leading-snug break-all text-paper-dim">
                 <span className="text-cyan">{trial}</span> → {trialText.slice(0, 32)}
                 {trialText.length > 32 ? '…' : ''}{' '}
-                <span className={trialMatches && shiftableCount > 0 ? 'text-copper-soft' : 'text-paper-dim'}>
-                  {shiftableCount === 0
-                    ? pick(COPY.trialFlat)
-                    : trialMatches
-                      ? pick(COPY.trialMatch)
-                      : pick(COPY.trialMiss)}
+                <span className={trialMatches && letters > 0 ? 'text-copper-soft' : 'text-paper-dim'}>
+                  {letters === 0 ? pick(COPY.trialFlat) : trialMatches ? pick(COPY.trialMatch) : pick(COPY.trialMiss)}
                 </span>
               </p>
             ) : null}
           </details>
+          <p className="mt-2 text-[11px] leading-snug text-paper-dim">{pick(COPY.aesCompare)}</p>
         </section>
       ) : null}
 
       {index === STEPS.length - 1 ? (
         <div className="rounded-lg border border-copper/70 bg-copper/10 p-4 transition-colors duration-200 motion-reduce:transition-none">
-          <p className="font-mono text-[10px] tracking-[0.18em] text-copper uppercase">
-            {pick(COPY.knotTitle)}
-          </p>
+          <p className="font-mono text-[10px] tracking-[0.18em] text-copper uppercase">{pick(COPY.knotTitle)}</p>
           <p className="mt-1 text-sm leading-snug text-paper">{pick(COPY.knot)}</p>
         </div>
       ) : null}
 
       <div className="flex flex-wrap items-center gap-2">
-        <Button
-          variant="primary"
-          onClick={() => patch({ display: 'cipher' })}
-          disabled={characters.length === 0}
-        >
+        <Button variant="primary" onClick={() => patch({ display: 'cipher' })} disabled={text.length === 0}>
           {pick(COPY.encrypt)}
         </Button>
-        <Button onClick={() => patch({ display: 'plain' })} disabled={characters.length === 0}>
+        <Button onClick={() => patch({ display: 'plain' })} disabled={text.length === 0}>
           {pick(COPY.decrypt)}
         </Button>
         <p className="text-[11px] text-paper-dim tabular-nums sm:ml-auto" aria-live="polite">

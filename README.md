@@ -29,8 +29,8 @@
 ## 质量
 
 - Lighthouse（移动端，2026-12）：Performance 100 / Accessibility 100 / Best Practices 100 / SEO 100；LCP 0.8s，CLS 0.019
-- 首屏 JS ≈ 99 KB gzip（预算 250 KB），KaTeX 与各章演示按需懒加载
-- 97 个单元测试 + 40 个 Playwright 用例：axe 无障碍扫描、纯键盘步进、深链还原、390/1440 无横向溢出
+- 首屏 JS ≈ 102 KB gzip（预算 250 KB），KaTeX 与各章演示按需懒加载
+- 107 个单元测试 + 40 个 Playwright 用例：axe 无障碍扫描、纯键盘步进、深链还原、390/1440 无横向溢出
 
 ## 本地运行
 
