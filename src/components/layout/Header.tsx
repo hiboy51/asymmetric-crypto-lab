@@ -7,23 +7,27 @@ export function Header() {
   const { t } = useLocale();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-ink-950/85 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line-1 bg-ink-950/85 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center gap-4 px-6 py-3">
-        <a href="#top" className="group flex items-center gap-3">
-          <span aria-hidden="true" className="grid h-7 w-7 place-items-center rounded border border-copper/50 text-copper">
-            ⏻
-          </span>
-          <span className="leading-tight">
-            <span className="block text-sm font-medium text-paper">{t('siteTitle')}</span>
-            <span className="hidden font-mono text-[10px] tracking-[0.16em] text-paper-dim uppercase sm:block">
-              public-key lab
-            </span>
-          </span>
+        <a href="#top" className="group flex items-center gap-2.5">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            className="h-5 w-5 text-copper"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.6"
+          >
+            <circle cx="8.5" cy="12" r="4.6" />
+            <path d="M13.1 12H22M17.8 12v3.4M21 12v2.4" strokeLinecap="square" />
+          </svg>
+          <span className="font-mono text-[11px] tracking-[0.22em] text-paper uppercase">Public-Key Lab</span>
+          <span className="hidden text-xs text-paper-faint sm:inline">· {t('siteTitle')}</span>
         </a>
         <div className="ml-auto flex items-center gap-3">
           <a
             href={REPO_URL}
-            className="hidden font-mono text-[11px] text-paper-dim transition-colors hover:text-paper sm:inline"
+            className="hidden font-mono text-[10px] tracking-[0.14em] text-paper-faint uppercase transition-colors hover:text-paper sm:inline"
             rel="noreferrer"
             target="_blank"
           >

@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>看得懂的非对称加密 · 设计样张 (A / B)</title>
+    <link rel="stylesheet" href="mock.css" />
+  </head>
+  <body>
+    <!-- ======================================================================
+         Specimen sheet — labels are OUTSIDE the artboards, so an element
+         screenshot of #hero-a etc. is exactly the spec size.
+         ====================================================================== -->
+    <div class="sheet">
+      <div class="spec-title">
+        <h1>看得懂的非对称加密 · 视觉方向样张</h1>
+        <p>
+          A「锁匠的夜班」（默认）与 B「公开频道」（备选）。四张画板按规格 1:1 绘制：
+          1440×900 / 1440×900 / 1440 宽整页 / 390×844。所有色值、字号、间距对应
+          design/tokens.json，规范见 design/DESIGN.md。
+        </p>
+      </div>
+
+      <!-- ================= 01-Hero/A ================= -->
+      <div class="board">
+        <p class="board-tag"><b>01-Hero/A</b> · 1440×900 · 方向 A「锁匠的夜班」· 默认推荐</p>
+
+        <section class="ab blueprint" id="hero-a">
+          <span class="vert-label" aria-hidden="true">ASYMMETRIC CRYPTOGRAPHY · 非对称加密</span>
+
+          <header class="topbar">
+            <div class="wrap topbar-in">
+              <a class="wordmark" href="#">
+                <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="8.5" cy="12" r="4.6" />
+                  <path d="M13.1 12H22M17.8 12v3.4M21 12v2.4" stroke-linecap="square" />
+                </svg>
+                <span class="wm-text">Public-Key Lab</span>
+              </a>
+              <div class="topbar-r">
+                <span class="micro-zh topbar-meta">6 章 · 逐步回放</span>
+                <span class="divider-v"></span>
+                <div class="lang" role="group" aria-label="语言">
+                  <span class="lang-cell is-on">中</span>
+                  <span class="lang-cell">EN</span>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <div class="wrap hero-a-body">
+            <div class="hero-a-copy">
+              <div class="kicker">
+                <span class="k-num">00</span>
+                <span class="k-rule"></span>
+                <span class="k-txt">首屏 · Prologue</span>
+              </div>
+
+              <h1 class="h1-a">
+                公钥可以公开，<br />
+                因为<span class="hl-copper">「反着算」</span><br />
+                太难。
+              </h1>
+
+              <p class="h1-en">Public keys can be public — because reversing them is too hard.</p>
+
+              <p class="lede">
+                从时钟算术开始，亲手改数字：看 Diffie–Hellman 怎么在公开信道上协商出同一把钥匙，RSA
+                怎么把一句话锁成乱码，签名又是怎么在篡改后立刻失败。
+              </p>
+
+              <div class="meta-strip">
+                <span>6 章</span>
+                <i></i>
+                <span>12 个可操作步骤</span>
+                <i></i>
+                <span>中 / EN 双语</span>
+                <i></i>
+                <span>无需数学基础</span>
+              </div>
+
+              <div class="cta-row">
+                <a class="btn btn-primary" href="#">开始 · 从时钟算术</a>
+                <a class="btn btn-ghost" href="#">先看 RSA 怎么锁 <span class="arw">→</span></a>
+              </div>
+
+              <p class="hero-foot"><i></i>全部计算在浏览器内完成 · 不上传任何数字 · 无第三方脚本</p>
+            </div>
+
+            <!-- brass plate: the hero illustration -->
+            <aside class="plate" aria-label="黄铜锁板示意图">
+              <i class="corner tl"></i><i class="corner tr"></i>
+              <i class="corner bl"></i><i class="corner br"></i>
+
+              <div class="plate-h">
+                <span class="micro-sm">Fig. 00 — Brass plate</span>
+                <span class="micro-sm">Rev. A</span>
+              </div>
+
+              <div class="plate-stage">
+                <i class="bolt" style="left: 16px; top: 16px"></i>
+                <i class="bolt" style="right: 16px; top: 16px"></i>
+                <i class="bolt" style="left: 16px; bottom: 16px"></i>
+                <i class="bolt" style="right: 16px; bottom: 16px"></i>
+
+                <div class="ring r2"></div>
+                <div class="ticks"></div>
+                <div class="crosshair-x"></div>
+                <div class="crosshair-y"></div>
+                <div class="keyhole-glow"></div>
+
+                <!-- the keyhole is a void cut into the plate: near-black fill,
+                     a 2px brass rim and a faint leak of light. No brass object,
+                     so it can never read as an icon. -->
+                <svg class="keyhole" width="184" height="184" viewBox="0 0 184 184" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="brassA" x1="0.15" y1="0" x2="0.85" y2="1">
+                      <stop offset="0" stop-color="#F6D2B0" />
+                      <stop offset="0.24" stop-color="#DFA071" />
+                      <stop offset="0.5" stop-color="#C97B4A" />
+                      <stop offset="0.72" stop-color="#8F5029" />
+                      <stop offset="0.9" stop-color="#C08055" />
+                      <stop offset="1" stop-color="#EFC09B" />
+                    </linearGradient>
+                    <linearGradient id="voidA" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#02050A" />
+                      <stop offset="0.7" stop-color="#04090F" />
+                      <stop offset="1" stop-color="#0A1723" />
+                    </linearGradient>
+                    <radialGradient id="leakA" cx="0.5" cy="0.92" r="0.55">
+                      <stop offset="0" stop-color="#C97B4A" stop-opacity="0.22" />
+                      <stop offset="1" stop-color="#C97B4A" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+
+                  <circle cx="92" cy="92" r="72" stroke="rgba(243,237,225,0.13)" stroke-width="1" stroke-dasharray="2 6" />
+
+                  <g transform="translate(92 92)">
+                    <!-- rim -->
+                    <circle cx="0" cy="-26" r="18" fill="none" stroke="url(#brassA)" stroke-width="2.2" />
+                    <path
+                      d="M-7.5 -12 L-14 34 Q-14.6 44 -4.6 44 L4.6 44 Q14.6 44 14 34 L7.5 -12 Z"
+                      fill="none"
+                      stroke="url(#brassA)"
+                      stroke-width="2.2"
+                    />
+                    <!-- void -->
+                    <circle cx="0" cy="-26" r="18" fill="url(#voidA)" />
+                    <path
+                      d="M-7.5 -12 L-14 34 Q-14.6 44 -4.6 44 L4.6 44 Q14.6 44 14 34 L7.5 -12 Z"
+                      fill="url(#voidA)"
+                    />
+                    <!-- light leaking from the far side of the plate -->
+                    <circle cx="0" cy="10" r="34" fill="url(#leakA)" />
+                    <!-- faint inner bevel on the upper-left -->
+                    <path
+                      d="M-17.6 -26.6 A 18 18 0 0 1 -6.6 -43.2"
+                      stroke="#FBE8D6"
+                      stroke-opacity="0.45"
+                      stroke-width="1.2"
+                      stroke-linecap="round"
+                    />
+                  </g>
+                </svg>
+
+                <div class="dim-v"><span class="dim-label">Ø 244</span></div>
+                <span class="anno" style="left: 42px; bottom: 12px">Brass · 2.4 mm</span>
+              </div>
+
+              <div class="plate-f">
+                <div class="pf-l">
+                  <span class="micro-sm">Public face · 公开面</span>
+                  <b>任何人都能扣上这把锁</b>
+                </div>
+                <div class="pf-r">
+                  <span>01 / 02</span>
+                  <span>PRIVATE ↺</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <footer class="rail-foot">
+            <div class="wrap rail-in">
+              <div class="rail" aria-label="章节进度">
+                <span class="rail-i is-on"><b>00</b><em>首屏</em></span>
+                <span class="rail-i"><b>01</b><em>钥匙的困境</em></span>
+                <span class="rail-i"><b>02</b><em>时钟算术</em></span>
+                <span class="rail-i"><b>03</b><em>Diffie–Hellman</em></span>
+                <span class="rail-i"><b>04</b><em>RSA</em></span>
+                <span class="rail-i"><b>05</b><em>签名 · TLS</em></span>
+                <span class="rail-i"><b>06</b><em>安全边界</em></span>
+              </div>
+              <div class="scroll-cue">
+                <span class="micro-sm">Scroll</span>
+                <span class="cue-line"></span>
+              </div>
+            </div>
+          </footer>
+        </section>
+      </div>
+
+      <!-- ================= 01-Hero/B ================= -->
+      <div class="board">
+        <p class="board-tag"><b>01-Hero/B</b> · 1440×900 · 方向 B「公开频道」· 备选</p>
+
+        <section class="ab" id="hero-b">
+          <header class="b-top">
+            <div class="b-logo">Public<br />Channel</div>
+            <div class="b-top-mid">CH 00 — 首屏 <span>/ OPENING</span></div>
+            <div class="b-top-right">
+              <span class="b-live"><i></i>LIVE</span>
+              <div class="lang lang-b" role="group" aria-label="语言">
+                <span class="lang-cell is-on">中</span>
+                <span class="lang-cell">EN</span>
+              </div>
+            </div>
+          </header>
+
+          <div class="b-body">
+            <div class="b-copy">
+              <div class="b-kick">
+                <span class="b-idx">00</span>
+                <span class="b-kick-t">Anyone can receive · 没人能偷看</span>
+              </div>
+
+              <h1 class="h1-b">
+                公钥可以公开，<br />
+                因为<span class="mark-mag">「反着算」</span><br />
+                <span class="mark-green">太难</span>。
+              </h1>
+
+              <p class="b-en">PUBLIC KEYS ARE PUBLIC — BECAUSE REVERSING THEM IS TOO HARD.</p>
+
+              <p class="b-lede">
+                把密钥丢进公开频道，谁都看得见。看得见，不等于算得回：六个可操作的演示，让你亲手验证这件事。
+              </p>
+
+              <div class="b-cta">
+                <a class="b-btn" href="#">开始接收 <span class="arw">→</span></a>
+                <a class="b-btn-ghost" href="#">先看 RSA</a>
+              </div>
+
+              <div class="b-specs">
+                <div><span class="k">CHAPTERS</span><span class="v">06</span></div>
+                <div><span class="k">STEPS</span><span class="v">12</span></div>
+                <div><span class="k">NO MATH</span><span class="v v-zh">无需数学基础</span></div>
+              </div>
+            </div>
+
+            <aside class="b-panel" aria-label="公开信道示意">
+              <div class="b-panel-h">
+                <span>SIGNAL / 公开信道</span>
+                <span class="dim">RX 04</span>
+              </div>
+              <div class="b-panel-body">
+                <div class="b-line"><span class="t">00:00</span><span class="g">TX  public key  e = 65537</span></div>
+                <div class="b-line"><span class="t">00:01</span><span class="w">RX  handshake  accepted</span></div>
+                <div class="b-line"><span class="t">00:02</span><span class="g">OK  shared secret  matched</span></div>
+                <div class="b-line"><span class="t">00:03</span><span class="g">TX  ciphertext  c = 2790</span></div>
+                <div class="b-line"><span class="t">00:04</span><span class="w">OBS observer #3  listening</span></div>
+                <div class="b-warn">
+                  <b>NO PLAINTEXT</b><br />
+                  窃听者拿到了完整的 c，却没有 d。没有 d，就没有 m。
+                </div>
+                <div class="b-keys">
+                  <div class="b-key"><span class="k">PUBLIC (n, e)</span><span class="v">3233 · 17</span></div>
+                  <div class="b-key is-private"><span class="k">PRIVATE (n, d)</span><span class="v">3233 · 2753</span></div>
+                </div>
+                <div class="b-wave">
+                  <span class="k">SIGNAL<br />STRENGTH</span>
+                  <svg width="192" height="40" viewBox="0 0 192 40" fill="none"><rect x="0" y="30" width="3" height="10" fill="#C3F53C" /><rect x="7" y="22" width="3" height="18" fill="#C3F53C" /><rect x="14" y="14" width="3" height="26" fill="#C3F53C" /><rect x="21" y="26" width="3" height="14" fill="#C3F53C" /><rect x="28" y="8" width="3" height="32" fill="#C3F53C" /><rect x="35" y="18" width="3" height="22" fill="#C3F53C" /><rect x="42" y="28" width="3" height="12" fill="#C3F53C" /><rect x="49" y="10" width="3" height="30" fill="#C3F53C" /><rect x="56" y="2" width="3" height="38" fill="#C3F53C" /><rect x="63" y="16" width="3" height="24" fill="#C3F53C" /><rect x="70" y="24" width="3" height="16" fill="#C3F53C" /><rect x="77" y="6" width="3" height="34" fill="#C3F53C" /><rect x="84" y="20" width="3" height="20" fill="#C3F53C" /><rect x="91" y="12" width="3" height="28" fill="#C3F53C" /><rect x="98" y="28" width="3" height="12" fill="#C3F53C" /><rect x="105" y="4" width="3" height="36" fill="#C3F53C" /><rect x="112" y="14" width="3" height="26" fill="#C3F53C" /><rect x="119" y="22" width="3" height="18" fill="#C3F53C" /><rect x="126" y="10" width="3" height="30" fill="#C3F53C" /><rect x="133" y="26" width="3" height="14" fill="#C3F53C" /><rect x="140" y="16" width="3" height="24" fill="#C3F53C" /><rect x="147" y="8" width="3" height="32" fill="#C3F53C" /><rect x="154" y="20" width="3" height="20" fill="#C3F53C" /><rect x="161" y="4" width="3" height="36" fill="#C3F53C" /><rect x="168" y="24" width="3" height="16" fill="#C3F53C" /><rect x="175" y="12" width="3" height="28" fill="#C3F53C" /><rect x="182" y="18" width="3" height="22" fill="#C3F53C" /><rect x="189" y="6" width="3" height="34" fill="#C3F53C" /></svg>
+                </div>
+              </div>
+              <div class="b-panel-f">
+                <span>CHANNEL: PUBLIC</span>
+                <span>NOISE: NONE</span>
+              </div>
+            </aside>
+          </div>
+
+          <nav class="b-epg" aria-label="章节">
+            <a href="#" class="is-now"><span class="n">00</span><span class="t">首屏</span><span class="m">OPENING</span></a>
+            <a href="#"><span class="n">01</span><span class="t">钥匙的困境</span><span class="m">THE KEY PROBLEM</span></a>
+            <a href="#"><span class="n">02</span><span class="t">时钟算术</span><span class="m">CLOCK MATH</span></a>
+            <a href="#"><span class="n">03</span><span class="t">Diffie–Hellman</span><span class="m">KEY EXCHANGE</span></a>
+            <a href="#"><span class="n">04</span><span class="t">RSA</span><span class="m">PUBLIC LOCK</span></a>
+            <a href="#"><span class="n">05</span><span class="t">签名 · TLS</span><span class="m">TRUST</span></a>
+            <a href="#"><span class="n">06</span><span class="t">安全边界</span><span class="m">LIMITS</span></a>
+          </nav>
+
+          <div class="b-ticker">
+            <div class="b-ticker-rec"><i></i>REC</div>
+            <div class="b-ticker-run">
+              <span>任何人都能接收</span><span class="dim">/</span>
+              <span>ANYONE CAN LISTEN</span><span class="dim">/</span>
+              <span>没有私钥就解不开</span><span class="dim">/</span>
+              <span>NO PRIVATE KEY, NO PLAINTEXT</span><span class="dim">/</span>
+              <span>公开 ≠ 不安全</span><span class="dim">/</span>
+              <span>PUBLIC ≠ BROKEN</span><span class="dim">/</span>
+              <span>6 章</span><span class="dim">/</span>
+              <span>12 STEPS</span><span class="dim">/</span>
+              <span>中英双语</span><span class="dim">/</span>
+              <span>ZH · EN</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= 04-RSA/Desktop ================= -->
+      <div class="board">
+        <p class="board-tag"><b>04-RSA/Desktop</b> · 1440 宽整页 · 方向 A · 含数字工作台与步骤控件</p>
+
+        <section class="ab blueprint" id="rsa-desktop">
+          <header class="topbar">
+            <div class="wrap topbar-in">
+              <a class="wordmark" href="#">
+                <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="8.5" cy="12" r="4.6" />
+                  <path d="M13.1 12H22M17.8 12v3.4M21 12v2.4" stroke-linecap="square" />
+                </svg>
+                <span class="wm-text">Public-Key Lab</span>
+              </a>
+              <div class="topbar-r">
+                <span class="micro-sm" style="color: var(--paper-faint)">04 / 06 · RSA</span>
+                <span class="divider-v"></span>
+                <div class="lang" role="group" aria-label="语言">
+                  <span class="lang-cell is-on">中</span>
+                  <span class="lang-cell">EN</span>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <div class="wrap rsa-head">
+            <div class="rsa-head-l">
+              <div class="kicker">
+                <span class="k-num">04</span>
+                <span class="k-rule"></span>
+                <span class="k-txt">Chapter 04 · Rsa</span>
+              </div>
+              <h1 class="h1-rsa">RSA：公开的锁</h1>
+            </div>
+            <div class="rsa-head-r">
+              <span class="ghost-num">04</span>
+              <span class="micro-sm">A lock anyone can click shut</span>
+            </div>
+          </div>
+
+          <div class="wrap rsa-lede-row">
+            <p class="rsa-lede">
+              Diffie–Hellman 让双方在公开信道上谈出同一把密钥。RSA 换了一条路：把「上锁」做成两个数字——
+              一个谁都能拿到的 e，一个只有你有的 d，再配一块公开的、硬到拆不开的模数 n。
+            </p>
+            <div class="facts">
+              <div class="fact"><span>模数 n</span><b>3233</b></div>
+              <div class="fact"><span>公钥指数 e</span><b>17</b></div>
+              <div class="fact"><span>私钥指数 d</span><b>2753</b></div>
+              <div class="fact"><span>密钥强度</span><b>教学参数</b></div>
+            </div>
+          </div>
+
+          <div class="wrap rsa-prose">
+            <div>
+              <div class="para-mark">
+                <i></i>
+                <span class="micro-sm">为什么「公开」不等于「不安全」</span>
+              </div>
+              <p class="body-p">
+                乘法是单向门：把两个大素数相乘，电脑一瞬间就能完成；可要从乘积倒推出这两个素数，目前没有任何已知的高效算法。RSA
+                就把安全性押在这一步上。公钥是 <span class="mono">(n, e)</span>，谁都能拿它加密；私钥是
+                <span class="mono">(n, d)</span>，只有你留着。别人看到密文 c，要还原 m，就得先分解 n——
+                而 n 有 617 位十进制数字时，这一步会耗尽任何经典计算机。
+              </p>
+              <div class="callout note">
+                <span class="callout-tag">Note · 记一下</span>
+                <p>本章全部用玩具参数（61 × 53）。它们只是为了让每一步都能手算，绝不可用于真实场景。</p>
+              </div>
+            </div>
+
+            <div>
+              <div class="formula">
+                <div class="formula-h">
+                  <span class="micro-sm">Encrypt · 加密</span>
+                  <span class="micro-sm">Anyone</span>
+                </div>
+                <div class="eq">c <span class="op">=</span> m<sup>e</sup> <span class="op">mod</span> n</div>
+                <p class="eq-note">用公钥 e 上锁：能看到 n 和 e 的人都能算，但算完就打不开。</p>
+                <div class="formula-div"></div>
+                <div class="formula-h">
+                  <span class="micro-sm">Decrypt · 解密</span>
+                  <span class="micro-sm">Owner only</span>
+                </div>
+                <div class="eq">m <span class="op">=</span> c<sup>d</sup> <span class="op">mod</span> n</div>
+                <p class="eq-note">只有持有 d 的人能把 c 退回 m。d 由 p、q 推出，而 p、q 已经不在了。</p>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="wrap rsa-main">
+            <div class="wb" aria-label="RSA 数字工作台">
+              <div class="wb-h">
+                <div class="wb-title">
+                  <span class="micro">RSA · 数字工作台</span>
+                  <span class="wb-sub">Tutorial parameters · 教学参数</span>
+                </div>
+                <div class="wb-h-r">
+                  <span class="chip"><span class="dot"></span>LOCAL · 全部在浏览器内计算</span>
+                  <span class="chip is-live">STEP 06 / 07</span>
+                </div>
+              </div>
+
+              <div class="wb-keys">
+                <div class="nc">
+                  <div class="nc-h"><span class="nc-idx">01</span><span class="nc-lbl">p</span><span class="nc-sub">素数 · prime</span></div>
+                  <div class="nc-v">61</div>
+                </div>
+                <div class="nc">
+                  <div class="nc-h"><span class="nc-idx">02</span><span class="nc-lbl">q</span><span class="nc-sub">素数 · prime</span></div>
+                  <div class="nc-v">53</div>
+                </div>
+                <div class="nc">
+                  <div class="nc-h"><span class="nc-idx">03</span><span class="nc-lbl">n = p · q</span><span class="nc-sub">模数 · modulus</span></div>
+                  <div class="nc-v">3&thinsp;233</div>
+                </div>
+                <div class="nc">
+                  <div class="nc-h"><span class="nc-idx">04</span><span class="nc-lbl">e</span><span class="nc-sub">公钥 · public</span></div>
+                  <div class="nc-v">17</div>
+                </div>
+                <div class="nc">
+                  <div class="nc-h"><span class="nc-idx">05</span><span class="nc-lbl">d</span><span class="nc-sub">私钥 · private</span></div>
+                  <div class="nc-v">2&thinsp;753</div>
+                </div>
+              </div>
+
+              <div class="wb-flow">
+                <div class="fl-node">
+                  <span class="lbl">Plaintext · m</span>
+                  <span class="v">65</span>
+                  <span class="hint">「A」的 ASCII 码</span>
+                </div>
+                <div class="fl-arrow"></div>
+                <div class="fl-op">
+                  <span class="lbl">Encrypt · 用 e 上锁</span>
+                  <span class="eq">c <span class="op">=</span> 65<sup>17</sup> <span class="op">mod</span> 3233</span>
+                </div>
+                <div class="fl-arrow"></div>
+                <div class="fl-node is-c">
+                  <span class="lbl">Ciphertext · c</span>
+                  <span class="v">2790</span>
+                  <span class="hint">已上锁：看不出原文</span>
+                </div>
+              </div>
+
+              <div class="bigint">
+                <div class="bigint-h">
+                  <span class="micro-sm">Modulus n at real scale · <b>1024-bit / 308 位十进制</b></span>
+                  <span class="int-note">两个 512-bit 素数相乘（截断显示）</span>
+                </div>
+                <p class="bigint-v">
+                  <span class="g">897</span><span class="g">634</span><span class="g">817</span
+                  ><span class="g">956</span><span class="g">105</span><span class="g">347</span
+                  ><span class="g">703</span><span class="g">189</span><span class="g">649</span
+                  ><span class="more">…</span><span class="g">575</span><span class="g">071</span
+                  ><span class="g">539</span><span class="g">643</span><span class="g">547</span
+                  ><span class="g">609</span>
+                </p>
+              </div>
+
+              <div class="steps">
+                <div class="steps-rail">
+                  <span class="sr is-done"><span class="sr-n">01</span><span class="sr-t">选两个素数 p、q</span></span>
+                  <span class="sr is-done"><span class="sr-n">02</span><span class="sr-t">相乘得到 n</span></span>
+                  <span class="sr is-done"><span class="sr-n">03</span><span class="sr-t">求 φ(n) = 3120</span></span>
+                  <span class="sr is-done"><span class="sr-n">04</span><span class="sr-t">选定公钥 e</span></span>
+                  <span class="sr is-done"><span class="sr-n">05</span><span class="sr-t">求出私钥 d</span></span>
+                  <span class="sr is-on"><span class="sr-n">06</span><span class="sr-t">用 e 把 m 锁成 c</span></span>
+                  <span class="sr"><span class="sr-n">07</span><span class="sr-t">用 d 把 c 解回 m</span></span>
+                </div>
+
+                <div class="steps-bar">
+                  <div class="steps-btns">
+                    <button class="sbtn" type="button"><span class="g">←</span> 上一步</button>
+                    <button class="sbtn is-play" type="button"><span class="g">▶</span> 播放</button>
+                    <button class="sbtn" type="button">下一步 <span class="g">→</span></button>
+                  </div>
+                  <div class="steps-cap">
+                    <span class="micro-sm">当前</span>
+                    <b>06 · 用公钥 e 上锁：<em>c = 65¹⁷ mod 3233 = 2790</em></b>
+                  </div>
+                  <span class="steps-count">06 / 07</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="rsa-after">
+              <div class="callout warn" style="margin-top: 0">
+                <span class="callout-tag">Warn · 别被「617 位」安慰</span>
+                <p>
+                  长度不是永久保证：量子计算机上的 Shor 算法会把分解变成多项式时间，所以后量子迁移已经在进行；
+                  RSA-2048 的 617 位数字只是「今天的经典计算机算不动」。
+                </p>
+              </div>
+              <div class="takeaway">
+                <span class="tk">Takeaway</span>
+                <p>公开的 n 与 e 只能上锁。能开锁的 d，从 p 和 q 来；而 p 和 q，正是那道单向门后面藏的东西。</p>
+              </div>
+            </div>
+          </div>
+
+          <footer class="foot">
+            <div class="wrap foot-in">
+              <div class="foot-brand">
+                <span class="wordmark">
+                  <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <circle cx="8.5" cy="12" r="4.6" />
+                    <path d="M13.1 12H22M17.8 12v3.4M21 12v2.4" stroke-linecap="square" />
+                  </svg>
+                  <span class="wm-text">Public-Key Lab</span>
+                </span>
+                <p>看得懂的非对称加密。单页滚动，六章逐步回放。中英文可随时切换。</p>
+              </div>
+              <div class="foot-col">
+                <span class="micro-sm">章节 · Chapters</span>
+                <a href="#">01 钥匙的困境</a>
+                <a href="#">02 时钟算术与单向函数</a>
+                <a href="#">03 Diffie–Hellman</a>
+                <a href="#">04 RSA</a>
+                <a href="#">05 签名 · 证书 · TLS</a>
+                <a href="#">06 安全边界与后量子</a>
+              </div>
+              <div class="foot-col">
+                <span class="micro-sm">规格 · Specs</span>
+                <span class="frow"><span>字号基准</span><span>17.5 / 1.78</span></span>
+                <span class="frow"><span>容器</span><span>1152 px</span></span>
+                <span class="frow"><span>对比度</span><span>≥ 9.8 : 1</span></span>
+                <span class="frow"><span>动效</span><span>220 ms · 可降级</span></span>
+              </div>
+            </div>
+            <div class="wrap">
+              <div class="foot-line">
+                <span>© 2026 · 代码 MIT · 文案 CC BY 4.0</span>
+                <span>v0.1 — design specimen</span>
+              </div>
+            </div>
+          </footer>
+        </section>
+      </div>
+
+      <!-- ================= 01-Hero/A-Mobile ================= -->
+      <div class="board">
+        <p class="board-tag"><b>01-Hero/A-Mobile</b> · 390×844 · 方向 A 的移动端落版</p>
+
+        <section class="ab" id="hero-a-mobile">
+          <header class="m-top">
+            <a class="wordmark" href="#">
+              <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="width: 15px; height: 15px">
+                <circle cx="8.5" cy="12" r="4.6" />
+                <path d="M13.1 12H22M17.8 12v3.4M21 12v2.4" stroke-linecap="square" />
+              </svg>
+              <span class="wm-text" style="font-size: 9.5px; letter-spacing: 0.2em">Public-Key Lab</span>
+            </a>
+            <div class="lang" role="group" aria-label="语言">
+              <span class="lang-cell is-on" style="width: 32px; height: 26px">中</span>
+              <span class="lang-cell" style="width: 32px; height: 26px">EN</span>
+            </div>
+          </header>
+
+          <div class="m-body">
+            <div class="kicker m-kicker">
+              <span class="k-num" style="font-size: 10px">00</span>
+              <span class="k-rule"></span>
+              <span class="k-txt">首屏 · Prologue</span>
+            </div>
+
+            <h1 class="m-h1">
+              公钥可以公开，<br />
+              因为<span class="hl-copper">「反着算」</span><br />
+              太难。
+            </h1>
+
+            <p class="m-en">PUBLIC KEYS CAN BE PUBLIC — REVERSING IS TOO HARD.</p>
+
+            <p class="m-lede">
+              亲手改数字：看 DH 怎么在公开信道上协商出同一把钥匙，RSA 怎么把一句话锁成乱码。
+            </p>
+
+            <div class="m-meta">
+              <span>6 章</span><i></i><span>12 步</span><i></i><span>中 / EN</span><i></i><span>无需数学</span>
+            </div>
+
+            <div class="m-cta">
+              <a class="btn btn-primary" href="#">开始 · 从时钟算术</a>
+              <a class="btn btn-ghost is-quiet" href="#">先看 RSA 怎么锁 <span class="arw">→</span></a>
+            </div>
+
+            <div class="m-plate">
+              <div class="m-plate-stage">
+                <div class="m-ring a"></div>
+                <div class="m-ring b"></div>
+                <div class="m-ticks"></div>
+                <svg class="m-keyhole" width="44" height="53" viewBox="0 0 96 116" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="brassM" x1="0.15" y1="0" x2="0.85" y2="1">
+                      <stop offset="0" stop-color="#F6D2B0" />
+                      <stop offset="0.26" stop-color="#DFA071" />
+                      <stop offset="0.55" stop-color="#C97B4A" />
+                      <stop offset="0.82" stop-color="#8F5029" />
+                      <stop offset="1" stop-color="#C08055" />
+                    </linearGradient>
+                    <linearGradient id="voidM" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#02050A" />
+                      <stop offset="1" stop-color="#0A1723" />
+                    </linearGradient>
+                  </defs>
+                  <g transform="translate(48 58)">
+                    <circle cx="0" cy="-25" r="21" fill="none" stroke="url(#brassM)" stroke-width="4" />
+                    <path
+                      d="M-8.6 -8 L-16.4 38 Q-17 48 -7 48 L7 48 Q17 48 16.4 38 L8.6 -8 Z"
+                      fill="none"
+                      stroke="url(#brassM)"
+                      stroke-width="4"
+                    />
+                    <circle cx="0" cy="-25" r="21" fill="url(#voidM)" />
+                    <path d="M-8.6 -8 L-16.4 38 Q-17 48 -7 48 L7 48 Q17 48 16.4 38 L8.6 -8 Z" fill="url(#voidM)" />
+                  </g>
+                </svg>
+              </div>
+              <div class="m-plate-copy">
+                <span class="micro-sm">Public face · 公开面</span>
+                <b>任何人都能扣上这把锁</b>
+                <p>私钥孔在另一面，只有持有者能开。</p>
+              </div>
+            </div>
+
+            <div class="m-index">
+              <div class="m-idx-row"><span class="n">01</span><span class="t">钥匙的困境</span><span class="m">5 MIN</span></div>
+              <div class="m-idx-row"><span class="n">02</span><span class="t">时钟算术与单向函数</span><span class="m">7 MIN</span></div>
+              <div class="m-idx-row"><span class="n">03</span><span class="t">Diffie–Hellman</span><span class="m">9 MIN</span></div>
+            </div>
+          </div>
+
+          <div class="m-bottom">
+            <div class="m-rail">
+              <i class="is-on"></i><i class="is-past"></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="m-foot">
+              <span class="micro-sm">00 / 06 · 首屏</span>
+              <span class="micro-sm">向下滚动 ↓</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

@@ -2,9 +2,9 @@ import { useLocale } from '../../i18n';
 import type { Locale } from '../../lib/types';
 import { cn } from '../../lib/cn';
 
-const OPTIONS: { value: Locale; key: 'langZh' | 'langEn' }[] = [
-  { value: 'zh', key: 'langZh' },
-  { value: 'en', key: 'langEn' },
+const OPTIONS: { value: Locale; label: string }[] = [
+  { value: 'zh', label: '中' },
+  { value: 'en', label: 'EN' },
 ];
 
 export function LanguageToggle({ className }: { className?: string }) {
@@ -14,7 +14,7 @@ export function LanguageToggle({ className }: { className?: string }) {
     <div
       role="group"
       aria-label={t('language')}
-      className={cn('inline-flex items-center rounded-md border border-white/15 p-0.5', className)}
+      className={cn('inline-flex items-center rounded-sm border border-line-2 p-0.5', className)}
     >
       {OPTIONS.map((option) => {
         const active = option.value === locale;
@@ -24,12 +24,13 @@ export function LanguageToggle({ className }: { className?: string }) {
             type="button"
             onClick={() => setLocale(option.value)}
             aria-pressed={active}
+            lang={option.value === 'zh' ? 'zh-CN' : 'en'}
             className={cn(
-              'rounded px-2.5 py-1 font-mono text-[11px] transition-colors',
-              active ? 'bg-paper text-ink-950' : 'text-paper-dim hover:text-paper',
+              'rounded-[2px] px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] transition-colors',
+              active ? 'bg-copper text-ink-950' : 'text-paper-faint hover:text-paper',
             )}
           >
-            {t(option.key)}
+            {option.label}
           </button>
         );
       })}

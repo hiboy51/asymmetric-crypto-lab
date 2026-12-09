@@ -8,7 +8,7 @@ export function ChapterRail({ chapters }: { chapters: ChapterCopy[] }) {
   const route = useRouteState();
 
   return (
-    <nav aria-label={t('chapters')} className="border-b border-white/10 bg-ink-950/60">
+    <nav aria-label={t('chapters')} className="border-b border-line-1 bg-ink-950/70">
       <ol className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-6 py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {chapters.map((chapter) => {
           const active = route.chapterId === chapter.id;

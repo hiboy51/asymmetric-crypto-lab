@@ -15,24 +15,24 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
   const { pick, t } = useLocale();
 
   return (
-    <section id={copy.id} aria-labelledby={`${copy.id}-title`} className="scroll-mt-24 border-t border-white/10">
+    <section id={copy.id} aria-labelledby={`${copy.id}-title`} className="scroll-mt-24 border-t border-line-1">
       <div className="mx-auto max-w-6xl px-6 py-16 sm:py-20">
         <div className="grid gap-8 lg:grid-cols-[6rem_1fr]">
           <div className="font-mono text-sm text-copper">{copy.number}</div>
 
           <div className="max-w-3xl">
-            <p className="font-mono text-[11px] tracking-[0.2em] text-cyan uppercase">{pick(copy.kicker)}</p>
-            <h2 id={`${copy.id}-title`} className="mt-3 text-3xl leading-tight tracking-tight text-balance sm:text-4xl">
+            <p className="label-micro text-cyan">{pick(copy.kicker)}</p>
+            <h2 id={`${copy.id}-title`} className="mt-3 text-h2 leading-[1.15] tracking-tight text-balance">
               {pick(copy.title)}
             </h2>
-            <p className="mt-4 text-lg leading-relaxed text-paper-dim">{pick(copy.lede)}</p>
+            <p className="mt-4 text-lede leading-relaxed text-paper-dim">{pick(copy.lede)}</p>
 
             <div className="mt-10 space-y-10">
               {copy.sections.map((section, index) => (
                 <div key={`${copy.id}-s${index}`} className="space-y-3">
-                  <h3 className="text-xl text-paper">{pick(section.heading)}</h3>
+                  <h3 className="text-h3 leading-snug text-paper">{pick(section.heading)}</h3>
                   {pick(section.body).map((paragraph) => (
-                    <p key={paragraph.slice(0, 24)} className="text-[15px] leading-relaxed text-paper-dim">
+                    <p key={paragraph.slice(0, 24)} className="text-body leading-relaxed text-paper-dim">
                       {paragraph}
                     </p>
                   ))}
@@ -53,19 +53,26 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
               ))}
             </div>
 
-            <div className="mt-12 rounded-xl border border-white/10 bg-ink-900/40 p-5 sm:p-6">
-              <p className="font-mono text-[10px] tracking-[0.2em] text-copper uppercase">{t('demo')}</p>
-              <p className="mt-2 text-sm text-paper-dim">{pick(copy.demoHint)}</p>
+            <div className="mt-12 rounded-lg border border-line-1 bg-ink-900/40 p-5 shadow-panel sm:p-6">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line-1 pb-3">
+                <p className="label-micro text-copper">
+                  {copy.id.toUpperCase()} · {t('demo')}
+                </p>
+                <p className="label-micro text-paper-faint">
+                  {pick({ zh: '本地计算 · 无上传', en: 'local only · nothing uploaded' })}
+                </p>
+              </div>
+              <p className="mt-3 text-sm text-paper-dim">{pick(copy.demoHint)}</p>
               <div className="mt-5">{demo ?? demoFallback ?? <p className="text-sm text-paper-dim">{t('demoPending')}</p>}</div>
             </div>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-lg border border-white/10 p-4">
-                <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{t('takeaway')}</p>
+              <div className="rounded-md border border-line-1 p-4">
+                <p className="label-micro text-paper-faint">{t('takeaway')}</p>
                 <p className="mt-2 text-sm leading-relaxed text-paper">{pick(copy.takeaway)}</p>
               </div>
-              <div className="rounded-lg border border-white/10 p-4">
-                <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{t('misconception')}</p>
+              <div className="rounded-md border border-line-1 p-4">
+                <p className="label-micro text-paper-faint">{t('misconception')}</p>
                 <p className="mt-2 text-sm leading-relaxed text-paper">{pick(copy.misconception)}</p>
               </div>
             </div>

@@ -44,6 +44,7 @@ export const messages = {
   score: { zh: '得分', en: 'Score' },
   retryQuiz: { zh: '重做', en: 'Retry' },
   question: { zh: '第', en: 'Question' },
+  startChapter: { zh: '开始第 1 章', en: 'Start chapter 1' },
 } satisfies Record<string, L10n>;
 
 export type MessageKey = keyof typeof messages;
