@@ -69,7 +69,7 @@ const ch04: ChapterCopy = {
         ],
         en: [
           'Take p = 61 and q = 53. Then n = 3233 and φ(n) = 60 × 52 = 3120. Choose e = 17, which is coprime to 3120, and compute d = 2753, since 17 × 2753 leaves remainder 1 modulo 3120.',
-          'The message m = 65 encrypts to 2790. Decrypting with d returns 65. There is nothing hidden here, only integer multiplication and remainders, yet the same three lines of arithmetic scale to a modulus with 617 digits. Nothing about the procedure changes with size.',
+          'The message m = 65 encrypts to 2790. Decrypting with d returns 65. There is nothing hidden here, only integer multiplication and remainders, yet the same three lines of arithmetic scale to a modulus with 617 digits; only the numbers get bigger.',
         ],
       },
       formula: {

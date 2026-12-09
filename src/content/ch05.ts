@@ -64,8 +64,8 @@ const ch05: ChapterCopy = {
         tone: 'note',
         title: { zh: '一个往返就够', en: 'One round trip' },
         text: {
-          zh: 'TLS 1.3 的完整握手只需一个往返（1-RTT），而且服务器证书也是加密传输的，旁观者看不到你访问的是哪个域名。',
-          en: 'A full TLS 1.3 handshake takes a single round trip, and the server certificate is encrypted too, so an observer cannot see which domain you visited.',
+          zh: 'TLS 1.3 的完整握手只需一个往返（1-RTT），证书也在加密通道里传输；但 ClientHello 中的 SNI 默认仍是明文，旁观者通常仍能看出你访问的域名，除非启用 ECH（Encrypted Client Hello）。',
+          en: 'A full TLS 1.3 handshake takes a single round trip, and the certificate travels encrypted; but the SNI in ClientHello is still plaintext, so an observer usually still sees the domain unless ECH (Encrypted Client Hello) is in use.',
         },
       },
     },
@@ -80,7 +80,7 @@ const ch05: ChapterCopy = {
           '旧的静态 RSA 密钥交换没有这个性质：一旦私钥泄露，过去所有流量都能被解开。TLS 1.3 干脆删掉了这类模式，只保留能提供前向保密的密钥交换。',
         ],
         en: [
-          'ECDHE keys are discarded when the connection ends. Even if the long-term private key of the server leaks tomorrow, traffic recorded yesterday stays closed, because that session key no longer exists. This is forward secrecy, and it changes what a single breach can cost.',
+          'ECDHE keys are discarded when the connection ends. Even if the long-term private key of the server leaks tomorrow, traffic captured today stays closed tomorrow, because that session key no longer exists. This is forward secrecy, and it changes what a single breach can cost.',
           'The old static RSA key exchange lacked the property: one leaked key unlocked every past session. TLS 1.3 removed those modes and kept only exchanges that provide forward secrecy, which is why modern captures age well. The trade-off is a fresh key exchange per connection, cheap on modern hardware.',
         ],
       },

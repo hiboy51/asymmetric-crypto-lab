@@ -6,18 +6,27 @@ import type { GlossaryEntry } from './types';
  */
 export const glossary: GlossaryEntry[] = [
   {
+    id: 'asymmetric-encryption',
+    term: { zh: '非对称加密', en: 'asymmetric encryption' },
+    alias: { zh: '公钥密码', en: 'public-key cryptography' },
+    definition: {
+      zh: '用一对钥匙：公钥可以公开，私钥只在自己手里。它解决的不是「加密更快」，而是「两个没见过面的人如何在公开信道上建立信任」。',
+      en: 'A pair of keys: one public, one private. It is not about encrypting faster; it is about two strangers establishing trust over an open channel.',
+    },
+  },
+  {
     id: 'public-key',
     term: { zh: '公钥', en: 'public key' },
     alias: { zh: '公开密钥', en: 'public half of a key pair' },
     definition: {
-      zh: '可以公开分发的密钥，用来上锁或验证签名。它由私钥推导而来，但无法据此反推出私钥。',
-      en: 'A key meant to be shared: it locks messages or verifies signatures. It is derived from the private key, never the other way round.',
+      zh: '可以公开分发的密钥，用来上锁或验证签名。它和私钥由同一次密钥生成产生，但无法从公钥反推出私钥。',
+      en: 'A key meant to be shared: it locks messages or verifies signatures. It is generated alongside the private key and cannot be turned back into one.',
     },
   },
   {
     id: 'private-key',
     term: { zh: '私钥', en: 'private key' },
-    alias: { zh: '秘密密钥', en: 'secret key' },
+    alias: { zh: '私密密钥', en: 'private half of a key pair' },
     definition: {
       zh: '只保存在持有者手里的密钥，用来开锁或生成签名。私钥一旦泄露，等于把身份交了出去。',
       en: 'The key that stays with its owner: it opens messages or produces signatures. Leaking it hands over your identity.',
@@ -72,6 +81,33 @@ export const glossary: GlossaryEntry[] = [
     definition: {
       zh: '让双方在公开信道上各自算出同一个会话密钥的协议。Diffie–Hellman 与 ECDHE 都属于这一类。',
       en: 'A protocol that lets two parties derive the same session key over a public channel. Diffie–Hellman and ECDHE are examples.',
+    },
+  },
+  {
+    id: 'authentication',
+    term: { zh: '身份认证', en: 'authentication' },
+    alias: { zh: '认证', en: 'auth' },
+    definition: {
+      zh: '确认对面确实是谁，而不只是确认消息没被改。证书与签名负责这件事，DH 本身不提供。',
+      en: 'Proving who is on the other end, not just that a message is intact. Certificates and signatures do this; Diffie–Hellman on its own does not.',
+    },
+  },
+  {
+    id: 'man-in-the-middle',
+    term: { zh: '中间人攻击', en: 'man-in-the-middle attack' },
+    alias: { zh: 'MITM', en: 'MITM' },
+    definition: {
+      zh: '攻击者在两人之间转发并替换消息，让双方都以为在直接对话。公钥加密挡不住它，必须靠认证。',
+      en: 'An attacker relays and swaps messages between two parties who each believe they talk directly. Public-key encryption alone cannot stop it; authentication can.',
+    },
+  },
+  {
+    id: 'security-strength',
+    term: { zh: '安全强度', en: 'security strength' },
+    alias: { zh: '强度', en: 'bits of security' },
+    definition: {
+      zh: '按「攻破它需要多少操作」衡量的强度，以比特表示，不等于密钥长度。RSA-2048 大约是 112 bit。',
+      en: 'Strength measured by the work needed to break a scheme, in bits. It is not key length: RSA-2048 is about 112 bits.',
     },
   },
   {

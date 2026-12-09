@@ -87,7 +87,7 @@ export const sources: SourceRef[] = [
     url: 'https://csrc.nist.gov/pubs/fips/204/final',
     note: {
       zh: '后量子签名的主力标准（DOI: 10.6028/NIST.FIPS.204），替代 RSA 签名与 ECDSA 的候选方案，2024 年 8 月定稿。',
-      en: 'The main post-quantum signature standard (DOI: 10.6028/NIST.FIPS.204), the candidate to replace RSA signatures and ECDSA.',
+      en: 'The main post-quantum signature standard (DOI: 10.6028/NIST.FIPS.204), the candidate to replace RSA signatures and ECDSA; finalised in August 2024.',
     },
   },
   {

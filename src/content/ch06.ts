@@ -64,7 +64,7 @@ const ch06: ChapterCopy = {
           '它们不再依赖分解或离散对数，主要建立在格（lattice）上的难题，以及哈希函数的安全性上。名字换了，角色没变：一个用来协商密钥，两个用来签名。',
         ],
         en: [
-          'In August 2024, NIST finalised three post-quantum standards: FIPS 203 defines ML-KEM for key encapsulation, while FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) define signatures. They are ready to deploy now, not in some future draft. A draft is not a migration plan.',
+          'In August 2024, NIST finalised three post-quantum standards: FIPS 203 defines ML-KEM for key encapsulation, while FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) define signatures. They are final standards, not drafts, and deployable now.',
           'They rest on different problems, mostly lattices plus hashes for SLH-DSA, rather than factoring or discrete logs. New names, same jobs: one to agree on keys, two to sign, with different trade-offs in key size and speed. SLH-DSA is the conservative backup.',
         ],
       },

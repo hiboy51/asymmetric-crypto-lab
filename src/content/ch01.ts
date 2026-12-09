@@ -25,7 +25,7 @@ const ch01: ChapterCopy = {
         ],
         en: [
           'Symmetric encryption uses one key to lock and the same key to unlock. AES and ChaCha20 are the workhorses, and they encrypt the overwhelming majority of the traffic you see online, from bank pages to chat apps, usually without you noticing.',
-          'They are astonishingly fast. A phone chip moves gigabytes per second, so encryption barely registers in the experience. That is why your messages and card numbers are guarded by symmetric ciphers, not by the public-key maths in later chapters. Ciphers like AES protect most of what you send.',
+          'They are astonishingly fast. A phone chip moves gigabytes per second, so encryption barely registers in the experience. That is why your messages and card numbers are guarded by symmetric ciphers, not by the public-key maths in later chapters.',
         ],
       },
       callout: {
