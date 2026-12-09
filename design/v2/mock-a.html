@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="a">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A 暖夜蓝图 · 看得懂的非对称加密 v2</title>
+    <link rel="stylesheet" href="mock.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="container top-in">
+        <a class="brand" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="8.5" cy="12" r="4.6" />
+            <path d="M13.1 12H22M17.8 12v3.4M21 12v2.4" stroke-linecap="square" />
+          </svg>
+          <b>Public-Key Lab</b>
+          <span>看得懂的非对称加密</span>
+        </a>
+        <div class="top-right">
+          <a href="#">术语表</a>
+          <a href="#">自测</a>
+          <div class="lang" role="group" aria-label="语言">
+            <span class="on">中</span><span>EN</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===================== CH 01 ===================== -->
+      <section class="chapter" id="ch01">
+        <div class="container">
+          <header class="ch-head">
+            <div class="ch-meta">
+              <span class="ch-no">01</span>
+              <span class="ch-rule"></span>
+              <span class="ch-kicker">对称加密 · Symmetric encryption</span>
+            </div>
+            <h1 class="ch-title">同一把钥匙，怎么交到对方手里</h1>
+            <p class="ch-lede">
+              对称加密又快又稳，是今天真正干活的那一个。它只有一个前提：两个人得先拥有同一把钥匙——而这件事在公开网络上出奇地难。
+            </p>
+            <div class="ch-meta2">
+              <span>阅读 9 分钟</span><i></i>
+              <span>6 个小节</span><i></i>
+              <span>1 个可操作演示</span><i></i>
+              <span>无需数学基础</span>
+            </div>
+            <span class="ch-numeral" aria-hidden="true">01</span>
+          </header>
+
+          <!-- 1.1 -->
+          <section class="sec" id="s11">
+            <div class="sec-grid">
+              <div class="sec-head">
+                <span class="sec-no">1.1</span>
+                <h3 class="sec-title">快，但只有一把钥匙</h3>
+              </div>
+              <div class="sec-body prose">
+                <p>
+                  对称加密（symmetric encryption）只有一把钥匙：用它上锁，也用它开锁。AES 和 ChaCha20
+                  都属于这一类，今天网页上的流量绝大部分由它们加密。
+                </p>
+                <p>
+                  它快得惊人：AES 的每一步都是简单的位运算，现代 CPU 甚至内置了专门指令（AES-NI），手机芯片每秒能处理上
+                  GB 的数据。也正因为如此，真正保护你聊天记录和银行卡号的，一直是对称加密。
+                </p>
+              </div>
+              <aside class="sec-aside">
+                <div class="aside-card">
+                  <span class="micro">分工 · Division of labour</span>
+                  <p>
+                    非对称算法负责开头——协商密钥、验证身份；对称算法负责干活——加密真正的数据。两套东西不是替代关系。
+                  </p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <!-- 1.2 -->
+          <section class="sec" id="s12">
+            <div class="sec-grid">
+              <div class="sec-head">
+                <span class="sec-no">1.2</span>
+                <h3 class="sec-title">加密是一对互逆的动作</h3>
+              </div>
+              <div class="sec-body prose">
+                <p>
+                  加密不是把内容藏起来，而是按一条明确的规则，把明文改写成密文；解密就是反过来执行同一条规则。规则里那个可以更换的参数，就是钥匙。
+                </p>
+                <p>
+                  它只要求两件事：不知道钥匙时还原不了，知道钥匙时能立刻还原。算法本身可以是公开的——安全性全部押在钥匙上，这条原则以
+                  19 世纪密码学家柯克霍夫（Kerckhoffs）命名。
+                </p>
+                <p>
+                  对称就是加密与解密共用同一把钥匙。它并不「低级」，只是必须先解决一个问题：怎么把钥匙交给对方。
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 1.3 — reworked -->
+          <section class="sec" id="s13">
+            <div class="sec-grid">
+              <div class="sec-head">
+                <span class="sec-no">1.3</span>
+                <h3 class="sec-title">
+                  从凯撒到 AES
+                  <span class="sec-en">From Caesar to AES</span>
+                </h3>
+              </div>
+
+              <div class="sec-body prose">
+                <p>
+                  凯撒位移是两千年前的替换密码：每个字母往后挪 k 位，越过 Z 绕回 A。本章用它当教具，因为每一步都能手算、能当场验证，不需要相信黑盒。
+                </p>
+                <p>
+                  它的钥匙空间很小。字母表只有 26 个字母，位移 0 和 26 都等于没动，所以真正不同的钥匙是 1 到
+                  25 这 25 把。25 次尝试，人眼能试完，计算机只要几微秒。
+                </p>
+              </div>
+
+              <aside class="sec-aside">
+                <div class="aside-card">
+                  <span class="micro">概念 · Key space</span>
+                  <p>
+                    <b>钥匙空间</b>是所有可能钥匙的数量。穷举就是把每一把都试一遍；它的代价随钥匙空间线性增长，而钥匙空间随位数指数增长。
+                  </p>
+                </div>
+              </aside>
+
+              <figure class="figure">
+                <figcaption class="fig-cap">
+                  <span class="micro">表 1 · 四种密码的钥匙空间与穷举代价</span>
+                  <span class="note">横条按指数刻度绘制：25 → 2<sup>56</sup> → 2<sup>128</sup> → 2<sup>256</sup></span>
+                </figcaption>
+                <table class="keyspace">
+                  <thead>
+                    <tr>
+                      <th scope="col">密码</th>
+                      <th scope="col">钥匙空间</th>
+                      <th scope="col">穷举代价</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="cipher">凯撒位移</td>
+                      <td class="space">
+                        <span class="val">25</span><span class="approx">≈ 2<sup>4.6</sup></span>
+                        <span class="bar"><i style="width: 2%"></i></span>
+                      </td>
+                      <td class="cost">数秒内试完，今天毫无安全性</td>
+                    </tr>
+                    <tr>
+                      <td class="cipher">DES</td>
+                      <td class="space">
+                        <span class="val">2<sup>56</sup></span><span class="approx">≈ 7.2 × 10<sup>16</sup></span>
+                        <span class="bar"><i style="width: 22%"></i></span>
+                      </td>
+                      <td class="cost">1998 年专用硬件 56 小时破解，已淘汰</td>
+                    </tr>
+                    <tr>
+                      <td class="cipher">AES-128</td>
+                      <td class="space">
+                        <span class="val">2<sup>128</sup></span><span class="approx">≈ 3.4 × 10<sup>38</sup></span>
+                        <span class="bar"><i style="width: 50%"></i></span>
+                      </td>
+                      <td class="cost">远超宇宙年龄，今天仍安全</td>
+                    </tr>
+                    <tr>
+                      <td class="cipher">AES-256</td>
+                      <td class="space">
+                        <span class="val">2<sup>256</sup></span><span class="approx">≈ 1.2 × 10<sup>77</sup></span>
+                        <span class="bar"><i style="width: 100%"></i></span>
+                      </td>
+                      <td class="cost">远超太阳寿命，今天仍安全</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </figure>
+
+              <div class="read-note">
+                <span class="micro">阅读提示</span>
+                <p>
+                  凯撒位移今天毫无安全性；演示它，是为了看清<b>「钥匙、变换、穷举」三个零件怎么咬合</b>。安全强度来自钥匙空间的大小，而不是算法看起来有多复杂。
+                </p>
+              </div>
+
+              <div class="sec-body prose">
+                <p>
+                  现代对称加密早已不用位移。AES 把数据切成 128 位一块，做多轮替换与置换；ChaCha20
+                  用加法、异或和移位。它们和凯撒的唯一共同点，是加密解密共用一把钥匙。
+                </p>
+                <p>
+                  钥匙空间决定了穷举的代价：25 把钥匙一眨眼就试完，2²⁵⁶
+                  把钥匙试到太阳熄灭也试不完。安全强度来自这个数字，而不是算法看起来有多复杂。
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 1.4 -->
+          <section class="sec" id="s14">
+            <div class="sec-grid">
+              <div class="sec-head">
+                <span class="sec-no">1.4</span>
+                <h3 class="sec-title">绕不开的循环</h3>
+              </div>
+              <div class="sec-body prose">
+                <p>
+                  麻烦出在开头。你要用同一把钥匙加密，就得先让对方拿到这把钥匙。可你怎么安全地把钥匙送过去？再用另一把钥匙加密？那另一把又怎么送？
+                </p>
+                <p>
+                  这就是密钥分发（key distribution）的死结：保护信道需要密钥，送密钥又需要一条已经被保护的信道。见面交换当然可以，但互联网上大多数对话，双方从没见过面。
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 1.5 -->
+          <section class="sec" id="s15">
+            <div class="sec-grid">
+              <div class="sec-head">
+                <span class="sec-no">1.5</span>
+                <h3 class="sec-title">人一多，钥匙就爆炸</h3>
+              </div>
+              <div class="sec-body prose">
+                <p>
+                  假设每两个人都需要一把独立的钥匙。3 个人要 3 把，10 个人要 45 把，1000 个人要 499500
+                  把。每个人还得记住属于自己的那 999 把，丢一把就泄露一对对话。
+                </p>
+                <p>
+                  撤销更麻烦。同事离职、设备丢失、钥匙外泄，你都得通知所有相关的人换新钥匙，而旧密文仍然躺在那儿。规模一大，这套账本本身就成了风险。
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 1.6 -->
+          <section class="sec" id="s16">
+            <div class="sec-grid">
+              <div class="sec-head">
+                <span class="sec-no">1.6</span>
+                <h3 class="sec-title">Eve 就在线上</h3>
+              </div>
+              <div class="sec-body prose">
+                <p>
+                  假设你找到一个信使，把钥匙交过去。公共信道上的窃听者（eavesdropper）——传统上叫
+                  Eve——能看到你们传输的一切，包括那把钥匙。她不需要破解算法，复制一份就够了。
+                </p>
+                <p>
+                  所以我们需要一种奇怪的能力：双方在完全公开的信道上交谈，旁观者听得一清二楚，最后却能拥有一个只有他们知道的秘密。第 3 章的
+                  Diffie–Hellman 就是干这个的。
+                </p>
+              </div>
+              <aside class="sec-aside">
+                <div class="aside-card">
+                  <span class="micro">别被「对称」两个字骗了</span>
+                  <p>
+                    对称加密没有被淘汰。它只是需要一个安全的开头，而这个开头由公钥算法提供。后面每一章讲的技术，最终都是为了让对称加密能安全地开始。
+                  </p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <div class="summary">
+            <div>
+              <span class="micro">本章要点</span>
+              <p>对称加密又快又好，唯一的前提是：你得先有一次安全的机会，把钥匙交到对方手里。</p>
+            </div>
+            <div>
+              <span class="micro">常见误解</span>
+              <p>「对称加密已经过时」是误解。它反而是真正干活的那一个；公钥算法只用来协商密钥和验证身份，代价高、速度慢。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CH 04 + full-width demo ===================== -->
+      <section class="chapter" id="ch04">
+        <div class="container">
+          <header class="ch-head">
+            <div class="ch-meta">
+              <span class="ch-no">04</span>
+              <span class="ch-rule"></span>
+              <span class="ch-kicker">RSA · Public-key encryption</span>
+            </div>
+            <h1 class="ch-title">一把谁都能扣上的锁</h1>
+            <p class="ch-lede">
+              RSA 把上锁的权利发给全世界，只把开锁的权利留在自己手里。它赌的是一件很朴素的事：乘起来容易，拆回去难。
+            </p>
+            <div class="ch-meta2">
+              <span>阅读 11 分钟</span><i></i>
+              <span>5 个小节</span><i></i>
+              <span>1 个可操作演示</span>
+            </div>
+            <span class="ch-numeral" aria-hidden="true">04</span>
+          </header>
+        </div>
+
+        <!-- demo breaks the reading column: 1104px, full-bleed band -->
+        <div class="demo-band" id="demo">
+          <div class="container">
+            <div class="demo-head">
+              <div>
+                <span class="micro">演示 · 数字工作台</span>
+                <h3>把小数字真的锁一遍</h3>
+                <p class="demo-hint">
+                  下面使用教学参数（61 × 53）。每一步都可以单独回放，也可以让播放键自己走完七步。
+                </p>
+              </div>
+              <div class="demo-meta"><i></i>本地计算 · 不上传任何数字</div>
+            </div>
+
+            <div class="bench">
+              <div class="bench-h">
+                <div class="t">
+                  <span class="micro">RSA · 数字工作台</span>
+                  <span class="sub">Tutorial parameters · 教学参数</span>
+                </div>
+                <div class="r">
+                  <span class="pill"><i></i>LOCAL</span>
+                  <span class="pill on">STEP 06 / 07</span>
+                </div>
+              </div>
+
+              <div class="bench-keys">
+                <div class="kc">
+                  <div class="kc-h"><span class="kc-i">01</span><span class="kc-l">p</span><span class="kc-s">素数</span></div>
+                  <div class="kc-v">61</div>
+                </div>
+                <div class="kc">
+                  <div class="kc-h"><span class="kc-i">02</span><span class="kc-l">q</span><span class="kc-s">素数</span></div>
+                  <div class="kc-v">53</div>
+                </div>
+                <div class="kc">
+                  <div class="kc-h"><span class="kc-i">03</span><span class="kc-l">n = p · q</span><span class="kc-s">模数</span></div>
+                  <div class="kc-v">3&thinsp;233</div>
+                </div>
+                <div class="kc">
+                  <div class="kc-h"><span class="kc-i">04</span><span class="kc-l">e</span><span class="kc-s">公钥</span></div>
+                  <div class="kc-v">17</div>
+                </div>
+                <div class="kc">
+                  <div class="kc-h"><span class="kc-i">05</span><span class="kc-l">d</span><span class="kc-s">私钥</span></div>
+                  <div class="kc-v">2&thinsp;753</div>
+                </div>
+              </div>
+
+              <div class="bench-flow">
+                <div class="flow-n">
+                  <span class="l">PLAINTEXT · M</span>
+                  <span class="v">65</span>
+                  <span class="h">「A」的 ASCII 码</span>
+                </div>
+                <div class="arrow"></div>
+                <div class="flow-op">
+                  <span class="l">用 e 上锁</span>
+                  <span class="eq">c <span class="op">=</span> 65<sup>17</sup> <span class="op">mod</span> 3233</span>
+                </div>
+                <div class="arrow"></div>
+                <div class="flow-n c">
+                  <span class="l">CIPHERTEXT · C</span>
+                  <span class="v">2790</span>
+                  <span class="h">已上锁：看不出原文</span>
+                </div>
+              </div>
+
+              <div class="bench-big">
+                <div class="h">
+                  <span class="micro">MODULUS N AT REAL SCALE · <b>1024-BIT / 308 位十进制</b></span>
+                  <span class="n">两个 512-bit 素数相乘（截断显示）</span>
+                </div>
+                <p class="bigint">
+                  <span class="g">897</span><span class="g">634</span><span class="g">817</span><span class="g">956</span><span class="g">105</span><span class="g">347</span><span class="g">703</span><span class="g">189</span><span class="g">649</span><span class="more">…</span><span class="g">575</span><span class="g">071</span><span class="g">539</span><span class="g">643</span><span class="g">547</span><span class="g">609</span>
+                </p>
+              </div>
+
+              <div class="bench-steps">
+                <div class="rail">
+                  <span class="rs done"><span class="n">01</span><span class="t">选两个素数 p、q</span></span>
+                  <span class="rs done"><span class="n">02</span><span class="t">相乘得到 n</span></span>
+                  <span class="rs done"><span class="n">03</span><span class="t">求 φ(n) = 3120</span></span>
+                  <span class="rs done"><span class="n">04</span><span class="t">选定公钥 e</span></span>
+                  <span class="rs done"><span class="n">05</span><span class="t">求出私钥 d</span></span>
+                  <span class="rs on"><span class="n">06</span><span class="t">用 e 把 m 锁成 c</span></span>
+                  <span class="rs"><span class="n">07</span><span class="t">用 d 把 c 解回 m</span></span>
+                </div>
+              </div>
+
+              <div class="bench-ctrl">
+                <div class="controls">
+                  <button class="btn" type="button"><span class="g">←</span>上一步</button>
+                  <button class="btn play" type="button"><span class="g">▶</span>播放</button>
+                  <button class="btn" type="button">下一步<span class="g">→</span></button>
+                </div>
+                <div class="ctrl-cap">
+                  <span class="l">当前</span>
+                  <b>06 · 用公钥 e 上锁：<em>c = 65¹⁷ mod 3233 = 2790</em></b>
+                </div>
+                <span class="ctrl-count">06 / 07</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="container">
+        <div class="foot-in">
+          <div>
+            <span class="micro">看得懂的非对称加密</span>
+            <p>单页滚动，六章逐步回放，中英双语可切换。所有演示在浏览器内计算，不上传任何数字。</p>
+          </div>
+          <div>
+            <span class="micro">章节</span>
+            <a href="#">01 钥匙的困境</a>
+            <a href="#">02 时钟算术与单向函数</a>
+            <a href="#">03 Diffie–Hellman</a>
+            <a href="#">04 RSA</a>
+          </div>
+          <div>
+            <span class="micro">规格</span>
+            <div class="meta">
+              正文 19.5 / 1.85<br />
+              阅读栏 680 px<br />
+              演示面板 1104 px<br />
+              对比度 11.05 : 1
+            </div>
+          </div>
+        </div>
+        <div class="foot-line">
+          <span>© 2026 · 代码 MIT · 文案 CC BY 4.0</span>
+          <span>v2 · 暖夜蓝图 · 设计样张，未上线</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

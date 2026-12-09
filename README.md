@@ -28,8 +28,8 @@
 
 ## 质量
 
-- Lighthouse（移动端，2026-12）：Performance 100 / Accessibility 100 / Best Practices 100 / SEO 100；LCP 0.8s，CLS 0.019
-- 首屏 JS ≈ 102 KB gzip（预算 250 KB），KaTeX 与各章演示按需懒加载
+- Lighthouse（移动端，2026-12）：Performance 100 / Accessibility 100 / Best Practices 100 / SEO 100；LCP 0.8s，CLS 0.018
+- 首屏 JS ≈ 104 KB gzip（预算 250 KB），KaTeX 与各章演示按需懒加载
 - 107 个单元测试 + 40 个 Playwright 用例：axe 无障碍扫描、纯键盘步进、深链还原、390/1440 无横向溢出
 
 ## 本地运行
@@ -63,7 +63,7 @@ tests/                   单元测试与 Playwright 回归
 
 ## 设计
 
-视觉方向「锁匠的夜班」：深墨蓝图纸 + 铜色金属件 + 象牙纸文本，等宽数字作为量具读数。完整规范、色板对比度与组件解剖见 [design/DESIGN.md](design/DESIGN.md)；可点击样张见 `design/mock.html`。
+视觉方向「日间工作台 / Daylight Bench」：暖纸阅读面 + 深色仪器面板，正文 19.5px / 行高 1.85 / 680px 阅读栏，演示面板 1104px 破栏。完整规范、色板对比度与组件解剖见 [design/v2/DESIGN-v2.md](design/v2/DESIGN-v2.md)；可点击样张见 `design/v2/mock-b.html`。
 
 ## 准确性说明
 

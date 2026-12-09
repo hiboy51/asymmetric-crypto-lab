@@ -16,7 +16,7 @@ const TONES = {
 export function Callout({ tone = 'note', title, children, className }: CalloutProps) {
   return (
     <aside className={cn('rounded-md border-l-2 px-4 py-3 text-sm leading-relaxed', TONES[tone], className)}>
-      {title ? <p className="mb-1 font-mono text-[10px] uppercase tracking-[0.18em] text-paper-dim">{title}</p> : null}
+      {title ? <p className="mb-1 font-mono text-[12px] uppercase tracking-[0.18em] text-paper-dim">{title}</p> : null}
       <div className="text-paper-dim">{children}</div>
     </aside>
   );

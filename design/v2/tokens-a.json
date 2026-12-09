@@ -1,0 +1,67 @@
+{
+  "$meta": {
+    "name": "A · 暖夜蓝图 / Warm Night Blueprint",
+    "version": "2.0",
+    "supersedes": "../tokens.json",
+    "status": "proposal — not applied to src/"
+  },
+  "color": {
+    "bg": "#171C23",
+    "bg2": "#1C222A",
+    "surface": "#1D242D",
+    "raised": "#242C36",
+    "line": "#2E3742",
+    "lineStrong": "#3B4552",
+    "strong": "#E7E0D2",
+    "text": "#D6CFC1",
+    "dim": "#B0A99B",
+    "micro": "#948E80",
+    "copper": "#B88361",
+    "copperSoft": "#C99C7B",
+    "copperDeep": "#7A4E35",
+    "teal": "#7FBDB8",
+    "panel": "#12161C",
+    "panel2": "#171D24",
+    "panelLine": "#2A333D",
+    "panelText": "#E7E0D2",
+    "panelDim": "#A8A193",
+    "panelMicro": "#969084",
+    "panelAccent": "#C99C7B",
+    "panelTeal": "#7FBDB8"
+  },
+  "font": {
+    "display": "'Space Grotesk Variable', ui-sans-serif, system-ui, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Menlo, monospace",
+    "scale": {
+      "chapterTitle": "46px",
+      "sectionTitle": "28px",
+      "lede": "21px",
+      "body": "19.5px",
+      "secondary": "15.5px",
+      "note": "16.5px",
+      "micro": "12.5px",
+      "microSm": "12px",
+      "numLg": "40px",
+      "numMd": "30px"
+    },
+    "lineHeight": { "zhBody": "1.85", "enBody": "1.7", "title": "1.2", "section": "1.35", "note": "1.75" },
+    "tracking": { "title": "-0.005em", "micro": "0.14em", "mono": "0.08em" }
+  },
+  "space": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "6": "24px", "8": "32px", "12": "48px", "16": "64px", "24": "96px" },
+  "radius": { "sm": "4px", "md": "8px", "lg": "14px", "pill": "999px" },
+  "shadow": {
+    "panel": "0 24px 60px -40px rgba(0,0,0,0.9)",
+    "metal": "inset 0 1px 0 rgba(255,255,255,0.45)",
+    "focus": "0 0 0 2px rgba(127,189,184,0.6)"
+  },
+  "motion": { "fast": "120ms", "base": "220ms", "slow": "420ms", "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)", "reduced": "0.01ms" },
+  "layout": {
+    "container": "1104px",
+    "measureZh": "680px",
+    "measureEn": "656px",
+    "marginCol": "368px",
+    "columnGap": "56px",
+    "demoWidth": "1104px",
+    "breakpoints": { "mobile": "560px", "tablet": "980px", "desktop": "1180px", "max": "1440px" }
+  }
+}

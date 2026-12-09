@@ -44,6 +44,10 @@ export const messages = {
   score: { zh: '得分', en: 'Score' },
   retryQuiz: { zh: '重做', en: 'Retry' },
   question: { zh: '第', en: 'Question' },
+  readingTime: { zh: '阅读', en: 'Read' },
+  minutes: { zh: '分钟', en: 'min' },
+  sections: { zh: '个小节', en: 'sections' },
+  note: { zh: '提示', en: 'Note' },
   startChapter: { zh: '开始第 1 章', en: 'Start chapter 1' },
 } satisfies Record<string, L10n>;
 

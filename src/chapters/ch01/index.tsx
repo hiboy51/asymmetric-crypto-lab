@@ -216,10 +216,10 @@ export default function Demo() {
       <div className="grid gap-3 sm:grid-cols-2">
         <section aria-label={pick(COPY.plaintext)} className={panelClass(index === 0)}>
           <div className="flex items-baseline justify-between gap-2">
-            <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">
+            <p className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">
               {pick(COPY.plaintext)}
             </p>
-            <span className="font-mono text-[10px] text-paper-dim tabular-nums">
+            <span className="font-mono text-[12px] text-paper-dim tabular-nums">
               <span className="sr-only">{pick(COPY.counterLabel)} </span>
               {text.length}/{MAX_LENGTH}
             </span>
@@ -238,14 +238,14 @@ export default function Demo() {
             spellCheck={false}
             className="mt-2 h-9 w-full rounded-md border border-white/15 bg-ink-950/60 px-2.5 font-mono text-sm text-paper transition-colors duration-200 focus-visible:border-cyan/70 motion-reduce:transition-none"
           />
-          <p id="ch01-input-hint" className="mt-2 text-[11px] leading-snug text-paper-dim">
+          <p id="ch01-input-hint" className="mt-2 text-[12.5px] leading-snug text-paper-dim">
             {text.length === 0 ? pick(COPY.emptyHint) : letters === 0 ? pick(COPY.noLetters) : pick(COPY.lettersOnly)}
           </p>
         </section>
 
         <section aria-label={pick(COPY.ciphertext)} className={panelClass(index === 2 || index === 3)}>
           <div className="flex items-center justify-between gap-2">
-            <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">
+            <p className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">
               {pick(COPY.ciphertext)}
             </p>
             <StatusPill
@@ -276,7 +276,7 @@ export default function Demo() {
           >
             {display === 'idle' ? pick(COPY.idleText) : display === 'cipher' ? ciphertext || '—' : recovered || '—'}
           </p>
-          <p className="mt-1 text-[11px] leading-snug text-paper-dim">
+          <p className="mt-1 text-[12.5px] leading-snug text-paper-dim">
             {display === 'plain'
               ? pick(COPY.recoveredNote)
               : display === 'idle'
@@ -290,7 +290,7 @@ export default function Demo() {
 
       <div className="grid gap-3 sm:grid-cols-2">
         <section aria-label={pick(COPY.key)} className={panelClass(index === 1)}>
-          <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{pick(COPY.key)}</p>
+          <p className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">{pick(COPY.key)}</p>
           <RangeControl
             className="mt-2"
             label={pick(COPY.keyLabel)}
@@ -307,7 +307,7 @@ export default function Demo() {
         </section>
 
         <section aria-label={pick(COPY.channel)} className={panelClass(index === 4)}>
-          <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{pick(COPY.channel)}</p>
+          <p className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">{pick(COPY.channel)}</p>
           <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label={pick(COPY.channel)}>
             <Button
               variant={channel === 'secure' ? 'primary' : 'ghost'}
@@ -326,7 +326,7 @@ export default function Demo() {
               {pick(COPY.tapped)}
             </Button>
           </div>
-          <p className="mt-2 text-[11px] leading-snug text-paper-dim">
+          <p className="mt-2 text-[12.5px] leading-snug text-paper-dim">
             {channel === 'tapped' ? pick(COPY.channelTappedHint) : pick(COPY.channelSecureHint)}
           </p>
         </section>
@@ -335,24 +335,24 @@ export default function Demo() {
       {channel === 'tapped' ? (
         <section aria-label={pick(COPY.eveTitle)} className={panelClass(index === 4)}>
           <div className="flex items-center justify-between gap-2">
-            <p className="font-mono text-[10px] tracking-[0.18em] text-copper-soft uppercase">
+            <p className="font-mono text-[12px] tracking-[0.18em] text-copper-soft uppercase">
               {pick(COPY.eveTitle)}
             </p>
             <StatusPill tone="bad">{pick(COPY.evePill)}</StatusPill>
           </div>
-          <p className="mt-2 text-[11px] leading-snug text-paper-dim">
+          <p className="mt-2 text-[12.5px] leading-snug text-paper-dim">
             {pick(COPY.eveCipherLabel)}
             <span className="font-mono break-all text-paper">{ciphertext || '—'}</span>
           </p>
-          <p className="mt-1 text-[11px] leading-snug text-paper-dim">
+          <p className="mt-1 text-[12.5px] leading-snug text-paper-dim">
             {pick(COPY.eveKeyLabel)}
             <span className="font-mono text-paper">+{shift}</span> · {pick(COPY.eveKeyNote)}
           </p>
-          <p className="mt-1 text-[11px] leading-snug text-paper-dim">{pick(COPY.eveNoKey)}</p>
+          <p className="mt-1 text-[12.5px] leading-snug text-paper-dim">{pick(COPY.eveNoKey)}</p>
           <details className="mt-2">
-            <summary className="cursor-pointer font-mono text-[11px] text-cyan">{pick(COPY.trialSummary)}</summary>
+            <summary className="cursor-pointer font-mono text-[12.5px] text-cyan">{pick(COPY.trialSummary)}</summary>
             <div className="mt-2 flex flex-wrap items-center gap-1">
-              <span className="mr-1 font-mono text-[10px] tracking-[0.14em] text-paper-dim uppercase">
+              <span className="mr-1 font-mono text-[12px] tracking-[0.14em] text-paper-dim uppercase">
                 {pick(COPY.trialLabel)}
               </span>
               {CAESAR_KEYS.map((candidate) => (
@@ -363,7 +363,7 @@ export default function Demo() {
                   aria-label={`${pick(COPY.trialLabel)} ${candidate}`}
                   onClick={() => patch({ trial: candidate })}
                   className={cn(
-                    'grid h-6 min-w-6 place-items-center rounded font-mono text-[10px] tabular-nums transition-colors motion-reduce:transition-none',
+                    'grid h-6 min-w-6 place-items-center rounded font-mono text-[12px] tabular-nums transition-colors motion-reduce:transition-none',
                     trial === candidate
                       ? 'bg-copper text-ink-950'
                       : 'border border-white/10 text-paper-dim hover:border-copper/60 hover:text-paper',
@@ -374,7 +374,7 @@ export default function Demo() {
               ))}
             </div>
             {trial !== undefined ? (
-              <p className="mt-2 font-mono text-[11px] leading-snug break-all text-paper-dim">
+              <p className="mt-2 font-mono text-[12.5px] leading-snug break-all text-paper-dim">
                 <span className="text-cyan">{trial}</span> → {trialText.slice(0, 32)}
                 {trialText.length > 32 ? '…' : ''}{' '}
                 <span className={trialMatches && letters > 0 ? 'text-copper-soft' : 'text-paper-dim'}>
@@ -383,14 +383,14 @@ export default function Demo() {
               </p>
             ) : null}
           </details>
-          <p className="mt-2 text-[11px] leading-snug text-paper-dim">{pick(COPY.aesCompare)}</p>
+          <p className="mt-2 text-[12.5px] leading-snug text-paper-dim">{pick(COPY.aesCompare)}</p>
         </section>
       ) : null}
 
       {index === STEPS.length - 1 ? (
         <div className="rounded-lg border border-copper/70 bg-copper/10 p-4 transition-colors duration-200 motion-reduce:transition-none">
-          <p className="font-mono text-[10px] tracking-[0.18em] text-copper uppercase">{pick(COPY.knotTitle)}</p>
-          <p className="mt-1 text-sm leading-snug text-paper">{pick(COPY.knot)}</p>
+          <p className="font-mono text-[12px] tracking-[0.18em] text-copper uppercase">{pick(COPY.knotTitle)}</p>
+          <p className="mt-1 text-[15px] leading-snug text-paper">{pick(COPY.knot)}</p>
         </div>
       ) : null}
 
@@ -401,14 +401,14 @@ export default function Demo() {
         <Button onClick={() => patch({ display: 'plain' })} disabled={text.length === 0}>
           {pick(COPY.decrypt)}
         </Button>
-        <p className="text-[11px] text-paper-dim tabular-nums sm:ml-auto" aria-live="polite">
+        <p className="text-[12.5px] text-paper-dim tabular-nums sm:ml-auto" aria-live="polite">
           {statusText}
         </p>
       </div>
 
       <StepControls playback={playback} announce={step.label[locale]} />
 
-      <p className="text-sm leading-relaxed text-paper-dim">{pick(step.detail)}</p>
+      <p className="text-[15.5px] leading-[1.7] text-paper-dim">{pick(step.detail)}</p>
     </div>
   );
 }

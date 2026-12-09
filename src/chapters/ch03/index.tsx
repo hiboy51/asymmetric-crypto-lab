@@ -181,7 +181,7 @@ function Cell({ label, value, hot }: { label: string; value: string; hot: boolea
       {hot ? (
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute right-2 bottom-2 font-mono text-[11px] text-copper"
+          className="pointer-events-none absolute right-2 bottom-2 font-mono text-[12.5px] text-copper"
         >
           ▸
         </span>
@@ -251,7 +251,7 @@ export default function Demo() {
             <Cell label={pick(TEXT.pLabel)} value={step.state.p} hot={paramsHot} />
             <Cell label={pick(TEXT.gLabel)} value={step.state.g} hot={paramsHot} />
           </div>
-          <p className="text-[11px] leading-relaxed text-paper-dim">
+          <p className="text-[12.5px] leading-relaxed text-paper-dim">
             {pick(TEXT.modNote)} · {pick(TEXT.markerNote)}
           </p>
         </CompareColumn>
@@ -303,7 +303,7 @@ export default function Demo() {
             <>
               <p
                 className={cn(
-                  'font-mono text-[11px] leading-relaxed break-all',
+                  'font-mono text-[12.5px] leading-relaxed break-all',
                   substituted ? 'text-copper-soft' : 'text-paper-dim',
                 )}
               >
@@ -325,7 +325,7 @@ export default function Demo() {
             </>
           ) : (
             <>
-              <p className="font-mono text-[11px] text-paper-dim">{pick(TEXT.eveUnknowns)}</p>
+              <p className="font-mono text-[12.5px] text-paper-dim">{pick(TEXT.eveUnknowns)}</p>
               {conclusion ? <StatusPill tone="bad">{pick(TEXT.noInvert)}</StatusPill> : null}
             </>
           )}
@@ -334,7 +334,7 @@ export default function Demo() {
 
       <StepControls playback={playback} announce={pick(labelPair)} />
 
-      <p className="text-sm leading-relaxed text-paper-dim">
+      <p className="text-[15.5px] leading-[1.7] text-paper-dim">
         {detailPair ? pick(detailPair) : ''}
       </p>
 

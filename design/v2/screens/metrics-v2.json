@@ -1,0 +1,50 @@
+{
+  "a": {
+    "bodyFont": "19.5px",
+    "bodyLineHeight": 36.08,
+    "bodyRatio": 1.85,
+    "bodyColor": "rgb(214, 207, 193)",
+    "bg": "rgb(23, 28, 35)",
+    "measure": 680,
+    "charsPerLine": 32,
+    "demoWidth": 1104,
+    "kicker": 15.5,
+    "micro": 12.5,
+    "minFont": 12,
+    "scrollHeight": 5218,
+    "ch01": 3381,
+    "ch04": 1299,
+    "overflowX": 0,
+    "mobile": {
+      "scrollHeight": 7906,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "bodyFont": "18px",
+      "demoWidth": 350
+    }
+  },
+  "b": {
+    "bodyFont": "19.5px",
+    "bodyLineHeight": 36.08,
+    "bodyRatio": 1.85,
+    "bodyColor": "rgb(44, 49, 56)",
+    "bg": "rgb(246, 241, 231)",
+    "measure": 680,
+    "charsPerLine": 32,
+    "demoWidth": 1104,
+    "kicker": 15.5,
+    "micro": 12.5,
+    "minFont": 12,
+    "scrollHeight": 5220,
+    "ch01": 3382,
+    "ch04": 1300,
+    "overflowX": 0,
+    "mobile": {
+      "scrollHeight": 7908,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "bodyFont": "18px",
+      "demoWidth": 350
+    }
+  }
+}

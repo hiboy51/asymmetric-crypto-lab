@@ -1,0 +1,67 @@
+{
+  "metrics": {
+    "bodyFont": "18.0625px",
+    "bodyLineHeight": 29.35,
+    "bodyLineHeightRatio": 1.63,
+    "bodyColor": "rgb(195, 183, 162)",
+    "pageBg": "rgb(7, 13, 24)",
+    "sampleWidth": 816,
+    "sampleCharsPerLine": 54,
+    "sampleLines": 2,
+    "columnWidth": 816,
+    "demoWidth": 816,
+    "scrollHeight": 21015,
+    "chapters": [
+      {
+        "id": "ch00",
+        "height": 761
+      },
+      {
+        "id": "ch01",
+        "height": 3104
+      },
+      {
+        "id": "ch02",
+        "height": 2666
+      },
+      {
+        "id": "ch03",
+        "height": 2560
+      },
+      {
+        "id": "ch04",
+        "height": 2900
+      },
+      {
+        "id": "ch05",
+        "height": 2477
+      },
+      {
+        "id": "ch06",
+        "height": 2453
+      }
+    ],
+    "tinyTextNodes": 184,
+    "fontHistogram": [
+      "9px:3",
+      "10px:71",
+      "11px:47",
+      "11.6875px:39",
+      "12.75px:81",
+      "14.399px:25",
+      "14.875px:104",
+      "17px:372",
+      "18.0625px:63",
+      "18.7px:7",
+      "20.57px:192"
+    ],
+    "kickers": 6,
+    "labels": [
+      "11.6875px/2.1"
+    ]
+  },
+  "overflow": {
+    "scrollWidth": 390,
+    "innerWidth": 390
+  }
+}

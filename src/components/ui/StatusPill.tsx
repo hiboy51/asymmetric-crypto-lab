@@ -13,7 +13,7 @@ export function StatusPill({ tone = 'idle', children }: { tone?: StatusTone; chi
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[11px] tracking-wide',
+        'inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[12.5px] tracking-wide',
         TONES[tone],
       )}
       role="status"

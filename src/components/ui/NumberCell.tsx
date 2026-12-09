@@ -24,8 +24,8 @@ export function NumberCell({ label, value, tone = 'default', highlight = false, 
         className,
       )}
     >
-      <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-paper-dim">{label}</div>
-      <div className={cn('mt-1 font-mono text-sm break-all tabular-nums', TONES[tone])}>{groupDigits(value)}</div>
+      <div className="font-mono text-[12px] uppercase tracking-[0.18em] text-paper-dim">{label}</div>
+      <div className={cn('mt-1 font-mono text-[16px] break-all tabular-nums', TONES[tone])}>{groupDigits(value)}</div>
     </div>
   );
 }

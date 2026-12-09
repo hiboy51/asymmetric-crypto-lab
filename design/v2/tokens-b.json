@@ -1,0 +1,67 @@
+{
+  "$meta": {
+    "name": "B · 日间工作台 / Daylight Bench",
+    "version": "2.0",
+    "supersedes": "../tokens.json",
+    "status": "proposal — not applied to src/"
+  },
+  "color": {
+    "bg": "#F6F1E7",
+    "bg2": "#EFE7D9",
+    "surface": "#FBF7EF",
+    "raised": "#F2EBDD",
+    "line": "#DED4C2",
+    "lineStrong": "#B9AB94",
+    "strong": "#1A1E24",
+    "text": "#2C3138",
+    "dim": "#4C525A",
+    "micro": "#5E646C",
+    "copper": "#99532D",
+    "copperSoft": "#B26B43",
+    "copperDeep": "#7A3F22",
+    "teal": "#1F6B70",
+    "panel": "#1A2028",
+    "panel2": "#20272F",
+    "panelLine": "#343C46",
+    "panelText": "#E9E2D4",
+    "panelDim": "#A9A293",
+    "panelMicro": "#979186",
+    "panelAccent": "#C9955F",
+    "panelTeal": "#84C0BC"
+  },
+  "font": {
+    "display": "'Space Grotesk Variable', ui-sans-serif, system-ui, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Menlo, monospace",
+    "scale": {
+      "chapterTitle": "46px",
+      "sectionTitle": "28px",
+      "lede": "21px",
+      "body": "19.5px",
+      "secondary": "15.5px",
+      "note": "16.5px",
+      "micro": "12.5px",
+      "microSm": "12px",
+      "numLg": "40px",
+      "numMd": "30px"
+    },
+    "lineHeight": { "zhBody": "1.85", "enBody": "1.7", "title": "1.2", "section": "1.35", "note": "1.75" },
+    "tracking": { "title": "-0.005em", "micro": "0.14em", "mono": "0.08em" }
+  },
+  "space": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "6": "24px", "8": "32px", "12": "48px", "16": "64px", "24": "96px" },
+  "radius": { "sm": "4px", "md": "8px", "lg": "14px", "pill": "999px" },
+  "shadow": {
+    "panel": "0 30px 70px -48px rgba(60,42,22,0.55)",
+    "metal": "inset 0 1px 0 rgba(255,255,255,0.45)",
+    "focus": "0 0 0 2px rgba(31,107,112,0.55)"
+  },
+  "motion": { "fast": "120ms", "base": "220ms", "slow": "420ms", "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)", "reduced": "0.01ms" },
+  "layout": {
+    "container": "1104px",
+    "measureZh": "680px",
+    "measureEn": "656px",
+    "marginCol": "368px",
+    "columnGap": "56px",
+    "demoWidth": "1104px",
+    "breakpoints": { "mobile": "560px", "tablet": "980px", "desktop": "1180px", "max": "1440px" }
+  }
+}

@@ -8,13 +8,37 @@ export interface Callout {
   text: L10n;
 }
 
+export interface AsideCard {
+  label: L10n;
+  text: L10n;
+}
+
+export interface TableRow {
+  cells: L10n[];
+  /** 0–256 log2 scale, used to draw the key-space bar. */
+  bar?: number;
+  accent?: boolean;
+}
+
+export interface DataTable {
+  caption: L10n;
+  columns: L10n[];
+  rows: TableRow[];
+  note?: L10n;
+}
+
 export interface Section {
   heading: L10n;
-  /** Paragraphs, in reading order. */
+  /** Paragraphs before an optional full-width table, in reading order. */
   body: L10n<string[]>;
+  /** Paragraphs that continue after the table. */
+  bodyAfter?: L10n<string[]>;
   callout?: Callout;
+  /** Margin note rendered in the right column on desktop, stacked on mobile. */
+  aside?: AsideCard;
   /** Optional inline formula rendered with KaTeX, e.g. "c = m^{e} \\bmod n". */
   formula?: L10n;
+  table?: DataTable;
 }
 
 export interface ChapterCopy {

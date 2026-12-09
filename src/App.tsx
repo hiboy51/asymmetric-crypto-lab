@@ -84,19 +84,17 @@ function Page() {
   }, []);
 
   return (
-    <div id="top" className="min-h-dvh bg-ink-950 text-paper">
+    <div id="top" className="min-h-dvh bg-page text-text">
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-paper focus:px-3 focus:py-2 focus:text-ink-950"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-strong focus:px-3 focus:py-2 focus:text-page"
       >
         {t('skipToContent')}
       </a>
       <Header />
       <ChapterRail chapters={chapters} />
       <main id="main">
-        {hero ? (
-          <Hero copy={hero} demo={<DemoSlot chapterId={hero.id} fallback={t('demoPending')} />} />
-        ) : null}
+        {hero ? <Hero copy={hero} demo={<DemoSlot chapterId={hero.id} fallback={t('demoPending')} />} /> : null}
 
         {body.map((chapter) => (
           <ChapterLayout

@@ -29,8 +29,8 @@ export function RangeControl({
   return (
     <div className={cn('space-y-2', className)}>
       <div className="flex items-baseline justify-between gap-3">
-        <label className="font-mono text-[11px] uppercase tracking-[0.16em] text-paper-dim">{label}</label>
-        <output className="font-mono text-sm text-copper-soft tabular-nums">{formatValue(value)}</output>
+        <label className="font-mono text-[12.5px] uppercase tracking-[0.14em] text-paper-dim">{label}</label>
+        <output className="font-mono text-[15px] text-copper-soft tabular-nums">{formatValue(value)}</output>
       </div>
       <Slider.Root
         className="relative flex h-6 touch-none items-center select-none"

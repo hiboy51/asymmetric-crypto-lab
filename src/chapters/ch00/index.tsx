@@ -127,7 +127,7 @@ export default function Demo() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">
+        <p className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">
           {pick({ zh: '可操作演示', en: 'interactive' })}
         </p>
         {keys ? (
@@ -149,7 +149,7 @@ export default function Demo() {
                 active ? 'border-copper/70 bg-copper/10' : done ? 'border-white/10 bg-white/5' : 'border-white/10',
               )}
             >
-              <p className="flex items-center gap-2 font-mono text-[11px] text-paper-dim">
+              <p className="flex items-center gap-2 font-mono text-[12.5px] text-paper-dim">
                 <span className={active ? 'text-copper' : 'text-paper-dim'}>{String(step + 1).padStart(2, '0')}</span>
                 <span className={active ? 'text-paper' : 'text-paper-dim'}>{title}</span>
               </p>
@@ -172,7 +172,7 @@ export default function Demo() {
                     className="w-full rounded border border-white/15 bg-ink-950/60 px-3 py-2 text-sm text-paper outline-none focus:border-cyan/60"
                   />
                   <div className="mt-2 flex items-center justify-between">
-                    <span className="font-mono text-[10px] text-paper-dim">{text.length} / 190</span>
+                    <span className="font-mono text-[12px] text-paper-dim">{text.length} / 190</span>
                     <Button variant="primary" onClick={() => go(1)}>
                       {pick({ zh: '下一步', en: 'Next' })}
                     </Button>
@@ -184,12 +184,12 @@ export default function Demo() {
                 <div className="mt-2 space-y-2">
                   <div className="grid gap-2 sm:grid-cols-2">
                     <div className="rounded border border-cyan/40 bg-cyan/5 px-2 py-1.5">
-                      <p className="font-mono text-[10px] text-cyan">{pick({ zh: '公钥 · 公开', en: 'Public key · shared' })}</p>
-                      <p className="mt-1 font-mono text-[11px] break-all text-paper-dim">{fingerprint || '…'}</p>
+                      <p className="font-mono text-[12px] text-cyan">{pick({ zh: '公钥 · 公开', en: 'Public key · shared' })}</p>
+                      <p className="mt-1 font-mono text-[12.5px] break-all text-paper-dim">{fingerprint || '…'}</p>
                     </div>
                     <div className="rounded border border-white/15 bg-ink-950/60 px-2 py-1.5">
-                      <p className="font-mono text-[10px] text-copper">{pick({ zh: '私钥 · 只在你手里', en: 'Private key · yours only' })}</p>
-                      <p className="mt-1 font-mono text-[11px] text-paper-dim">••••••••••••••••</p>
+                      <p className="font-mono text-[12px] text-copper">{pick({ zh: '私钥 · 只在你手里', en: 'Private key · yours only' })}</p>
+                      <p className="mt-1 font-mono text-[12.5px] text-paper-dim">••••••••••••••••</p>
                     </div>
                   </div>
                   <Button variant="primary" onClick={() => go(2)} disabled={!keys}>
@@ -214,7 +214,7 @@ export default function Demo() {
 
               {step === 3 && active ? (
                 <div className="mt-2 space-y-2">
-                  <p className="font-mono text-[11px] text-paper-dim break-all">
+                  <p className="font-mono text-[12.5px] text-paper-dim break-all">
                     {cipher ? `${cipher.slice(0, 64)}…` : '…'}
                   </p>
                   <div className="flex flex-wrap items-center gap-2">

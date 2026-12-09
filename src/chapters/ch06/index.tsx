@@ -271,7 +271,7 @@ function Bar({ label, valueText, percent, tone = 'copper', note }: BarProps) {
   return (
     <div>
       <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-        <p className="font-mono text-[10px] tracking-[0.16em] text-paper-dim uppercase">{label}</p>
+        <p className="font-mono text-[12px] tracking-[0.16em] text-paper-dim uppercase">{label}</p>
         <p className="font-mono text-xs text-paper tabular-nums">{valueText}</p>
       </div>
       <div
@@ -287,7 +287,7 @@ function Bar({ label, valueText, percent, tone = 'copper', note }: BarProps) {
           style={{ width: `${Math.min(100, Math.max(percent, 2))}%` }}
         />
       </div>
-      {note ? <p className="mt-1 text-[11px] leading-snug text-paper-dim">{note}</p> : null}
+      {note ? <p className="mt-1 text-[12.5px] leading-snug text-paper-dim">{note}</p> : null}
     </div>
   );
 }
@@ -336,7 +336,7 @@ export default function Demo() {
                 })}
               </caption>
               <thead>
-                <tr className="font-mono text-[10px] tracking-[0.14em] text-paper-dim uppercase">
+                <tr className="font-mono text-[12px] tracking-[0.14em] text-paper-dim uppercase">
                   <th scope="col" className="px-1.5 py-1.5 font-normal sm:px-2">
                     {pick({ zh: '算法', en: 'Algorithm' })}
                   </th>
@@ -366,16 +366,16 @@ export default function Demo() {
                       <th
                         scope="row"
                         className={cn(
-                          'px-1.5 py-2 font-mono text-[11px] font-normal sm:px-2 sm:text-xs',
+                          'px-1.5 py-2 font-mono text-[12.5px] font-normal sm:px-2 sm:text-xs',
                           isSelected ? 'text-copper-soft' : 'text-paper',
                         )}
                       >
                         {item.family}
                       </th>
-                      <td className="hidden px-1.5 py-2 text-[11px] text-paper-dim sm:table-cell sm:px-2 sm:text-xs">
+                      <td className="hidden px-1.5 py-2 text-[12.5px] text-paper-dim sm:table-cell sm:px-2 sm:text-xs">
                         {pick(item.params)}
                       </td>
-                      <td className="px-1.5 py-2 font-mono text-[11px] whitespace-nowrap text-paper tabular-nums sm:px-2 sm:text-xs">
+                      <td className="px-1.5 py-2 font-mono text-[12.5px] whitespace-nowrap text-paper tabular-nums sm:px-2 sm:text-xs">
                         {item.strength}
                       </td>
                       <td className="px-1.5 py-2 text-right sm:px-2">
@@ -387,7 +387,7 @@ export default function Demo() {
                           }`}
                           onClick={() => setSelectedRow(index)}
                           className={cn(
-                            'rounded-md border px-2 py-1 font-mono text-[10px] tracking-wider uppercase transition-colors motion-reduce:transition-none',
+                            'rounded-md border px-2 py-1 font-mono text-[12px] tracking-wider uppercase transition-colors motion-reduce:transition-none',
                             isSelected
                               ? 'border-copper/70 bg-copper/10 text-copper-soft'
                               : 'border-white/15 text-paper-dim hover:border-copper/50 hover:text-paper',
@@ -405,12 +405,12 @@ export default function Demo() {
 
           <div className="rounded-lg border border-white/10 bg-ink-900/40 p-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="font-mono text-[11px] tracking-[0.16em] text-paper uppercase">
+              <p className="font-mono text-[12.5px] tracking-[0.16em] text-paper uppercase">
                 {pick({ zh: '已选', en: 'Selected' })} · {row.family}
               </p>
               <StatusPill tone={row.bits >= 128 ? 'ok' : 'bad'}>{row.strength}</StatusPill>
             </div>
-            <p className="mt-2 text-sm leading-relaxed text-paper-dim">{pick(row.note)}</p>
+            <p className="mt-2 text-[15.5px] leading-[1.7] text-paper-dim">{pick(row.note)}</p>
           </div>
         </div>
       ) : null}
@@ -559,7 +559,7 @@ export default function Demo() {
       {/* ---------------------------------------------------------- step 5 */}
       {playback.index === 4 ? (
         <div className="space-y-3">
-          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[10px] tracking-[0.14em] uppercase">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[12px] tracking-[0.14em] uppercase">
             <span className="text-copper">2024-08</span>
             <span className="text-paper">{pick({ zh: '三份标准定稿', en: 'standards final' })}</span>
             <span className="h-px min-w-3 flex-1 bg-white/15" aria-hidden="true" />
@@ -570,7 +570,7 @@ export default function Demo() {
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
             {PQC_STANDARDS.map((item) => (
               <div key={item.id} className="rounded-lg border border-white/10 bg-ink-900/40 p-3">
-                <p className="font-mono text-[10px] tracking-[0.16em] text-copper uppercase">{item.fips}</p>
+                <p className="font-mono text-[12px] tracking-[0.16em] text-copper uppercase">{item.fips}</p>
                 <p className="mt-1 font-mono text-sm text-paper">{item.name}</p>
                 <p className="mt-1 text-xs leading-snug text-paper-dim">{pick(item.role)}</p>
               </div>
@@ -585,10 +585,10 @@ export default function Demo() {
             })}
             className="rounded-lg border border-white/10 bg-ink-900/40 p-3"
           >
-            <p className="font-mono text-[10px] tracking-[0.16em] text-paper-dim uppercase">
+            <p className="font-mono text-[12px] tracking-[0.16em] text-paper-dim uppercase">
               {pick({ zh: '混合密钥交换', en: 'Hybrid key exchange' })}
             </p>
-            <div className="mt-2 flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+            <div className="mt-2 flex flex-wrap items-center gap-1.5 font-mono text-[12.5px]">
               <span className="rounded border border-cyan/40 bg-cyan/5 px-2 py-1 text-cyan">X25519</span>
               <span className="text-paper-dim" aria-hidden="true">
                 +
@@ -605,7 +605,7 @@ export default function Demo() {
                 {pick({ zh: '会话密钥', en: 'session key' })}
               </span>
             </div>
-            <p className="mt-2 text-[11px] leading-snug text-paper-dim">
+            <p className="mt-2 text-[12.5px] leading-snug text-paper-dim">
               {pick({
                 zh: '两半都破才算破：只要有一条曲线撑住，连接就仍然安全。',
                 en: 'An attacker must break both halves; as long as one curve holds, the connection holds.',
@@ -643,9 +643,9 @@ export default function Demo() {
 
       <StepControls playback={playback} announce={step.title[locale]} />
 
-      <p className="text-sm leading-relaxed text-paper-dim">{step.detail[locale]}</p>
+      <p className="text-[15.5px] leading-[1.7] text-paper-dim">{step.detail[locale]}</p>
 
-      <p className="font-mono text-[10px] leading-relaxed text-paper-dim">{pick(SOURCE_NOTE)}</p>
+      <p className="font-mono text-[12px] leading-relaxed text-paper-dim">{pick(SOURCE_NOTE)}</p>
     </div>
   );
 }

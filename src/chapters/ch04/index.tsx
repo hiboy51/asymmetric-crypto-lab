@@ -44,7 +44,7 @@ interface ParamSelectProps {
 function ParamSelect({ id, label, value, options, onChange, optionLabel, className }: ParamSelectProps) {
   return (
     <div className={className}>
-      <label htmlFor={id} className="block font-mono text-[10px] uppercase tracking-[0.18em] text-paper-dim">
+      <label htmlFor={id} className="block font-mono text-[12px] uppercase tracking-[0.18em] text-paper-dim">
         {label}
       </label>
       <select
@@ -367,7 +367,7 @@ export default function Demo() {
               aria-checked={tampered}
               onClick={toggleTamper}
               className={cn(
-                'inline-flex items-center gap-2 rounded-md border px-2.5 py-1.5 font-mono text-[11px] tracking-wide transition-colors motion-reduce:transition-none',
+                'inline-flex items-center gap-2 rounded-md border px-2.5 py-1.5 font-mono text-[12.5px] tracking-wide transition-colors motion-reduce:transition-none',
                 tampered ? 'border-copper/70 bg-copper/10 text-copper-soft' : 'border-white/15 text-paper-dim hover:border-copper/50',
               )}
             >
@@ -445,7 +445,7 @@ export default function Demo() {
           <NumberBoard items={boardItems} columns={4} />
           <div>
             <StepControls playback={displayPlayback} announce={pick(activeStep.label)} />
-            <p className="mt-3 text-sm leading-relaxed text-paper-dim">
+            <p className="mt-3 text-[15.5px] leading-[1.7] text-paper-dim">
               {activeStep.detail ? pick(activeStep.detail) : ''}
             </p>
           </div>
@@ -455,7 +455,7 @@ export default function Demo() {
       <section className="space-y-2 rounded-lg border border-white/10 bg-ink-900/40 p-3">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-2">
-            <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">
+            <p className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">
               {pick({ zh: '真实规模 · RSA-2048 + OAEP', en: 'Real scale · RSA-2048 + OAEP' })}
             </p>
             {real ? <StatusPill tone="ok">{pick({ zh: '已完成', en: 'Done' })}</StatusPill> : null}
@@ -479,7 +479,7 @@ export default function Demo() {
               zh: '当前页面不在安全上下文（HTTPS 或 localhost）里，浏览器没有提供 WebCrypto，真实密钥生成不了。上面的教学演示不受影响。',
               en: 'This page is not in a secure context (HTTPS or localhost), so the browser withholds WebCrypto and no real key can be generated. The toy demo above still works.',
             })}
-            <span className="mt-1 block font-mono text-[11px] break-all text-copper-soft">{realError}</span>
+            <span className="mt-1 block font-mono text-[12.5px] break-all text-copper-soft">{realError}</span>
           </Callout>
         ) : null}
 

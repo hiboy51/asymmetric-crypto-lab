@@ -70,7 +70,7 @@ export function StepControls({ playback, announce, showPlay = true, className }:
             ⟲
           </Button>
         )}
-        <p className="ml-auto font-mono text-xs text-paper-dim tabular-nums" aria-live="polite" aria-atomic="true">
+        <p className="ml-auto font-mono text-[12.5px] text-paper-dim tabular-nums" aria-live="polite" aria-atomic="true">
           {formatStep(locale, index, total)}
           {announce ? <span className="text-paper"> · {announce}</span> : null}
         </p>

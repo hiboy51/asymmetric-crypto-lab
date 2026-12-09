@@ -8,8 +8,8 @@ export function ChapterRail({ chapters }: { chapters: ChapterCopy[] }) {
   const route = useRouteState();
 
   return (
-    <nav aria-label={t('chapters')} className="border-b border-line-1 bg-ink-950/70">
-      <ol className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-6 py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+    <nav aria-label={t('chapters')} className="border-b border-line bg-page/75">
+      <ol className="mx-auto flex max-w-page gap-1 overflow-x-auto px-6 [mask-image:linear-gradient(to_right,black_90%,transparent)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {chapters.map((chapter) => {
           const active = route.chapterId === chapter.id;
           return (
@@ -18,12 +18,14 @@ export function ChapterRail({ chapters }: { chapters: ChapterCopy[] }) {
                 href={`#/${chapter.id}/0`}
                 aria-current={active ? 'true' : undefined}
                 className={cn(
-                  'flex items-center gap-2 rounded px-2 py-1 font-mono text-[11px] transition-colors',
-                  active ? 'bg-white/10 text-paper' : 'text-paper-dim hover:text-paper',
+                  'flex items-center gap-2 border-b-2 px-2 py-2 font-mono text-[12.5px] transition-colors',
+                  active
+                    ? 'border-copper text-strong'
+                    : 'border-transparent text-dim hover:text-strong',
                 )}
               >
-                <span className={active ? 'text-copper' : 'text-paper-dim'}>{chapter.number}</span>
-                <span className="max-w-[9rem] truncate">{chapter.title[locale]}</span>
+                <span className={active ? 'text-copper' : 'text-faint'}>{chapter.number}</span>
+                <span className="max-w-[10rem] truncate">{chapter.title[locale]}</span>
               </a>
             </li>
           );

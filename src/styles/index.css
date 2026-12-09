@@ -1,34 +1,67 @@
 @import 'tailwindcss';
 
 /*
- * Design tokens — source of truth: design/tokens.json (direction A, "锁匠的夜班").
- * Components must use these semantic utilities and never hard-code hex values.
+ * Design tokens v2 — direction B "日间工作台 / Daylight Bench".
+ * Source of truth: design/v2/tokens-b.json and design/v2/DESIGN-v2.md.
+ *
+ * Page = warm paper (light). Demos live inside .instrument-panel, a dark
+ * "instrument" surface that re-scopes the legacy ink/paper tokens so the demo
+ * components keep their markup without knowing about the theme.
  */
 @theme {
-  /* Ink scale */
-  --color-ink-950: #070d18;
-  --color-ink-900: #0a1220;
-  --color-ink-850: #0d1727;
-  --color-ink-800: #101c2e;
-  --color-ink-700: #17263c;
-  --color-ink-600: #22334b;
-  --color-ink-500: #2e425c;
+  /* Paper surface */
+  --color-page: #f6f1e7;
+  --color-page-2: #efe7d9;
+  --color-surface: #fbf7ef;
+  --color-raised: #f2ebdd;
+  --color-line: #ded4c2;
+  --color-line-strong: #b9ab94;
 
-  /* Text */
-  --color-paper: #f3ede1;
-  --color-paper-dim: #c3b7a2;
-  --color-paper-faint: #9c9585;
+  /* Page text */
+  --color-strong: #1a1e24;
+  --color-text: #2c3138;
+  --color-dim: #4c525a;
+  --color-faint: #5e646c;
 
-  /* Accents */
-  --color-copper: #c97b4a;
-  --color-copper-soft: #e0a077;
-  --color-copper-deep: #8a4e2c;
-  --color-cyan: #6fd3d8;
+  /* Page accents */
+  --color-copper: #99532d;
+  --color-copper-soft: #b26b43;
+  --color-copper-deep: #7a3f22;
+  --color-teal: #1f6b70;
+  --color-on-accent: #f6f1e7;
 
-  /* Lines */
-  --color-line-1: rgb(243 237 225 / 0.1);
-  --color-line-2: rgb(243 237 225 / 0.16);
-  --color-line-copper: rgb(201 123 74 / 0.42);
+  /* Context-sensitive control colours (button chroma flips on the dark panel) */
+  --btn-primary-hover: #7a3f22;
+  --btn-ghost-fg: #4c525a;
+  --btn-ghost-border: #b9ab94;
+  --btn-ghost-hover: #1a1e24;
+  --btn-subtle-bg: #efe7d9;
+  --btn-subtle-fg: #4c525a;
+
+  /* Instrument panel (dark) */
+  --color-panel: #1a2028;
+  --color-panel-2: #20272f;
+  --color-panel-line: #343c46;
+  --color-panel-text: #e9e2d4;
+  --color-panel-dim: #a9a293;
+  --color-panel-micro: #979186;
+  --color-panel-accent: #c9955f;
+  --color-panel-teal: #84c0bc;
+
+  /* Legacy panel aliases (demos use these; values describe the dark panel) */
+  --color-ink-950: #141a21;
+  --color-ink-900: #1a2028;
+  --color-ink-850: #1e252d;
+  --color-ink-800: #232b34;
+  --color-ink-700: #2b333d;
+  --color-ink-600: #37404b;
+  --color-ink-500: #46515d;
+  --color-paper: #e9e2d4;
+  --color-paper-dim: #a9a293;
+  --color-paper-faint: #979186;
+  --color-cyan: #84c0bc;
+  --color-line-1: rgb(233 226 212 / 0.12);
+  --color-line-2: rgb(233 226 212 / 0.2);
 
   /* Type */
   --font-display:
@@ -36,24 +69,30 @@
     'Microsoft YaHei', sans-serif;
   --font-mono: ui-monospace, 'SFMono-Regular', 'Menlo', 'Consolas', monospace;
 
-  --text-display-xl: clamp(2.375rem, 3.6vw + 1.1rem, 4.25rem);
-  --text-display-l: clamp(2rem, 2.9vw + 1.2rem, 3.75rem);
-  --text-h2: clamp(1.5rem, 1.6vw + 1.1rem, 2.5rem);
-  --text-h3: clamp(1.25rem, 0.6vw + 1.1rem, 1.625rem);
-  --text-lede: clamp(0.9375rem, 0.6vw + 0.7rem, 1.1rem);
-  --text-body: clamp(1rem, 0.2vw + 0.95rem, 1.0625rem);
-  --text-micro: 0.6875rem;
-  --text-bigint: 0.90625rem;
+  --text-chapter: 46px;
+  --text-section: 28px;
+  --text-lede: 21px;
+  --text-body: 19.5px;
+  --text-sec: 15.5px;
+  --text-note: 16.5px;
+  --text-micro: 12.5px;
+  --text-microsm: 12px;
+  --text-num-lg: 40px;
+  --text-num-md: 30px;
+  --text-display-xl: clamp(2.75rem, 3.2vw + 1.4rem, 4.25rem);
 
   /* Shape */
   --radius-sm: 4px;
-  --radius-md: 10px;
-  --radius-lg: 18px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
 
-  --shadow-panel: inset 0 1px 0 rgb(243 237 225 / 0.06), 0 30px 60px -40px rgb(0 0 0 / 0.85);
-  --shadow-metal:
-    inset 0 1px 0 rgb(243 237 225 / 0.5), inset 0 -1px 0 rgb(7 13 24 / 0.4),
-    0 10px 24px -14px rgb(0 0 0 / 0.9);
+  --shadow-panel: 0 30px 70px -48px rgb(60 42 22 / 0.55);
+  --shadow-metal: inset 0 1px 0 rgb(255 255 255 / 0.45);
+
+  /* Layout */
+  --container-page: 1104px;
+  --container-measure: 680px;
+  --container-measure-en: 656px;
 
   /* Motion */
   --ease-out-expo: cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -61,10 +100,11 @@
 
 @layer base {
   html {
-    background-color: var(--color-ink-950);
-    color: var(--color-paper);
+    background-color: var(--color-page);
+    color: var(--color-text);
     font-family: var(--font-display);
-    font-size: 17px;
+    font-size: 16px;
+    line-height: 1.85;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     scroll-behavior: smooth;
@@ -73,28 +113,35 @@
   body {
     margin: 0;
     min-height: 100dvh;
-    line-height: 1.75;
-    background-color: var(--color-ink-950);
+    background-color: var(--color-page);
+    line-break: strict;
+    overflow-wrap: break-word;
   }
 
   html[lang='en'] body {
-    line-height: 1.6;
+    line-height: 1.7;
   }
 
   h1,
   h2,
   h3 {
+    color: var(--color-strong);
     font-weight: 500;
+    letter-spacing: -0.005em;
     text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   ::selection {
     background-color: var(--color-copper);
-    color: var(--color-ink-950);
+    color: var(--color-page);
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-cyan);
+    outline: 2px solid var(--color-teal);
     outline-offset: 3px;
   }
 
@@ -114,54 +161,83 @@
 }
 
 @layer utilities {
-  /* Fine 32px grid + copper 128px master grid + two soft light pools. */
-  .blueprint {
-    background-color: var(--color-ink-950);
-    background-image:
-      radial-gradient(1100px 620px at 74% 14%, rgb(201 123 74 / 0.1), transparent 64%),
-      radial-gradient(900px 520px at 6% 96%, rgb(111 211 216 / 0.045), transparent 62%),
-      linear-gradient(to right, rgb(243 237 225 / 0.038) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(243 237 225 / 0.038) 1px, transparent 1px),
-      linear-gradient(to right, rgb(201 123 74 / 0.075) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(201 123 74 / 0.055) 1px, transparent 1px);
-    background-size:
-      auto,
-      auto,
-      32px 32px,
-      32px 32px,
-      128px 128px,
-      128px 128px;
+  /* Dark instrument surface: demos keep using ink/paper/copper tokens, which
+     are re-scoped here so the same markup reads correctly on paper. */
+  .instrument-panel {
+    --color-ink-950: #141a21;
+    --color-ink-900: #1a2028;
+    --color-ink-850: #1e252d;
+    --color-ink-800: #232b34;
+    --color-ink-700: #2b333d;
+    --color-ink-600: #37404b;
+    --color-ink-500: #46515d;
+    --color-paper: #e9e2d4;
+    --color-paper-dim: #a9a293;
+    --color-paper-faint: #979186;
+    --color-copper: #c9955f;
+    --color-copper-soft: #d8ac7c;
+    --color-copper-deep: #8f5f3a;
+    --color-cyan: #84c0bc;
+    --color-line-1: rgb(233 226 212 / 0.12);
+    --color-line-2: rgb(233 226 212 / 0.2);
+    --color-on-accent: #171c23;
+    --btn-primary-hover: #d8ac7c;
+    --btn-ghost-fg: #a9a293;
+    --btn-ghost-border: #3f4a55;
+    --btn-ghost-hover: #e9e2d4;
+    --btn-subtle-bg: #232b34;
+    --btn-subtle-fg: #a9a293;
+
+    background-color: var(--color-panel);
+    color: var(--color-panel-text);
+    border: 1px solid var(--color-panel-line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-panel);
+  }
+
+  .demo-band {
+    background:
+      radial-gradient(900px 420px at 70% 0%, rgb(153 83 45 / 0.08), transparent 70%),
+      var(--color-page-2);
   }
 
   .label-micro {
     font-family: var(--font-mono);
     font-size: var(--text-micro);
-    letter-spacing: 0.18em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
   }
 
-  .corner-screws::before,
-  .corner-screws::after {
-    content: '';
-    position: absolute;
-    width: 5px;
-    height: 5px;
-    border-radius: 9999px;
-    background: var(--color-copper-deep);
-    box-shadow: inset 0 1px 1px rgb(243 237 225 / 0.35);
-    top: 10px;
+  /* Chapter numeral is painted via ::before so it is decoration, not text that
+     axe would check for contrast. */
+  .chapter-numeral::before {
+    content: attr(data-number);
+    font-family: var(--font-mono);
+    font-size: 132px;
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    font-weight: 500;
+    color: var(--color-raised);
   }
 
-  .corner-screws::before {
-    left: 10px;
+  .numeral-lg {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: var(--text-num-lg);
+    line-height: 1;
+    letter-spacing: 0.01em;
   }
+}
 
-  .corner-screws::after {
-    right: 10px;
-  }
-
-  .scrollbar-thin {
-    scrollbar-width: thin;
-    scrollbar-color: var(--color-ink-600) transparent;
+/* Mobile type scale: the 680px measure becomes 342px, so the desktop sizes
+   would produce 17 characters per line and a 46px title that breaks badly. */
+@media (max-width: 640px) {
+  :root {
+    --text-display-xl: 38px;
+    --text-chapter: 36px;
+    --text-section: 24px;
+    --text-lede: 19px;
+    --text-body: 18px;
+    --text-note: 15.5px;
   }
 }

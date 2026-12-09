@@ -3,7 +3,7 @@ import type { ChapterCopy } from './types';
 const ch01: ChapterCopy = {
   id: 'ch01',
   number: '01',
-  kicker: { zh: '第 01 章 · 对称加密', en: 'Chapter 01 · Symmetric encryption' },
+  kicker: { zh: '对称加密 · Symmetric encryption', en: 'Symmetric encryption' },
   title: {
     zh: '同一把钥匙，怎么交到对方手里',
     en: 'One key, and no safe way to hand it over',
@@ -28,9 +28,8 @@ const ch01: ChapterCopy = {
           'They are astonishingly fast: AES rounds are simple bit operations, and modern CPUs even ship dedicated instructions (AES-NI), so a phone chip moves gigabytes per second and encryption barely registers in the experience. That is why your messages and card numbers are guarded by symmetric ciphers, not by the public-key maths in later chapters.',
         ],
       },
-      callout: {
-        tone: 'note',
-        title: { zh: '分工', en: 'The division of labour' },
+      aside: {
+        label: { zh: '分工 · Division of labour', en: 'Division of labour' },
         text: {
           zh: '非对称算法负责开头——协商密钥、验证身份；对称算法负责干活——加密真正的数据。两套东西不是替代关系。',
           en: 'Public-key algorithms open the conversation: agreeing on a key, checking an identity. Symmetric algorithms carry it. One does not replace the other.',
@@ -45,42 +44,101 @@ const ch01: ChapterCopy = {
       body: {
         zh: [
           '加密不是把内容藏起来，而是按一条明确的规则，把明文改写成密文；解密就是反过来执行同一条规则。规则里那个可以更换的参数，就是钥匙。',
-          '它只要求两件事：不知道钥匙时还原不了，知道钥匙时能立刻还原。算法本身可以是公开的——安全性全部押在钥匙上，这条原则以 19 世纪密码学家柯克霍夫（Kerckhoffs）命名。',
+          '它只要求两件事：不知道钥匙时还原不了，知道钥匙时能立刻还原。算法本身可以是公开的，安全性全部押在钥匙上。',
           '对称就是加密与解密共用同一把钥匙。它并不「低级」，只是必须先解决一个问题：怎么把钥匙交给对方。',
         ],
         en: [
           'Encryption does not hide content; it rewrites plaintext into ciphertext by an explicit rule, and decryption runs that rule backwards. The dial inside the rule is the key.',
-          'Two requirements follow: without the key it must be impractical to reverse, and with the key it must be instant. The algorithm itself can be public, because the security rides entirely on the key — a principle named after the 19th-century cryptographer Kerckhoffs.',
+          'Two requirements follow: without the key it must be impractical to reverse, and with the key it must be instant. The algorithm itself can be public, because the security rides entirely on the key.',
           'Symmetric means one key does both jobs. It is not a weaker idea; it simply has a delivery problem: how do you get the key to the other side?',
         ],
+      },
+      aside: {
+        label: { zh: '原则 · Kerckhoffs', en: 'Kerckhoffs’s principle' },
+        text: {
+          zh: '算法可以公开，钥匙必须保密。一条密码的安全性不应该依赖「别人不知道算法是什么」。',
+          en: 'The algorithm may be public; the key must stay secret. Security should never depend on an attacker not knowing how the cipher works.',
+        },
       },
     },
     {
       heading: {
-        zh: '为什么演示用「位移」',
-        en: 'Why the demo shifts letters',
+        zh: '从凯撒到 AES',
+        en: 'From Caesar to AES',
       },
       body: {
         zh: [
-          '这一章的演示用的是凯撒位移（Caesar cipher）：每个字母往后挪 k 位，越过 Z 绕回 A。它有两千年历史，选它只是因为每一步都能在脑子里验证，不需要计算机。',
-          '对称加密本身并不使用位移。真实的 AES 把数据切成 128 位一块，做多轮替换与置换；ChaCha20 用加法、异或和移位。它们与「挪字母」唯一的共同点，就是加密解密共用一把钥匙。',
-          '为什么只有 25 把钥匙？字母表有 26 个字母，位移 0 和 26 都等于「没动」，所以真正不同的位移是 1 到 25。25 把钥匙，人一眼就能试完，计算机几微秒——这就是它只配当教具的原因。',
-          '把同样的穷举思路搬到 AES-256：钥匙有 2²⁵⁶ ≈ 1.16×10⁷⁷ 把，试完所需的能量超过太阳的一生。安全强度来自钥匙空间的大小，而不是算法看起来有多复杂。',
+          '凯撒位移（Caesar cipher）是两千年前的替换密码：每个字母往后挪 k 位，越过 Z 绕回 A。本章用它当教具，因为每一步都能手算、能当场验证，不需要相信黑盒。',
+          '它的钥匙空间很小。字母表只有 26 个字母，位移 0 和 26 都等于没动，所以真正不同的钥匙是 1 到 25 这 25 把。25 次尝试，人眼能试完，计算机只要几微秒。',
         ],
         en: [
-          'The demo uses a Caesar cipher: move every letter k places forward, wrapping from Z back to A. It is two thousand years old, and it is here only because you can verify every step in your head without a computer.',
-          'Symmetric encryption itself does not shift letters. AES splits data into 128-bit blocks and runs many rounds of substitution and permutation; ChaCha20 mixes with addition, XOR and rotation. The only thing they share with letter-shifting is the single shared key.',
-          'So why exactly 25 keys? The alphabet has 26 letters, and shifts 0 and 26 leave the text unchanged, so the distinct shifts are 1 through 25. A person can try all 25 at a glance, and a computer in microseconds — which is why this cipher is a teaching aid, not a tool.',
-          'Apply the same brute force to AES-256 and the key space is 2²⁵⁶ ≈ 1.16×10⁷⁷ keys, more guesses than the sun has years of energy to pay for. Security comes from the size of the key space, not from how clever the algorithm looks.',
+          'The Caesar cipher is a two-thousand-year-old substitution cipher: every letter moves k places forward, wrapping from Z back to A. It is the teaching aid here because each step can be done by hand and checked on the spot, with no black box to trust.',
+          'Its key space is tiny. The alphabet has 26 letters, and shifts 0 and 26 leave the text unchanged, so only the 25 keys from 1 to 25 are distinct. Twenty-five guesses is a glance for a person and microseconds for a machine.',
         ],
       },
-      callout: {
-        tone: 'note',
-        title: { zh: '别把教具当工具', en: 'A teaching aid, not a tool' },
+      aside: {
+        label: { zh: '概念 · 钥匙空间 Key space', en: 'Concept · Key space' },
         text: {
-          zh: '凯撒位移今天毫无安全性，任何在线工具一秒就能破。演示它的目的，是让你看清「钥匙、加密、穷举」这三个零件怎么咬合。',
-          en: 'A Caesar cipher has no security today; any online tool breaks it in a second. It is here so you can see how the three parts — key, transformation, brute force — fit together.',
+          zh: '钥匙空间是所有可能钥匙的数量。穷举就是把每一把都试一遍：代价随钥匙数量线性增长，而钥匙数量随密钥位数指数增长。',
+          en: 'Key space is the number of possible keys. Brute force tries each one, so its cost grows linearly with the number of keys — while that number grows exponentially with key length.',
         },
+      },
+      table: {
+        caption: { zh: '表 1 · 四种密码的钥匙空间与穷举代价', en: 'Table 1 · Key space and brute-force cost' },
+        columns: [
+          { zh: '密码', en: 'Cipher' },
+          { zh: '钥匙空间', en: 'Key space' },
+          { zh: '穷举代价', en: 'Cost to brute force' },
+        ],
+        rows: [
+          {
+            cells: [
+              { zh: '凯撒位移', en: 'Caesar shift' },
+              { zh: '25 ≈ 2⁴·⁶', en: '25 ≈ 2⁴·⁶' },
+              { zh: '数秒内试完，今天毫无安全性', en: 'Seconds to exhaust; no security today' },
+            ],
+            bar: 4.6,
+            accent: true,
+          },
+          {
+            cells: [
+              { zh: 'DES', en: 'DES' },
+              { zh: '2⁵⁶ ≈ 7.2×10¹⁶', en: '2⁵⁶ ≈ 7.2×10¹⁶' },
+              { zh: '1998 年专用硬件 56 小时破解，已淘汰', en: 'Broken in 56 hours by 1998 hardware; retired' },
+            ],
+            bar: 56,
+          },
+          {
+            cells: [
+              { zh: 'AES-128', en: 'AES-128' },
+              { zh: '2¹²⁸ ≈ 3.4×10³⁸', en: '2¹²⁸ ≈ 3.4×10³⁸' },
+              { zh: '远超宇宙年龄，今天仍安全', en: 'Far beyond the age of the universe; still safe' },
+            ],
+            bar: 128,
+          },
+          {
+            cells: [
+              { zh: 'AES-256', en: 'AES-256' },
+              { zh: '2²⁵⁶ ≈ 1.2×10⁷⁷', en: '2²⁵⁶ ≈ 1.2×10⁷⁷' },
+              { zh: '远超太阳寿命，今天仍安全', en: 'Far beyond the sun’s lifetime; still safe' },
+            ],
+            bar: 256,
+          },
+        ],
+        note: {
+          zh: '凯撒位移今天毫无安全性；演示它是为了看清「钥匙、变换、穷举」三个零件怎么咬合。安全强度来自钥匙空间的大小，而不是算法看起来有多复杂。',
+          en: 'A Caesar cipher has no security today. It is here to show how key, transformation and brute force fit together: strength comes from the size of the key space, not from how intricate the algorithm looks.',
+        },
+      },
+      bodyAfter: {
+        zh: [
+          '现代对称加密早已不用位移。AES 把数据切成 128 位一块，做多轮替换与置换；ChaCha20 用加法、异或和移位。它们和凯撒的唯一共同点，是加密解密共用一把钥匙。',
+          '钥匙空间决定了穷举的代价：25 把钥匙一眨眼就试完，2²⁵⁶ 把钥匙试到太阳熄灭也试不完。安全强度来自这个数字，而不是算法看起来有多复杂。',
+        ],
+        en: [
+          'Modern symmetric encryption does not shift letters. AES splits data into 128-bit blocks and runs many rounds of substitution and permutation; ChaCha20 mixes with addition, XOR and rotation. Their only debt to Caesar is the single shared key.',
+          'Key space sets the price of brute force: 25 keys fall in a blink, 2²⁵⁶ keys would outlast the sun. Security strength comes from that number, not from how intricate the algorithm looks.',
+        ],
       },
     },
     {
@@ -130,12 +188,11 @@ const ch01: ChapterCopy = {
           'So we need something strange: two parties talking in the open, fully overheard, who still end up sharing a secret only they know. That sounds like a contradiction, and chapter 3 is about exactly that trick, without ever sending the secret.',
         ],
       },
-      callout: {
-        tone: 'warn',
-        title: { zh: '对称加密没有被淘汰', en: 'Symmetric encryption is not obsolete' },
+      aside: {
+        label: { zh: '别误会 · Not obsolete', en: 'Not obsolete' },
         text: {
-          zh: '它只是需要一个安全的开头，而这个开头由公钥算法提供。后面每一章讲的技术，最终都是为了让对称加密能安全地开始。',
-          en: 'It just needs a safe start, and public-key algorithms provide one. Every technique in the following chapters exists so that symmetric encryption can begin safely.',
+          zh: '对称加密没有被淘汰。它只是需要一个安全的开头，而这个开头由公钥算法提供。后面每一章讲的技术，最终都是为了让对称加密能安全地开始。',
+          en: 'Symmetric encryption is not obsolete. It just needs a safe start, and public-key algorithms provide one. Every technique in the following chapters exists so that symmetric encryption can begin safely.',
         },
       },
     },

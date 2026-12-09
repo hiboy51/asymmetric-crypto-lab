@@ -131,7 +131,7 @@ function Timeline({
                     : 'border-white/10 bg-ink-900/40 text-paper-dim hover:border-white/25 hover:text-paper',
               )}
             >
-              <span className="flex items-center justify-between font-mono text-[10px] tracking-[0.08em] tabular-nums">
+              <span className="flex items-center justify-between font-mono text-[12px] tracking-[0.08em] tabular-nums">
                 <span>{String(i + 1).padStart(2, '0')}</span>
                 {isFailed ? (
                   <span aria-hidden="true" className="text-copper-soft">
@@ -139,7 +139,7 @@ function Timeline({
                   </span>
                 ) : null}
               </span>
-              <span className="mt-0.5 block truncate text-[10px] leading-tight">{pick(step.short)}</span>
+              <span className="mt-0.5 block truncate text-[12px] leading-tight">{pick(step.short)}</span>
             </button>
           </li>
         );
@@ -165,8 +165,8 @@ function Wire({ encrypted, direction }: { encrypted: boolean; direction: WireDir
     <>
       <div className="flex items-center justify-center gap-2 sm:hidden">
         <LockIcon open={!encrypted} className={cn('h-5 w-5', tone)} />
-        <span className={cn('font-mono text-[10px] tracking-[0.14em] uppercase', tone)}>{label}</span>
-        <span aria-hidden="true" className="font-mono text-sm text-paper-dim">
+        <span className={cn('font-mono text-[12px] tracking-[0.14em] uppercase', tone)}>{label}</span>
+        <span aria-hidden="true" className="font-mono text-[15.5px] text-paper-dim">
           {ARROWS[direction].mobile}
         </span>
       </div>
@@ -179,7 +179,7 @@ function Wire({ encrypted, direction }: { encrypted: boolean; direction: WireDir
             {ARROWS[direction].desktop}
           </span>
         </div>
-        <span className={cn('font-mono text-[9px] tracking-[0.14em] uppercase', tone)}>{label}</span>
+        <span className={cn('font-mono text-[12px] tracking-[0.14em] uppercase', tone)}>{label}</span>
       </div>
     </>
   );
@@ -189,8 +189,8 @@ function MessageRowView({ row }: { row: MessageRow }) {
   const { pick } = useLocale();
   return (
     <div className={cn('rounded px-2 py-1.5', row.highlight ? 'bg-copper/10' : 'bg-ink-900/40')}>
-      <dt className="font-mono text-[9px] tracking-[0.14em] text-paper-dim uppercase">{pick(row.label)}</dt>
-      <dd className={cn('mt-0.5 font-mono text-[11px] break-all', row.highlight ? 'text-copper-soft' : 'text-paper')}>
+      <dt className="font-mono text-[12px] tracking-[0.14em] text-paper-dim uppercase">{pick(row.label)}</dt>
+      <dd className={cn('mt-0.5 font-mono text-[12.5px] break-all', row.highlight ? 'text-copper-soft' : 'text-paper')}>
         {row.value}
       </dd>
     </div>
@@ -202,8 +202,8 @@ function MessageCard({ lane }: { lane: LaneCopy }) {
   return (
     <div className="rounded-md border border-white/10 bg-ink-950/60 p-3">
       <div className="flex items-center justify-between gap-2">
-        <p className="font-mono text-[10px] tracking-[0.14em] text-paper uppercase">{pick(lane.title)}</p>
-        <span className="shrink-0 font-mono text-[9px] tracking-[0.12em] text-paper-dim uppercase">
+        <p className="font-mono text-[12px] tracking-[0.14em] text-paper uppercase">{pick(lane.title)}</p>
+        <span className="shrink-0 font-mono text-[12px] tracking-[0.12em] text-paper-dim uppercase">
           {pick(lane.tag)}
         </span>
       </div>
@@ -213,7 +213,7 @@ function MessageCard({ lane }: { lane: LaneCopy }) {
         ))}
       </dl>
       {lane.note ? (
-        <p className="mt-2 border-t border-white/10 pt-2 text-[10px] leading-snug text-paper-dim">
+        <p className="mt-2 border-t border-white/10 pt-2 text-[12px] leading-snug text-paper-dim">
           {pick(lane.note)}
         </p>
       ) : null}
@@ -226,7 +226,7 @@ function CertRow({ label, value, bad = false }: { label: L10n; value: string; ba
   return (
     <div
       className={cn(
-        'grid grid-cols-[4.5rem_minmax(0,1fr)] gap-2 rounded px-1 py-0.5 text-[11px] leading-snug',
+        'grid grid-cols-[4.5rem_minmax(0,1fr)] gap-2 rounded px-1 py-0.5 text-[12.5px] leading-snug',
         bad && 'bg-copper/10',
       )}
     >
@@ -250,8 +250,8 @@ function CertPresenter({ attack }: { attack: Attack }) {
   return (
     <div className="rounded-md border border-white/10 bg-ink-950/60 p-3">
       <div className="flex items-center justify-between gap-2">
-        <p className="font-mono text-[10px] tracking-[0.14em] text-paper uppercase">Certificate</p>
-        <span className="font-mono text-[9px] tracking-[0.12em] text-paper-dim uppercase">X.509</span>
+        <p className="font-mono text-[12px] tracking-[0.14em] text-paper uppercase">Certificate</p>
+        <span className="font-mono text-[12px] tracking-[0.12em] text-paper-dim uppercase">X.509</span>
       </div>
       <dl className="mt-2 space-y-1">
         <CertRow label={CERT_LABELS.domain} value={cert.domain} bad={!cert.domainOk} />
@@ -260,8 +260,8 @@ function CertPresenter({ attack }: { attack: Attack }) {
         <CertRow label={CERT_LABELS.key} value={pick(cert.key)} />
       </dl>
       <div className="mt-2 border-t border-white/10 pt-2">
-        <p className="font-mono text-[9px] tracking-[0.14em] text-paper-dim uppercase">CertificateVerify</p>
-        <p className="mt-0.5 font-mono text-[10px] break-all text-paper">sig = {CERT_SIG_PREVIEW}</p>
+        <p className="font-mono text-[12px] tracking-[0.14em] text-paper-dim uppercase">CertificateVerify</p>
+        <p className="mt-0.5 font-mono text-[12px] break-all text-paper">sig = {CERT_SIG_PREVIEW}</p>
       </div>
     </div>
   );
@@ -270,7 +270,7 @@ function CertPresenter({ attack }: { attack: Attack }) {
 function CheckRow({ check }: { check: CertCheck }) {
   const { pick } = useLocale();
   return (
-    <li className="flex items-center justify-between gap-2 text-[11px]">
+    <li className="flex items-center justify-between gap-2 text-[12.5px]">
       <span className="flex min-w-0 items-center gap-1.5">
         <span aria-hidden="true" className={check.ok ? 'text-cyan' : 'text-copper-soft'}>
           {check.ok ? '✓' : '✕'}
@@ -279,7 +279,7 @@ function CheckRow({ check }: { check: CertCheck }) {
       </span>
       <span
         className={cn(
-          'shrink-0 font-mono text-[9px] tracking-[0.12em] uppercase',
+          'shrink-0 font-mono text-[12px] tracking-[0.12em] uppercase',
           check.ok ? 'text-cyan' : 'text-copper-soft',
         )}
       >
@@ -308,11 +308,11 @@ function CertVerifier({ attack }: { attack: Attack }) {
         ))}
       </ul>
       {reason ? (
-        <p className="mt-2 border-t border-white/10 pt-2 text-[11px] leading-snug text-copper-soft">
+        <p className="mt-2 border-t border-white/10 pt-2 text-[12.5px] leading-snug text-copper-soft">
           {pick(reason)}
         </p>
       ) : (
-        <p className="mt-2 border-t border-white/10 pt-2 text-[11px] leading-snug text-paper-dim">
+        <p className="mt-2 border-t border-white/10 pt-2 text-[12.5px] leading-snug text-paper-dim">
           {pick({ zh: '握手签名用证书公钥验签成功', en: 'Handshake signature verifies with the certificate key' })}
         </p>
       )}
@@ -347,7 +347,7 @@ export default function Demo() {
       <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <AddressBar state={addressState} />
         <div className="flex flex-wrap items-center gap-2">
-          <span className="font-mono text-[10px] tracking-[0.16em] text-paper-dim uppercase">
+          <span className="font-mono text-[12px] tracking-[0.16em] text-paper-dim uppercase">
             {pick({ zh: '攻击模拟', en: 'Attack simulation' })}
           </span>
           <div
@@ -378,7 +378,7 @@ export default function Demo() {
       {aborted ? (
         <Callout tone="warn" title={pick({ zh: '握手在第 3 步中止', en: 'Handshake stopped at step 3' })}>
           <p>{pick(ABORT_CALLOUT)}</p>
-          <p className="mt-1.5 font-mono text-[11px] text-copper-soft">alert 42 · bad_certificate</p>
+          <p className="mt-1.5 font-mono text-[12.5px] text-copper-soft">alert 42 · bad_certificate</p>
         </Callout>
       ) : (
         <div className="space-y-3">
@@ -430,7 +430,7 @@ export default function Demo() {
 
       <StepControls playback={playback} announce={step.label[locale]} />
 
-      <p className="text-sm leading-relaxed text-paper-dim">{pick(detailFor(playback.index, attack))}</p>
+      <p className="text-[15.5px] leading-[1.7] text-paper-dim">{pick(detailFor(playback.index, attack))}</p>
     </div>
   );
 }

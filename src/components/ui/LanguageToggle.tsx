@@ -14,7 +14,7 @@ export function LanguageToggle({ className }: { className?: string }) {
     <div
       role="group"
       aria-label={t('language')}
-      className={cn('inline-flex items-center rounded-sm border border-line-2 p-0.5', className)}
+      className={cn('inline-flex items-center rounded-sm border border-line p-0.5', className)}
     >
       {OPTIONS.map((option) => {
         const active = option.value === locale;
@@ -26,8 +26,8 @@ export function LanguageToggle({ className }: { className?: string }) {
             aria-pressed={active}
             lang={option.value === 'zh' ? 'zh-CN' : 'en'}
             className={cn(
-              'rounded-[2px] px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] transition-colors',
-              active ? 'bg-copper text-ink-950' : 'text-paper-faint hover:text-paper',
+              'rounded-[3px] px-2 py-0.5 font-mono text-[12px] tracking-[0.1em] transition-colors',
+              active ? 'bg-strong text-page' : 'text-dim hover:text-strong',
             )}
           >
             {option.label}

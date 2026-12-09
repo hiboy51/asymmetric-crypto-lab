@@ -34,8 +34,8 @@ export function NumberBoard({ items, columns = 3, className }: NumberBoardProps)
             item.highlight ? 'border-copper/70 bg-copper/10' : 'border-white/10 bg-ink-900/60',
           )}
         >
-          <dt className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{item.label}</dt>
-          <dd className="mt-1 font-mono text-sm break-all tabular-nums">{item.value}</dd>
+          <dt className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">{item.label}</dt>
+          <dd className="mt-1 font-mono text-[16px] break-all tabular-nums">{item.value}</dd>
         </div>
       ))}
     </dl>
@@ -59,8 +59,8 @@ const COLUMN_TONES = {
 export function CompareColumn({ title, role, tone = 'neutral', children }: CompareColumnProps) {
   return (
     <div className={cn('rounded-lg border bg-ink-900/40 p-4', COLUMN_TONES[tone])}>
-      <p className="font-mono text-[11px] tracking-[0.16em] text-paper uppercase">{title}</p>
-      {role ? <p className="mt-1 font-mono text-[10px] text-paper-dim">{role}</p> : null}
+      <p className="font-mono text-[12.5px] tracking-[0.16em] text-paper uppercase">{title}</p>
+      {role ? <p className="mt-1 font-mono text-[12px] text-paper-dim">{role}</p> : null}
       <div className="mt-3 space-y-2">{children}</div>
     </div>
   );
@@ -76,7 +76,7 @@ export interface BitStripProps {
 export function BitStrip({ bits, activeIndex, label }: BitStripProps) {
   return (
     <div>
-      <p className="font-mono text-[10px] tracking-[0.18em] text-paper-dim uppercase">{label}</p>
+      <p className="font-mono text-[12px] tracking-[0.18em] text-paper-dim uppercase">{label}</p>
       <ol className="mt-2 flex flex-wrap gap-1" aria-label={label}>
         {bits.split('').map((bit, index) => {
           const active = index === activeIndex;

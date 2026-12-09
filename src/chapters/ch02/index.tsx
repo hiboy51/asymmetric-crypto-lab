@@ -112,7 +112,7 @@ function Clock({ modulus, value, label }: ClockProps) {
       <text x="100" y="95" textAnchor="middle" fontSize="26" className="fill-paper font-mono tabular-nums">
         {value}
       </text>
-      <text x="100" y="113" textAnchor="middle" fontSize="8" letterSpacing="2" className="fill-paper-dim font-mono">
+      <text x="100" y="113" textAnchor="middle" fontSize="10" letterSpacing="1.4" className="fill-paper-dim font-mono">
         MOD {modulus}
       </text>
     </svg>
@@ -240,7 +240,7 @@ export default function Demo() {
         <div className="min-w-0 space-y-3">
           <div className="rounded-md border border-white/10 bg-ink-900/60 px-3 py-2">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-              <p className="shrink-0 font-mono text-[10px] tracking-[0.16em] text-paper-dim uppercase">
+              <p className="shrink-0 font-mono text-[12px] tracking-[0.16em] text-paper-dim uppercase">
                 {pick({ zh: '逐步结果 · 指数 = 已读的位', en: 'running result · exponent = bits read' })}
               </p>
               <div className="min-w-0 overflow-x-auto">
@@ -263,12 +263,12 @@ export default function Demo() {
 
       <div className="space-y-1">
         <p className="flex flex-wrap items-baseline gap-2">
-          <span className="rounded border border-white/15 px-1.5 py-0.5 font-mono text-[11px] text-copper-soft tabular-nums">
+          <span className="rounded border border-white/15 px-1.5 py-0.5 font-mono text-[12.5px] text-copper-soft tabular-nums">
             acc = {groupDigits(acc)}
           </span>
           <span className="text-sm text-paper">{step.label[locale]}</span>
         </p>
-        <p className="text-sm leading-relaxed text-paper-dim">{step.detail?.[locale]}</p>
+        <p className="text-[15.5px] leading-[1.7] text-paper-dim">{step.detail?.[locale]}</p>
       </div>
 
       <section className="space-y-2 rounded-lg border border-white/10 bg-ink-900/40 p-4">
@@ -291,7 +291,7 @@ export default function Demo() {
         </div>
 
         {shownReversal ? (
-          <p className="text-sm leading-relaxed text-paper-dim">
+          <p className="text-[15.5px] leading-[1.7] text-paper-dim">
             {shownReversal.foundAt === null
               ? pick({
                   zh: `把 ${shownReversal.attempts} 个候选指数都试完了，没有撞上 ${finalResult}。`,
