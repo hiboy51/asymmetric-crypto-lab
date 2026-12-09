@@ -1,0 +1,32 @@
+import { useMemo } from 'react';
+import katex from 'katex';
+import 'katex/dist/katex.min.css';
+import { cn } from '../../lib/cn';
+
+export interface FormulaImplProps {
+  tex: string;
+  block?: boolean;
+  className?: string;
+}
+
+export default function FormulaImpl({ tex, block = false, className }: FormulaImplProps) {
+  const html = useMemo(
+    () =>
+      katex.renderToString(tex, {
+        displayMode: block,
+        throwOnError: false,
+        strict: 'warn',
+        output: 'htmlAndMathml',
+      }),
+    [tex, block],
+  );
+
+  return (
+    <span
+      className={cn(block ? 'block overflow-x-auto py-2 text-center' : 'inline-block', className)}
+      // KaTeX emits trusted markup plus MathML for assistive tech; `tex` comes
+      // from our own content files, never from user input.
+      dangerouslySetInnerHTML={{ __html: html }}
+    />
+  );
+}
