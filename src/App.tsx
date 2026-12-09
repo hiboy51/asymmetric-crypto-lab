@@ -34,19 +34,53 @@ function Page() {
   }, [locale, t]);
 
   // Deep links and rail links scroll to the chapter; `useChapterStep` handles
-  // the step index separately.
+  // the step index separately. Lazy demo chunks and webfonts keep growing the
+  // page after mount, so a deep link re-anchors once the layout settles.
   useEffect(() => {
-    const scrollToHash = () => {
+    let userMoved = false;
+    const markMoved = () => {
+      userMoved = true;
+    };
+    window.addEventListener('wheel', markMoved, { passive: true, once: true });
+    window.addEventListener('touchstart', markMoved, { passive: true, once: true });
+    window.addEventListener('keydown', markMoved, { once: true });
+
+    const scrollToHash = (smooth: boolean) => {
       const { chapterId } = parseHash(window.location.hash);
       if (!chapterId) return;
       const target = document.getElementById(chapterId);
       if (!target) return;
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      target.scrollIntoView({ behavior: smooth && !reduce ? 'smooth' : 'auto', block: 'start' });
     };
-    scrollToHash();
-    window.addEventListener('hashchange', scrollToHash);
-    return () => window.removeEventListener('hashchange', scrollToHash);
+
+    const initialRoute = parseHash(window.location.hash);
+    scrollToHash(false);
+
+    const onHashChange = () => scrollToHash(true);
+    const onLoad = () => scrollToHash(false);
+    window.addEventListener('hashchange', onHashChange);
+    window.addEventListener('load', onLoad);
+
+    const timers: number[] = [];
+    if (initialRoute.chapterId) {
+      for (const delay of [700, 1600]) {
+        timers.push(
+          window.setTimeout(() => {
+            if (!userMoved) scrollToHash(false);
+          }, delay),
+        );
+      }
+    }
+
+    return () => {
+      window.removeEventListener('hashchange', onHashChange);
+      window.removeEventListener('load', onLoad);
+      window.removeEventListener('wheel', markMoved);
+      window.removeEventListener('touchstart', markMoved);
+      window.removeEventListener('keydown', markMoved);
+      for (const timer of timers) window.clearTimeout(timer);
+    };
   }, []);
 
   return (

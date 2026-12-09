@@ -103,8 +103,8 @@ const ch01: ChapterCopy = {
     en: 'The idea that symmetric encryption is obsolete is backwards. It does the actual work; public-key algorithms only agree on keys and check identities, at much higher cost.',
   },
   demoHint: {
-    zh: '把人数的滑块往右拉，看需要管理的钥匙数量涨得有多快。',
-    en: 'Drag the people slider to the right and watch the number of keys you would have to manage.',
+    zh: '改一改共享密钥的位移量，再切换「安全信道 / 被窃听」，看 Eve 手里到底拿到了什么。',
+    en: 'Change the shared-key shift, then switch between a safe channel and an eavesdropped one to see what Eve actually gets.',
   },
 };
 

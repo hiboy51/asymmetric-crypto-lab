@@ -22,7 +22,7 @@
       </div>
 
       <!-- ================= 01-Hero/A ================= -->
-      <div class="board">
+      <div class="board" id="board-hero-a">
         <p class="board-tag"><b>01-Hero/A</b> · 1440×900 · 方向 A「锁匠的夜班」· 默认推荐</p>
 
         <section class="ab blueprint" id="hero-a">
@@ -201,7 +201,7 @@
       </div>
 
       <!-- ================= 01-Hero/B ================= -->
-      <div class="board">
+      <div class="board" id="board-hero-b">
         <p class="board-tag"><b>01-Hero/B</b> · 1440×900 · 方向 B「公开频道」· 备选</p>
 
         <section class="ab" id="hero-b">
@@ -308,7 +308,7 @@
       </div>
 
       <!-- ================= 04-RSA/Desktop ================= -->
-      <div class="board">
+      <div class="board" id="board-rsa-desktop">
         <p class="board-tag"><b>04-RSA/Desktop</b> · 1440 宽整页 · 方向 A · 含数字工作台与步骤控件</p>
 
         <section class="ab blueprint" id="rsa-desktop">
@@ -549,7 +549,7 @@
       </div>
 
       <!-- ================= 01-Hero/A-Mobile ================= -->
-      <div class="board">
+      <div class="board" id="board-hero-a-mobile">
         <p class="board-tag"><b>01-Hero/A-Mobile</b> · 390×844 · 方向 A 的移动端落版</p>
 
         <section class="ab" id="hero-a-mobile">
@@ -653,5 +653,17 @@
         </section>
       </div>
     </div>
+    <script>
+      // Export helper: mock.html?only=hero-a hides the specimen chrome and puts
+      // that single board at (0,0) so a 1:1 screenshot is pixel-exact.
+      (function () {
+        var only = new URLSearchParams(location.search).get('only');
+        if (!only) return;
+        document.body.classList.add('is-solo');
+        document.querySelectorAll('.board').forEach(function (board) {
+          board.classList.toggle('is-active', board.id === 'board-' + only);
+        });
+      })();
+    </script>
   </body>
 </html>

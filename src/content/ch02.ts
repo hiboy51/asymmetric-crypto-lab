@@ -77,7 +77,7 @@ const ch02: ChapterCopy = {
       body: {
         zh: [
           '现在反过来：已知 5 的某次方除以 23 余 8，求那个次数。这叫离散对数（discrete logarithm）。p=23 时只有 22 个可能的答案，从 1 试到 22 就完了。',
-          '真实的 p 有几百到几千位。候选答案的数量比宇宙里的原子还多，逐个试是不可能的。所谓「难」，指的是没有已知的高效算法，而不是没人试过。',
+          '真实的 p 有几百到几千比特（2048 比特约合 617 位十进制数字）。候选答案的数量比宇宙里的原子还多，逐个试是不可能的。所谓「难」，指的是没有已知的高效算法，而不是没人试过。',
         ],
         en: [
           'Now reverse it: 5 to some power leaves remainder 8 modulo 23 — which power? That is the discrete logarithm. With p = 23 there are only 22 candidates, so you just try them, and the answer a = 6 appears in a second.',
@@ -119,8 +119,8 @@ const ch02: ChapterCopy = {
     en: 'Hard does not mean unsolvable. A discrete logarithm has exactly one answer; finding it is merely too expensive to be worth it, and that price moves as algorithms and machines improve.',
   },
   demoHint: {
-    zh: '挑一个小质数当表盘，把指数从 1 试到 p−1，看看多久撞上正确答案。',
-    en: 'Pick a small prime as the dial and try exponents from 1 to p−1 until the right answer appears.',
+    zh: '换一个表盘质数，跟着二进制位走一遍平方-乘；再点「试试反向」，看看暴力枚举要试多少次。',
+    en: 'Pick another prime for the dial and walk the square-and-multiply steps, then try the reverse search to see how many guesses brute force needs.',
   },
 };
 

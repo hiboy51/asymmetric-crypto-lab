@@ -8,6 +8,8 @@ export interface StepControlsProps {
   playback: Playback;
   /** Short label of the current step, announced to screen readers. */
   announce?: string;
+  /** Hide autoplay for demos whose steps require user actions. */
+  showPlay?: boolean;
   className?: string;
 }
 
@@ -15,7 +17,7 @@ export interface StepControlsProps {
  * Shared transport for every demo: prev / play / next / reset, a progress bar
  * and a polite live region. Arrow keys, Home/End and Space work while focused.
  */
-export function StepControls({ playback, announce, className }: StepControlsProps) {
+export function StepControls({ playback, announce, showPlay = true, className }: StepControlsProps) {
   const { t, locale } = useLocale();
   const { index, total, playing, atStart, atEnd, next, prev, toggle, reset } = playback;
 
@@ -27,7 +29,7 @@ export function StepControls({ playback, announce, className }: StepControlsProp
     } else if (event.key === 'ArrowLeft') {
       event.preventDefault();
       prev();
-    } else if (event.key === ' ') {
+    } else if (event.key === ' ' && showPlay) {
       event.preventDefault();
       toggle();
     } else if (event.key === 'Home') {
@@ -50,9 +52,16 @@ export function StepControls({ playback, announce, className }: StepControlsProp
         <Button onClick={prev} disabled={atStart} aria-label={t('prev')}>
           ←
         </Button>
-        <Button variant="primary" onClick={toggle} aria-pressed={playing} aria-label={playing ? t('pause') : t('play')}>
-          {playing ? '❚❚' : '▶'}
-        </Button>
+        {showPlay ? (
+          <Button
+            variant="primary"
+            onClick={toggle}
+            aria-pressed={playing}
+            aria-label={playing ? t('pause') : t('play')}
+          >
+            {playing ? '❚❚' : '▶'}
+          </Button>
+        ) : null}
         <Button onClick={next} disabled={atEnd} aria-label={t('next')}>
           →
         </Button>
@@ -68,6 +77,7 @@ export function StepControls({ playback, announce, className }: StepControlsProp
       </div>
       <div
         role="progressbar"
+        aria-label={t('demo')}
         aria-valuemin={1}
         aria-valuemax={total}
         aria-valuenow={index + 1}

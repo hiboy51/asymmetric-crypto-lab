@@ -163,7 +163,12 @@ export default function Demo() {
                     id="hero-message"
                     value={text}
                     maxLength={190}
-                    onChange={(event) => setText(event.target.value)}
+                    onChange={(event) => {
+                      setText(event.target.value);
+                      setCipher('');
+                      setRestored('');
+                      setWrongKey('idle');
+                    }}
                     className="w-full rounded border border-white/15 bg-ink-950/60 px-3 py-2 text-sm text-paper outline-none focus:border-cyan/60"
                   />
                   <div className="mt-2 flex items-center justify-between">
@@ -252,7 +257,7 @@ export default function Demo() {
 
       {error ? <p className="text-xs text-copper-soft">{error}</p> : null}
 
-      <StepControls playback={playback} announce={stepTitles[index] ?? ''} />
+      <StepControls playback={playback} announce={stepTitles[index] ?? ''} showPlay={false} />
     </div>
   );
 }

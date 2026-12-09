@@ -1,35 +1,70 @@
 # 看得懂的非对称加密 · Asymmetric Crypto Lab
 
-一个面向非专业读者的双语互动科普页：从时钟算术、Diffie–Hellman 到 RSA、数字签名与 TLS 1.3，每一步都可以亲手改数字、逐步回放。
+一个面向非专业读者的中英双语互动科普页：从时钟算术、Diffie–Hellman 到 RSA、数字签名与 TLS 1.3，每一步都能亲手改数字、逐步回放。
 
-> 建设中。当前为 P0 脚手架，章节与演示在后续阶段填充。
+**在线体验：<https://hiboy51.github.io/asymmetric-crypto-lab/>**
+
+## 你会看到什么
+
+| 章节 | 可操作演示 |
+| --- | --- |
+| 00 首屏 | 写一句话 → 公钥上锁 → 私钥开锁；换别人的私钥会失败 |
+| 01 钥匙的困境 | 共享密钥位移、安全/被窃听信道切换、Eve 侧栏 |
+| 02 时钟算术 | 模运算表盘、平方-乘逐位回放、反向暴力枚举计数 |
+| 03 Diffie–Hellman | Alice / Bob / Eve 四列同屏、中间人攻击开关 |
+| 04 RSA | 玩具数字工作台（11 步）、签名与篡改验签、真实 2048 位 WebCrypto 面板 |
+| 05 签名·证书·TLS | TLS 1.3 握手时间线、伪造证书/证书过期分支 |
+| 06 安全边界 | 安全强度对照表、量子威胁、后量子标准迁移 |
+
+全部 7 个演示都支持：**逐步回放 / 键盘操作 / 深链还原**（如 `/#/ch04/6`）、**中英切换**、`prefers-reduced-motion` 降级。
+
+## 技术栈
+
+- Vite 8 + React 19 + TypeScript 5.9（strict）
+- Tailwind CSS 4（设计 token 来自 `design/tokens.json`）
+- Radix 无障碍原语（滑块等）+ KaTeX（按章懒加载）
+- 自研 BigInt 教学密码库（模幂、扩展欧几里得、DH、RSA）与 97 个单元测试
+- Vitest + Playwright + axe-core
 
 ## 本地运行
 
-需要 Node.js ≥ 22.12，使用 pnpm（本机 npm 缓存权限异常，请勿使用 npm）。
+需要 Node.js ≥ 22.12 与 pnpm（本机 npm 缓存权限异常，请勿使用 npm）。
 
 ```sh
 pnpm install
-pnpm dev          # http://127.0.0.1:4173
+pnpm dev            # http://127.0.0.1:4173
 pnpm typecheck
 pnpm test
 pnpm build
-pnpm check:bundle
+pnpm check:bundle   # 首屏 JS/CSS 体积预算
 pnpm exec playwright install chromium
 pnpm test:e2e
 ```
 
-## 结构
+## 项目结构
 
-| 路径 | 用途 |
-| --- | --- |
-| `src/chapters/` | 每章一个目录，附主交互演示 |
-| `src/lib/crypto/` | BigInt 教学密码库（模幂、扩展欧几里得、DH、RSA） |
-| `src/content/` | 中英双语文案、术语表、自测题、来源 |
-| `design/` | 设计稿导出：tokens、规范、截图 |
-| `tests/unit/` | 数学库与内容对齐测试 |
-| `tests/e2e/` | Playwright 交互、无障碍与移动端回归 |
+```
+src/
+├─ chapters/ch00…ch06/   每个章节的互动演示（按约定自动注册）
+├─ components/           UI kit、布局与章节壳
+├─ content/              中英双语文案、术语表、自测题、来源
+├─ lib/crypto/           BigInt 教学密码库
+├─ lib/                  回放引擎、深链路由、格式化
+└─ styles/               设计 token 与基础样式
+design/                  设计稿：tokens、规范、截图、可点击样张
+tests/                   单元测试与 Playwright 回归
+```
+
+## 设计
+
+视觉方向「锁匠的夜班」：深墨蓝图纸 + 铜色金属件 + 象牙纸文本，等宽数字作为量具读数。完整规范、色板对比度与组件解剖见 [design/DESIGN.md](design/DESIGN.md)；可点击样张见 `design/mock.html`。
+
+## 准确性说明
+
+- 页面中的小数字（`p=23`、`n=3233`）是教学道具，**不可用于真实场景**；真实规模由 WebCrypto 面板演示。
+- 强断言在「来源」一节列出 RFC / NIST / 原始论文链接。
+- 站内所有计算在浏览器本地完成：无后端、无追踪、不上传任何输入。
 
 ## 许可
 
-代码 MIT；文案 CC BY 4.0。
+代码 MIT；文案 CC BY 4.0。© 2026 KinnonZ

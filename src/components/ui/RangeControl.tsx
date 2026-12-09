@@ -44,7 +44,10 @@ export function RangeControl({
         <Slider.Track className="relative h-1 grow rounded-full bg-white/10">
           <Slider.Range className="absolute h-full rounded-full bg-copper" />
         </Slider.Track>
-        <Slider.Thumb className="block h-4 w-4 rounded-full border-2 border-ink-950 bg-paper shadow focus-visible:outline-2 focus-visible:outline-cyan" />
+        <Slider.Thumb
+          aria-label={label}
+          className="block h-4 w-4 rounded-full border-2 border-ink-950 bg-paper shadow focus-visible:outline-2 focus-visible:outline-cyan"
+        />
       </Slider.Root>
       {hint ? <p className="text-xs text-paper-dim">{hint}</p> : null}
     </div>

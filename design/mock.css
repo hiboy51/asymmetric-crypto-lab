@@ -125,6 +125,14 @@ body {
   color: #8b929c;
 }
 
+/* solo export mode (?only=<board-id>) */
+body.is-solo { background: #070d18; }
+body.is-solo .sheet { padding: 0; gap: 0; background: none; }
+body.is-solo .board { display: none; }
+body.is-solo .board.is-active { display: block; }
+body.is-solo .board-tag,
+body.is-solo .spec-title { display: none; }
+
 .ab {
   position: relative;
   overflow: hidden;

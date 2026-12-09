@@ -18,9 +18,9 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
     <section id={copy.id} aria-labelledby={`${copy.id}-title`} className="scroll-mt-24 border-t border-line-1">
       <div className="mx-auto max-w-6xl px-6 py-16 sm:py-20">
         <div className="grid gap-8 lg:grid-cols-[6rem_1fr]">
-          <div className="font-mono text-sm text-copper">{copy.number}</div>
+          <div className="min-w-0 font-mono text-sm text-copper">{copy.number}</div>
 
-          <div className="max-w-3xl">
+          <div className="min-w-0 max-w-3xl">
             <p className="label-micro text-cyan">{pick(copy.kicker)}</p>
             <h2 id={`${copy.id}-title`} className="mt-3 text-h2 leading-[1.15] tracking-tight text-balance">
               {pick(copy.title)}
@@ -63,7 +63,7 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
                 </p>
               </div>
               <p className="mt-3 text-sm text-paper-dim">{pick(copy.demoHint)}</p>
-              <div className="mt-5">{demo ?? demoFallback ?? <p className="text-sm text-paper-dim">{t('demoPending')}</p>}</div>
+              <div className="mt-5 min-h-[520px] min-w-0 overflow-x-auto sm:min-h-[560px]">{demo ?? demoFallback ?? <p className="text-sm text-paper-dim">{t('demoPending')}</p>}</div>
             </div>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">

@@ -23,7 +23,14 @@ export default function FormulaImpl({ tex, block = false, className }: FormulaIm
 
   return (
     <span
-      className={cn(block ? 'block overflow-x-auto py-2 text-center' : 'inline-block', className)}
+      // Block formulas can overflow on narrow screens; make the scroll box
+      // keyboard reachable (axe: scrollable-region-focusable).
+      tabIndex={block ? 0 : undefined}
+      role={block ? 'group' : undefined}
+      className={cn(
+        block ? 'block overflow-x-auto py-2 text-center focus-visible:outline-2 focus-visible:outline-cyan' : 'inline-block',
+        className,
+      )}
       // KaTeX emits trusted markup plus MathML for assistive tech; `tex` comes
       // from our own content files, never from user input.
       dangerouslySetInnerHTML={{ __html: html }}

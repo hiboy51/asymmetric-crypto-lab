@@ -61,11 +61,11 @@ const ch03: ChapterCopy = {
       body: {
         zh: [
           '窃听者能拿到 p=23、g=5、A=8、B=19。想算出 s，她得从 8 反推出 a=6，也就是解一次离散对数。在 23 这个表盘上，她一秒就做到了。',
-          '真实参数下 p 有几千位，这一步的代价大得没有意义。注意她并没有「破解算法」，只是没有足够的时间把候选逐一试完，而这正是设计者唯一指望的东西。',
+          '真实参数下 p 约 2048 比特（617 位十进制数字），逐个试的代价大得没有意义。注意她并没有「破解算法」，只是没有足够的时间把候选逐一试完，而这正是设计者唯一指望的东西。',
         ],
         en: [
           'An eavesdropper sees p = 23, g = 5, A = 8 and B = 19. To find the secret she must recover a = 6 from 8, which means solving a discrete logarithm. On a dial of 23 she does it in a second by trying every exponent.',
-          'With real parameters p has thousands of bits, and that step is far out of reach. Note that she never breaks the algorithm; she simply runs out of time, and time is the only resource the scheme spends. That cost is the whole security argument, and it is set by the size of the numbers.',
+          'With real parameters p is about 2048 bits — 617 decimal digits — and that step is far out of reach. Note that she never breaks the algorithm; she simply runs out of time, and time is the only resource the scheme spends. That cost is the whole security argument, and it is set by the size of the numbers.',
         ],
       },
       callout: {
@@ -119,8 +119,8 @@ const ch03: ChapterCopy = {
     en: 'Diffie–Hellman does not transmit a key. Both sides compute the same s, which never appears on the network; only the intermediate values A and B travel.',
   },
   demoHint: {
-    zh: '改一改 a 和 b，再点「算出共享密钥」：两条路径应该永远落在同一个 s 上。',
-    en: 'Change a and b, then step through the exchange: both paths should always land on the same s.',
+    zh: '改一改 a 和 b，逐步走完交换：两条路径应该永远落在同一个 s 上。',
+    en: 'Change a and b and step through the exchange: both paths should always land on the same s.',
   },
 };
 

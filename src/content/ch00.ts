@@ -79,8 +79,8 @@ const ch00: ChapterCopy = {
     en: 'The common misconception: encryption means hiding the algorithm. In fact the algorithm must be public and survive endless review. The private key, and the randomness that generates it, are what stay secret.',
   },
   demoHint: {
-    zh: '先不用操作：往下滚到第 1 章，从「一把钥匙的麻烦」开始。',
-    en: 'Nothing to click yet. Scroll to chapter 1 and start with the trouble with one shared key.',
+    zh: '随便写一句话，用公钥上锁，再换别人的私钥试试——只有配对的那把能打开。',
+    en: 'Type anything, lock it with the public key, then try someone else’s private key — only the matching one opens it.',
   },
 };
 
