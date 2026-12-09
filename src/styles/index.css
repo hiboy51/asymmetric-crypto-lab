@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens live here and are consumed as Tailwind utilities.
+ * Phase 1 (design agent) replaces the placeholder values; every component must
+ * use these tokens instead of hard-coded colors.
+ */
+@theme {
+  --color-ink-950: #070d18;
+  --color-ink-900: #0a1220;
+  --color-ink-800: #101c2e;
+  --color-ink-700: #17263c;
+  --color-paper: #f3ede1;
+  --color-paper-dim: #c3b7a2;
+  --color-copper: #c97b4a;
+  --color-copper-soft: #e0a077;
+  --color-cyan: #6fd3d8;
+
+  --font-display:
+    'Space Grotesk Variable', ui-sans-serif, system-ui, 'PingFang SC', 'HarmonyOS Sans SC',
+    'Microsoft YaHei', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Menlo', 'Consolas', monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ink-950);
+    color: var(--color-paper);
+    font-family: var(--font-display);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+  }
+
+  ::selection {
+    background-color: var(--color-copper);
+    color: var(--color-ink-950);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cyan);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .grid-paper {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
