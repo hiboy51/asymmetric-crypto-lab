@@ -1,11 +1,11 @@
 {
   "site": "live",
   "base": "https://hiboy51.github.io/asymmetric-crypto-lab/",
-  "generatedAt": "2026-12-10T03:11:45.211Z",
+  "generatedAt": "2026-12-10T03:21:11.375Z",
   "widths": {
     "360": {
       "docOverflow": 0,
-      "scrollHeight": 41800,
+      "scrollHeight": 41702,
       "h1": {
         "text": "锁可以公开，钥匙不能",
         "fontSize": "38px",
@@ -135,11 +135,11 @@
           "parentWidth": 360
         }
       ],
-      "count": 5
+      "count": 0
     },
     "390": {
       "docOverflow": 0,
-      "scrollHeight": 40293,
+      "scrollHeight": 40188,
       "h1": {
         "text": "锁可以公开，钥匙不能",
         "fontSize": "38px",
@@ -269,7 +269,7 @@
           "parentWidth": 390
         }
       ],
-      "count": 6
+      "count": 0
     },
     "768": {
       "docOverflow": 0,
@@ -375,16 +375,16 @@
           "parentWidth": 768
         }
       ],
-      "count": 3
+      "count": 0
     },
     "1024": {
       "docOverflow": 0,
-      "scrollHeight": 28355,
+      "scrollHeight": 28781,
       "h1": {
         "text": "锁可以公开，钥匙不能",
         "fontSize": "55.168px",
-        "width": 487,
-        "lines": 2
+        "width": 620,
+        "lines": 1
       },
       "overflow": [
         {
@@ -481,7 +481,7 @@
           "parentWidth": 1024
         }
       ],
-      "count": 3
+      "count": 0
     },
     "1440": {
       "docOverflow": 0,
@@ -587,342 +587,18 @@
           "parentWidth": 1104
         }
       ],
-      "count": 2
+      "count": 0
     }
   },
-  "findings": [
-    {
-      "width": 360,
-      "section": "ch00",
-      "tag": "h1",
-      "kind": "title-word-split",
-      "text": "锁可以公开，钥匙不能",
-      "at": 3,
-      "detail": "「公开」在 公|开 处断开 …锁可以公开，钥匙不能…",
-      "fontSize": 38,
-      "lineHeight": 42.56,
-      "lines": 2,
-      "rect": {
-        "x": 24,
-        "y": 210,
-        "w": 312
-      }
-    },
-    {
-      "width": 360,
-      "section": "ch02",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "乘法次数大约等于指数的位数。2048 位的指数，也就两千次上下的乘法，任何电脑都做得完。",
-      "at": 18,
-      "detail": "数字「2048」与量词「位」分到两行",
-      "fontSize": 15.5,
-      "lineHeight": 27.13,
-      "lines": 3,
-      "rect": {
-        "x": 46,
-        "y": 10548,
-        "w": 269
-      }
-    },
-    {
-      "width": 360,
-      "section": "ch04",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "数字一大，差距变成天堑。两个 1024 位质数相乘，笔记本瞬间就能完成；把乘积分解回去，今天最好的算法和机器也做不到，而且已经几十年做不到。",
-      "at": 19,
-      "detail": "数字「1024」与量词「位」分到两行",
-      "fontSize": 18,
-      "lineHeight": 33.3,
-      "lines": 4,
-      "rect": {
-        "x": 24,
-        "y": 19647,
-        "w": 312
-      }
-    },
-    {
-      "width": 360,
-      "section": "ch04",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "先把 65 加密成 2790，再解回去；切到「数字签名」看 588 怎么来；最后点「生成 2048 位密钥」，看看真实密文有多长。",
-      "at": 49,
-      "detail": "数字「2048」与量词「位」分到两行",
-      "fontSize": 15.5,
-      "lineHeight": 26.35,
-      "lines": 3,
-      "rect": {
-        "x": 24,
-        "y": 21453,
-        "w": 312
-      }
-    },
-    {
-      "width": 360,
-      "section": "sources",
-      "tag": "a",
-      "kind": "paragraph-widow",
-      "text": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management ↗",
-      "at": -1,
-      "detail": "段落末行只有 2 个字",
-      "fontSize": 16.5,
-      "lineHeight": 28.05,
-      "lines": 3,
-      "rect": {
-        "x": 24,
-        "y": 40521,
-        "w": 311
-      }
-    },
-    {
-      "width": 390,
-      "section": "ch00",
-      "tag": "h1",
-      "kind": "title-word-split",
-      "text": "锁可以公开，钥匙不能",
-      "at": 3,
-      "detail": "「公开」在 公|开 处断开 …锁可以公开，钥匙不能…",
-      "fontSize": 38,
-      "lineHeight": 42.56,
-      "lines": 2,
-      "rect": {
-        "x": 24,
-        "y": 210,
-        "w": 342
-      }
-    },
-    {
-      "width": 390,
-      "section": "ch01",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "要求也就两条：没有钥匙时还原不回来，有钥匙时立刻还原。算法可以完全公开，安全性全部押在钥匙上，Kerckhoffs 在 1883 年就这么写了。",
-      "at": 64,
-      "detail": "数字「1883」与量词「年」分到两行",
-      "fontSize": 18,
-      "lineHeight": 33.3,
-      "lines": 4,
-      "rect": {
-        "x": 24,
-        "y": 2668,
-        "w": 342
-      }
-    },
-    {
-      "width": 390,
-      "section": "ch01",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "钥匙只有 25 把。字母表 26 个字母，挪 0 位和挪 26 位都等于没动，所以真正不同的位移是 1 到 25。25 次尝试，人眨眨眼就试完了。",
-      "at": 24,
-      "detail": "数字「，挪 0」与量词「位」分到两行",
-      "fontSize": 18,
-      "lineHeight": 33.3,
-      "lines": 4,
-      "rect": {
-        "x": 24,
-        "y": 3432,
-        "w": 342
-      }
-    },
-    {
-      "width": 390,
-      "section": "ch02",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "真实的 p 有 2048 位，写成十进制是 617 位数字。候选多到根本没法数，逐个试这条路就断了。所谓难，是说没有已知的高效算法。",
-      "at": 25,
-      "detail": "数字「 617」与量词「位」分到两行",
-      "fontSize": 18,
-      "lineHeight": 33.3,
-      "lines": 4,
-      "rect": {
-        "x": 24,
-        "y": 10630,
-        "w": 342
-      }
-    },
-    {
-      "width": 390,
-      "section": "glossary",
-      "tag": "dd",
-      "kind": "paragraph-widow",
-      "text": "加密和解密用同一把密钥，速度快，适合处理大量数据。AES 与 ChaCha20 是现在的常用算法。",
-      "at": -1,
-      "detail": "段落末行只有 2 个字",
-      "fontSize": 15.5,
-      "lineHeight": 27.13,
-      "lines": 3,
-      "rect": {
-        "x": 45,
-        "y": 33689,
-        "w": 321
-      }
-    },
-    {
-      "width": 390,
-      "section": "glossary",
-      "tag": "dd",
-      "kind": "paragraph-widow",
-      "text": "正向计算容易、反向求解极难的函数。所有公钥密码都建立在某种被广泛相信是单向的运算上。",
-      "at": -1,
-      "detail": "段落末行只有 2 个字",
-      "fontSize": 15.5,
-      "lineHeight": 27.13,
-      "lines": 3,
-      "rect": {
-        "x": 45,
-        "y": 34276,
-        "w": 321
-      }
-    },
-    {
-      "width": 768,
-      "section": "glossary",
-      "tag": "dd",
-      "kind": "paragraph-widow",
-      "text": "正向计算容易、反向求解极难的函数。所有公钥密码都建立在某种被广泛相信是单向的运算上。",
-      "at": -1,
-      "detail": "段落末行只有 2 个字",
-      "fontSize": 15.5,
-      "lineHeight": 27.13,
-      "lines": 3,
-      "rect": {
-        "x": 433,
-        "y": 25252,
-        "w": 311
-      }
-    },
-    {
-      "width": 768,
-      "section": "glossary",
-      "tag": "dd",
-      "kind": "paragraph-widow",
-      "text": "已知 g 和 g 的 x 次方除以 p 的余数，反过来求 x 的问题。参数合适时没有已知的高效解法。",
-      "at": -1,
-      "detail": "段落末行只有 2 个字",
-      "fontSize": 15.5,
-      "lineHeight": 27.13,
-      "lines": 3,
-      "rect": {
-        "x": 45,
-        "y": 25399,
-        "w": 311
-      }
-    },
-    {
-      "width": 768,
-      "section": "glossary",
-      "tag": "dd",
-      "kind": "paragraph-widow",
-      "text": "确认对面确实是谁，而不只是确认消息没被改。证书与签名负责这件事，DH 本身不提供。",
-      "at": -1,
-      "detail": "段落末行只有 2 个字",
-      "fontSize": 15.5,
-      "lineHeight": 27.13,
-      "lines": 3,
-      "rect": {
-        "x": 433,
-        "y": 25546,
-        "w": 311
-      }
-    },
-    {
-      "width": 1024,
-      "section": "ch00",
-      "tag": "h1",
-      "kind": "title-word-split",
-      "text": "锁可以公开，钥匙不能",
-      "at": 3,
-      "detail": "「公开」在 公|开 处断开 …锁可以公开，钥匙不能…",
-      "fontSize": 55.17,
-      "lineHeight": 61.79,
-      "lines": 2,
-      "rect": {
-        "x": 24,
-        "y": 311,
-        "w": 487
-      }
-    },
-    {
-      "width": 1024,
-      "section": "ch01",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "要求也就两条：没有钥匙时还原不回来，有钥匙时立刻还原。算法可以完全公开，安全性全部押在钥匙上，Kerckhoffs 在 1883 年就这么写了。",
-      "at": 64,
-      "detail": "数字「1883」与量词「年」分到两行",
-      "fontSize": 19.5,
-      "lineHeight": 36.08,
-      "lines": 3,
-      "rect": {
-        "x": 24,
-        "y": 1873,
-        "w": 552
-      }
-    },
-    {
-      "width": 1024,
-      "section": "glossary",
-      "tag": "dd",
-      "kind": "paragraph-widow",
-      "text": "用一对钥匙：公钥可以公开，私钥只在自己手里。它要解决的是两个陌生人怎么在公开信道上建立信任，而不是把加密做得更快。",
-      "at": -1,
-      "detail": "段落末行只有 2 个字",
-      "fontSize": 15.5,
-      "lineHeight": 27.13,
-      "lines": 3,
-      "rect": {
-        "x": 45,
-        "y": 23805,
-        "w": 439
-      }
-    },
-    {
-      "width": 1440,
-      "section": "ch00",
-      "tag": "h1",
-      "kind": "title-word-split",
-      "text": "锁可以公开，钥匙不能",
-      "at": 3,
-      "detail": "「公开」在 公|开 处断开 …锁可以公开，钥匙不能…",
-      "fontSize": 68,
-      "lineHeight": 76.16,
-      "lines": 2,
-      "rect": {
-        "x": 192,
-        "y": 297,
-        "w": 529
-      }
-    },
-    {
-      "width": 1440,
-      "section": "ch01",
-      "tag": "p",
-      "kind": "number-unit-split",
-      "text": "两个人用一把，三个人要三把，十个人要 45 把。一千个人呢？499500 把。每个人还要管住自己那 999 把，丢一把就漏掉一段对话。",
-      "at": 36,
-      "detail": "数字「9500」与量词「把」分到两行",
-      "fontSize": 19.5,
-      "lineHeight": 36.08,
-      "lines": 2,
-      "rect": {
-        "x": 192,
-        "y": 5257,
-        "w": 632
-      }
-    }
-  ],
+  "findings": [],
   "headingLines": [
     {
       "width": 360,
       "tag": "h1",
       "section": "ch00",
       "lines": [
-        "锁可以公",
-        "开，钥匙不能"
+        "锁可以公开，",
+        "钥匙不能"
       ]
     },
     {
@@ -939,8 +615,8 @@
       "tag": "h2",
       "section": "ch03",
       "lines": [
-        "不用见面，也",
-        "有同一个秘密"
+        "不用见面，",
+        "也有同一个秘密"
       ]
     },
     {
@@ -948,8 +624,8 @@
       "tag": "h2",
       "section": "ch05",
       "lines": [
-        "证明是你，也",
-        "证明没被改"
+        "证明是你，",
+        "也证明没被改"
       ]
     },
     {
@@ -957,17 +633,8 @@
       "tag": "h3",
       "section": "ch05",
       "lines": [
-        "证书把名字和",
-        "公钥绑在一起"
-      ]
-    },
-    {
-      "width": 360,
-      "tag": "h3",
-      "section": "ch05",
-      "lines": [
-        "HTTPS 保证什",
-        "么，不保证什么"
+        "HTTPS 保证什么，",
+        "不保证什么"
       ]
     },
     {
@@ -975,8 +642,8 @@
       "tag": "h1",
       "section": "ch00",
       "lines": [
-        "锁可以公",
-        "开，钥匙不能"
+        "锁可以公开，",
+        "钥匙不能"
       ]
     },
     {
@@ -993,8 +660,8 @@
       "tag": "h2",
       "section": "ch03",
       "lines": [
-        "不用见面，也",
-        "有同一个秘密"
+        "不用见面，",
+        "也有同一个秘密"
       ]
     },
     {
@@ -1002,26 +669,8 @@
       "tag": "h2",
       "section": "ch05",
       "lines": [
-        "证明是你，也",
-        "证明没被改"
-      ]
-    },
-    {
-      "width": 390,
-      "tag": "h3",
-      "section": "ch05",
-      "lines": [
-        "HTTPS 保证什",
-        "么，不保证什么"
-      ]
-    },
-    {
-      "width": 1024,
-      "tag": "h1",
-      "section": "ch00",
-      "lines": [
-        "锁可以公",
-        "开，钥匙不能"
+        "证明是你，",
+        "也证明没被改"
       ]
     },
     {
@@ -1029,8 +678,8 @@
       "tag": "h1",
       "section": "ch00",
       "lines": [
-        "锁可以公",
-        "开，钥匙不能"
+        "锁可以公开，",
+        "钥匙不能"
       ]
     }
   ],
