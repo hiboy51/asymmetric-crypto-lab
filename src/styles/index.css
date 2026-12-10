@@ -129,6 +129,10 @@
     font-weight: 500;
     letter-spacing: -0.005em;
     text-wrap: balance;
+    /* Chinese headlines must not split a word in half; explicit <wbr> after
+       punctuation supplies the only preferred break points. */
+    word-break: keep-all;
+    overflow-wrap: normal;
   }
 
   p {
@@ -235,7 +239,7 @@
   :root {
     --text-display-xl: 38px;
     --text-chapter: 36px;
-    --text-section: 24px;
+    --text-section: 22px;
     --text-lede: 19px;
     --text-body: 18px;
     --text-note: 15.5px;

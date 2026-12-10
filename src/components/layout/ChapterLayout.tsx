@@ -2,6 +2,8 @@ import { Fragment, type ReactNode } from 'react';
 import { useLocale } from '../../i18n';
 import type { ChapterCopy, Section } from '../../content/types';
 import { Formula } from '../ui/Formula';
+import { headline } from '../../lib/headline';
+import { keepNumberUnit } from '../../lib/typography';
 
 export interface ChapterLayoutProps {
   copy: ChapterCopy;
@@ -30,7 +32,7 @@ function Paragraphs({ paragraphs }: { paragraphs: string[] }) {
     <div className="space-y-5">
       {paragraphs.map((paragraph) => (
         <p key={paragraph.slice(0, 24)} className="text-body leading-[1.85] text-text">
-          {paragraph}
+          {keepNumberUnit(paragraph)}
         </p>
       ))}
     </div>
@@ -90,7 +92,7 @@ function KeySpaceTable({ section }: { section: Section }) {
               {pick(row.cells[0])}
             </p>
             <p className={`mt-1 font-mono text-[15px] ${row.accent ? 'text-copper' : 'text-teal'}`}>
-              {pick(row.cells[1])}
+              {keepNumberUnit(pick(row.cells[1]))}
             </p>
             {typeof row.bar === 'number' ? (
               <span aria-hidden="true" className="mt-2 block h-[3px] w-full bg-line/70">
@@ -100,7 +102,7 @@ function KeySpaceTable({ section }: { section: Section }) {
                 />
               </span>
             ) : null}
-            <p className="mt-2 text-[14.5px] leading-[1.65] text-dim">{pick(row.cells[2])}</p>
+            <p className="mt-2 text-[14.5px] leading-[1.65] text-dim">{keepNumberUnit(pick(row.cells[2]))}</p>
           </li>
         ))}
       </ul>
@@ -144,7 +146,7 @@ function KeySpaceTable({ section }: { section: Section }) {
                     </span>
                   ) : null}
                 </td>
-                <td className="py-5 align-top text-[15.5px] leading-[1.7] text-dim">{pick(row.cells[2])}</td>
+                <td className="py-5 align-top text-[15.5px] leading-[1.7] text-dim">{keepNumberUnit(pick(row.cells[2]))}</td>
               </tr>
             ))}
           </tbody>
@@ -178,7 +180,7 @@ function DemoBand({ copy, demo, demoFallback }: ChapterLayoutProps) {
             {pick({ zh: '本地计算 · 无上传', en: 'local only · nothing uploaded' })}
           </p>
         </div>
-        <p className="mt-2 max-w-measure text-note leading-[1.7] text-dim">{pick(copy.demoHint)}</p>
+        <p className="mt-2 max-w-measure text-note leading-[1.7] text-dim">{keepNumberUnit(pick(copy.demoHint))}</p>
         <div className="instrument-panel mt-6 p-4 sm:p-6">
           {demo ?? <p className="text-sm text-paper-dim">{demoFallback ?? t('demoPending')}</p>}
         </div>
@@ -206,9 +208,9 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
             id={`${copy.id}-title`}
             className="mt-5 max-w-[760px] text-chapter leading-[1.2] text-strong"
           >
-            {pick(copy.title)}
+            {headline(pick(copy.title))}
           </h2>
-          <p className="mt-5 max-w-measure text-lede leading-[1.75] text-dim">{pick(copy.lede)}</p>
+          <p className="mt-5 max-w-measure text-lede leading-[1.75] text-dim">{keepNumberUnit(pick(copy.lede))}</p>
 
           <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-micro tracking-[0.08em] text-faint">
             <span>
@@ -240,7 +242,7 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
                   <span className="font-mono text-[13px] tracking-[0.1em] text-copper">
                     {sectionNumber(copy.number, index)}
                   </span>
-                  <h3 className="text-section leading-[1.35] text-strong">{pick(section.heading)}</h3>
+                  <h3 className="text-section leading-[1.35] text-strong">{headline(pick(section.heading))}</h3>
                 </div>
                 <p className="mt-1.5 font-mono text-micro tracking-[0.1em] text-faint">{section.heading[other]}</p>
               </div>
@@ -259,15 +261,15 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
                 <div className="min-w-0">
                   {section.aside ? (
                     <aside className="rounded-md border border-line border-l-2 border-l-copper bg-raised px-5 py-4">
-                      <p className="label-micro text-copper">{pick(section.aside.label)}</p>
-                      <p className="mt-2 text-sec leading-[1.75] text-dim">{pick(section.aside.text)}</p>
+                      <p className="label-micro text-copper">{keepNumberUnit(pick(section.aside.label))}</p>
+                      <p className="mt-2 text-sec leading-[1.75] text-dim">{keepNumberUnit(pick(section.aside.text))}</p>
                     </aside>
                   ) : section.callout ? (
                     <aside className="rounded-md border border-line border-l-2 border-l-copper bg-raised px-5 py-4">
                       <p className="label-micro text-copper">
-                        {section.callout.title ? pick(section.callout.title) : t('note')}
+                        {section.callout.title ? keepNumberUnit(pick(section.callout.title)) : t('note')}
                       </p>
-                      <p className="mt-2 text-sec leading-[1.75] text-dim">{pick(section.callout.text)}</p>
+                      <p className="mt-2 text-sec leading-[1.75] text-dim">{keepNumberUnit(pick(section.callout.text))}</p>
                     </aside>
                   ) : null}
                 </div>
@@ -294,11 +296,11 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
       <div className="mx-auto grid max-w-page gap-4 px-6 py-12 sm:grid-cols-2">
         <div className="rounded-lg border border-line bg-surface p-5">
           <p className="label-micro text-faint">{t('takeaway')}</p>
-          <p className="mt-2 text-note leading-[1.75] text-text">{pick(copy.takeaway)}</p>
+          <p className="mt-2 text-note leading-[1.75] text-text">{keepNumberUnit(pick(copy.takeaway))}</p>
         </div>
         <div className="rounded-lg border border-line bg-surface p-5">
           <p className="label-micro text-faint">{t('misconception')}</p>
-          <p className="mt-2 text-note leading-[1.75] text-text">{pick(copy.misconception)}</p>
+          <p className="mt-2 text-note leading-[1.75] text-text">{keepNumberUnit(pick(copy.misconception))}</p>
         </div>
       </div>
     </section>

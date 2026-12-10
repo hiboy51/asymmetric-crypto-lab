@@ -3,6 +3,7 @@ import { useLocale } from '../../i18n';
 import type { QuizQuestion } from '../../content/types';
 import { Button } from '../ui/Button';
 import { cn } from '../../lib/cn';
+import { keepNumberUnit } from '../../lib/typography';
 
 export function QuizSection({ questions }: { questions: QuizQuestion[] }) {
   const { pick, t } = useLocale();
@@ -33,7 +34,7 @@ export function QuizSection({ questions }: { questions: QuizQuestion[] }) {
                     <span className="mr-3 font-mono text-[13px] text-copper">
                       {String(index + 1).padStart(2, '0')}
                     </span>
-                    {pick(question.prompt)}
+                    {keepNumberUnit(pick(question.prompt))}
                   </legend>
                   <div className="mt-4 grid gap-2">
                     {question.options.map((option) => {
@@ -65,7 +66,7 @@ export function QuizSection({ questions }: { questions: QuizQuestion[] }) {
                             onChange={() => setAnswers((current) => ({ ...current, [question.id]: option.id }))}
                             className="mt-1.5 accent-copper"
                           />
-                          <span className="text-text">{pick(option.label)}</span>
+                          <span className="text-text">{keepNumberUnit(pick(option.label))}</span>
                         </label>
                       );
                     })}
@@ -84,7 +85,7 @@ export function QuizSection({ questions }: { questions: QuizQuestion[] }) {
                     <strong className="mr-2 text-strong">
                       {chosen === question.answerId ? t('correct') : t('incorrect')}
                     </strong>
-                    {pick(question.explain)}
+                    {keepNumberUnit(pick(question.explain))}
                   </p>
                 ) : null}
               </li>

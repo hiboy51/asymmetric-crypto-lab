@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { useLocale } from '../../i18n';
 import type { ChapterCopy } from '../../content/types';
+import { headline } from '../../lib/headline';
 
 export interface HeroProps {
   copy: ChapterCopy;
@@ -17,14 +18,14 @@ export function Hero({ copy, demo }: HeroProps) {
       className="relative overflow-hidden border-b border-line bg-page"
       data-hero
     >
-      <div className="mx-auto grid max-w-page gap-12 px-6 pt-16 pb-20 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:pt-24">
+      <div className="mx-auto grid max-w-page gap-12 px-6 pt-16 pb-20 xl:grid-cols-[1.05fr_0.95fr] xl:items-center lg:pt-24">
         <div>
           <p className="label-micro text-copper">{pick(copy.kicker)}</p>
           <h1
             id={`${copy.id}-title`}
             className="mt-6 max-w-[620px] text-display-xl leading-[1.12] tracking-[-0.01em] text-strong"
           >
-            {pick(copy.title)}
+            {headline(pick(copy.title))}
           </h1>
           <p className="mt-6 max-w-[560px] text-lede leading-[1.75] text-dim">{pick(copy.lede)}</p>
 
@@ -60,9 +61,9 @@ export function Hero({ copy, demo }: HeroProps) {
         </div>
 
         <div className="instrument-panel relative p-4 sm:p-5">
-          <div className="flex items-center justify-between label-micro text-paper-faint">
-            <span>fig. 00 — public / private</span>
-            <span className="text-copper">rev. b</span>
+          <div className="flex items-center justify-between gap-3 label-micro text-paper-faint">
+            <span className="truncate">fig. 00 — public / private</span>
+            <span className="hidden shrink-0 text-copper sm:inline">rev. b</span>
           </div>
           <div className="mt-4">{demo ?? <p className="text-sm text-paper-dim">{t('demoPending')}</p>}</div>
           <div className="mt-4 flex items-center justify-between border-t border-line-1 pt-3 label-micro text-paper-faint">

@@ -1,5 +1,6 @@
 import { useLocale } from '../../i18n';
 import type { SourceRef } from '../../content/types';
+import { keepNumberUnit } from '../../lib/typography';
 
 export function SourcesSection({ sources }: { sources: SourceRef[] }) {
   const { pick, t } = useLocale();
@@ -20,9 +21,9 @@ export function SourcesSection({ sources }: { sources: SourceRef[] }) {
                 rel="noreferrer"
                 target="_blank"
               >
-                {pick(source.title)} ↗
+                {keepNumberUnit(pick(source.title))} ↗
               </a>
-              <p className="mt-1 text-[14.5px] leading-[1.7] text-dim">{pick(source.note)}</p>
+              <p className="mt-1 text-[14.5px] leading-[1.7] text-dim">{keepNumberUnit(pick(source.note))}</p>
             </li>
           ))}
         </ol>

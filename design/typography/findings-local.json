@@ -1,0 +1,687 @@
+{
+  "site": "local",
+  "base": "http://127.0.0.1:4173/",
+  "generatedAt": "2026-12-10T03:19:22.327Z",
+  "widths": {
+    "360": {
+      "docOverflow": 0,
+      "scrollHeight": 41702,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "38px",
+        "width": 312,
+        "lines": 2
+      },
+      "overflow": [
+        {
+          "tag": "input",
+          "cls": "mt-2 h-9 w-full rounded-md border border-white/15 bg-ink-950/60 px-2.5 font-mono",
+          "scrollWidth": 261,
+          "clientWidth": 222,
+          "text": ""
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-display",
+          "scrollWidth": 335,
+          "clientWidth": 278,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex",
+          "scrollWidth": 335,
+          "clientWidth": 278,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-html",
+          "scrollWidth": 335,
+          "clientWidth": 278,
+          "text": "c≡me(modn)m≡cd(modn)"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 360
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 360
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 360
+        }
+      ],
+      "count": 0
+    },
+    "390": {
+      "docOverflow": 0,
+      "scrollHeight": 40188,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "38px",
+        "width": 342,
+        "lines": 2
+      },
+      "overflow": [
+        {
+          "tag": "input",
+          "cls": "mt-2 h-9 w-full rounded-md border border-white/15 bg-ink-950/60 px-2.5 font-mono",
+          "scrollWidth": 261,
+          "clientWidth": 252,
+          "text": ""
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-display",
+          "scrollWidth": 335,
+          "clientWidth": 308,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex",
+          "scrollWidth": 335,
+          "clientWidth": 308,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-html",
+          "scrollWidth": 335,
+          "clientWidth": 308,
+          "text": "c≡me(modn)m≡cd(modn)"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 390
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 390
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 390
+        }
+      ],
+      "count": 0
+    },
+    "768": {
+      "docOverflow": 0,
+      "scrollHeight": 29605,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "46.976px",
+        "width": 620,
+        "lines": 1
+      },
+      "overflow": [
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 768
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 768
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 768
+        }
+      ],
+      "count": 0
+    },
+    "1024": {
+      "docOverflow": 0,
+      "scrollHeight": 28781,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "55.168px",
+        "width": 620,
+        "lines": 1
+      },
+      "overflow": [
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "46px",
+          "width": 976,
+          "parentWidth": 1024
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "46px",
+          "width": 976,
+          "parentWidth": 1024
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "46px",
+          "width": 976,
+          "parentWidth": 1024
+        }
+      ],
+      "count": 0
+    },
+    "1440": {
+      "docOverflow": 0,
+      "scrollHeight": 27048,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "68px",
+        "width": 529,
+        "lines": 2
+      },
+      "overflow": [
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "46px",
+          "width": 1056,
+          "parentWidth": 1104
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "46px",
+          "width": 1056,
+          "parentWidth": 1104
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "46px",
+          "width": 1056,
+          "parentWidth": 1104
+        }
+      ],
+      "count": 0
+    }
+  },
+  "findings": [],
+  "headingLines": [
+    {
+      "width": 360,
+      "tag": "h1",
+      "section": "ch00",
+      "lines": [
+        "锁可以公开，",
+        "钥匙不能"
+      ]
+    },
+    {
+      "width": 360,
+      "tag": "h2",
+      "section": "ch01",
+      "lines": [
+        "一把钥匙，",
+        "两个陌生人"
+      ]
+    },
+    {
+      "width": 360,
+      "tag": "h2",
+      "section": "ch03",
+      "lines": [
+        "不用见面，",
+        "也有同一个秘密"
+      ]
+    },
+    {
+      "width": 360,
+      "tag": "h2",
+      "section": "ch05",
+      "lines": [
+        "证明是你，",
+        "也证明没被改"
+      ]
+    },
+    {
+      "width": 360,
+      "tag": "h3",
+      "section": "ch05",
+      "lines": [
+        "HTTPS 保证什么，",
+        "不保证什么"
+      ]
+    },
+    {
+      "width": 390,
+      "tag": "h1",
+      "section": "ch00",
+      "lines": [
+        "锁可以公开，",
+        "钥匙不能"
+      ]
+    },
+    {
+      "width": 390,
+      "tag": "h2",
+      "section": "ch01",
+      "lines": [
+        "一把钥匙，",
+        "两个陌生人"
+      ]
+    },
+    {
+      "width": 390,
+      "tag": "h2",
+      "section": "ch03",
+      "lines": [
+        "不用见面，",
+        "也有同一个秘密"
+      ]
+    },
+    {
+      "width": 390,
+      "tag": "h2",
+      "section": "ch05",
+      "lines": [
+        "证明是你，",
+        "也证明没被改"
+      ]
+    },
+    {
+      "width": 1440,
+      "tag": "h1",
+      "section": "ch00",
+      "lines": [
+        "锁可以公开，",
+        "钥匙不能"
+      ]
+    }
+  ],
+  "overlaps": []
+}

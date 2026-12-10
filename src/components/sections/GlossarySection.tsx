@@ -1,5 +1,6 @@
 import { useLocale } from '../../i18n';
 import type { GlossaryEntry } from '../../content/types';
+import { keepNumberUnit } from '../../lib/typography';
 
 export function GlossarySection({ entries }: { entries: GlossaryEntry[] }) {
   const { pick, t } = useLocale();
@@ -20,7 +21,7 @@ export function GlossarySection({ entries }: { entries: GlossaryEntry[] }) {
                   <span className="ml-2 font-mono text-micro tracking-[0.06em] text-faint">{pick(entry.alias)}</span>
                 ) : null}
               </dt>
-              <dd className="mt-1.5 text-sec leading-[1.75] text-dim">{pick(entry.definition)}</dd>
+              <dd className="mt-1.5 text-sec leading-[1.75] text-dim text-balance">{keepNumberUnit(pick(entry.definition))}</dd>
             </div>
           ))}
         </dl>

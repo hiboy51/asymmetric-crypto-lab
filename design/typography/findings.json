@@ -1,0 +1,2242 @@
+{
+  "generatedAt": "2026-12-10T03:09:43.448Z",
+  "widths": {
+    "360": {
+      "docOverflow": 0,
+      "scrollHeight": 41800,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "38px",
+        "width": 312,
+        "lines": 2
+      },
+      "overflow": [
+        {
+          "tag": "input",
+          "cls": "mt-2 h-9 w-full rounded-md border border-white/15 bg-ink-950/60 px-2.5 font-mono",
+          "scrollWidth": 261,
+          "clientWidth": 222,
+          "text": ""
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-display",
+          "scrollWidth": 335,
+          "clientWidth": 278,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex",
+          "scrollWidth": 335,
+          "clientWidth": 278,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-html",
+          "scrollWidth": 335,
+          "clientWidth": 278,
+          "text": "c≡me(modn)m≡cd(modn)"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 312
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 360
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 360
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "36px",
+          "width": 312,
+          "parentWidth": 360
+        }
+      ],
+      "count": 28
+    },
+    "390": {
+      "docOverflow": 0,
+      "scrollHeight": 40293,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "38px",
+        "width": 342,
+        "lines": 2
+      },
+      "overflow": [
+        {
+          "tag": "input",
+          "cls": "mt-2 h-9 w-full rounded-md border border-white/15 bg-ink-950/60 px-2.5 font-mono",
+          "scrollWidth": 261,
+          "clientWidth": 252,
+          "text": ""
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-display",
+          "scrollWidth": 335,
+          "clientWidth": 308,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex",
+          "scrollWidth": 335,
+          "clientWidth": 308,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "span",
+          "cls": "katex-html",
+          "scrollWidth": 335,
+          "clientWidth": 308,
+          "text": "c≡me(modn)m≡cd(modn)"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 342
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 390
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 390
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "36px",
+          "width": 342,
+          "parentWidth": 390
+        }
+      ],
+      "count": 30
+    },
+    "768": {
+      "docOverflow": 0,
+      "scrollHeight": 29605,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "46.976px",
+        "width": 620,
+        "lines": 1
+      },
+      "overflow": [
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 720
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 768
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 768
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "46px",
+          "width": 720,
+          "parentWidth": 768
+        }
+      ],
+      "count": 11
+    },
+    "1024": {
+      "docOverflow": 0,
+      "scrollHeight": 28355,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "55.168px",
+        "width": 487,
+        "lines": 2
+      },
+      "overflow": [
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 976
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "46px",
+          "width": 976,
+          "parentWidth": 1024
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "46px",
+          "width": 976,
+          "parentWidth": 1024
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "46px",
+          "width": 976,
+          "parentWidth": 1024
+        }
+      ],
+      "count": 18
+    },
+    "1440": {
+      "docOverflow": 0,
+      "scrollHeight": 27048,
+      "h1": {
+        "text": "锁可以公开，钥匙不能",
+        "fontSize": "68px",
+        "width": 529,
+        "lines": 2
+      },
+      "overflow": [
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 153,
+          "clientWidth": 1,
+          "text": "17≡5(mod12)17 \\equiv 5 \\pmod{12}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 135,
+          "clientWidth": 1,
+          "text": "g13=g8⋅g4⋅g1g^{13} = g^{8} \\cdot g^{4} \\cdot g^{1}"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 336,
+          "clientWidth": 1,
+          "text": "c≡me(modn)m≡cd(modn)c \\equiv m^{e} \\pmod{n} \\qquad"
+        },
+        {
+          "tag": "math",
+          "cls": "",
+          "scrollWidth": 178,
+          "clientWidth": 1,
+          "text": "d≡e−1(modφ(n))d \\equiv e^{-1} \\pmod{\\varphi(n)}"
+        }
+      ],
+      "chapterTitles": [
+        {
+          "section": "ch01",
+          "text": "一把钥匙，两个陌生人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch02",
+          "text": "在表盘上算乘方",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch03",
+          "text": "不用见面，也有同一个秘密",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch04",
+          "text": "把锁发给所有人",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch05",
+          "text": "证明是你，也证明没被改",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "ch06",
+          "text": "保证到哪里为止",
+          "font": "46px",
+          "width": 760,
+          "parentWidth": 1056
+        },
+        {
+          "section": "glossary",
+          "text": "术语表",
+          "font": "46px",
+          "width": 1056,
+          "parentWidth": 1104
+        },
+        {
+          "section": "quiz",
+          "text": "自测",
+          "font": "46px",
+          "width": 1056,
+          "parentWidth": 1104
+        },
+        {
+          "section": "sources",
+          "text": "延伸阅读",
+          "font": "46px",
+          "width": 1056,
+          "parentWidth": 1104
+        }
+      ],
+      "count": 10
+    }
+  },
+  "findings": [
+    {
+      "width": 360,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "对称的意思是同一把钥匙干两件事。这套办法本身不低级，它只是有个送货问题：钥匙怎么安全送到对方手里？第 4 节再算这笔账，从钥匙的数量说起。",
+      "at": 33,
+      "detail": "「问题」在 问|题 处断开 …它只是有个送货问题：钥匙怎么安…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 2969,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "凯撒今天没有安全性。用它演示，只因为三个零件都看得见：钥匙、改写、穷举。决定强度的是钥匙空间的大小；算法看着绕不绕，没什么用。",
+      "at": 33,
+      "detail": "「穷举」在 穷|举 处断开 …：钥匙、改写、穷举。决定强度的…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 6191,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "凯撒今天没有安全性。用它演示，只因为三个零件都看得见：钥匙、改写、穷举。决定强度的是钥匙空间的大小；算法看着绕不绕，没什么用。",
+      "at": 50,
+      "detail": "「算法」在 算|法 处断开 …匙空间的大小；算法看着绕不绕，…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 6191,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "钥匙空间决定穷举要多久：25 把一眨眼，2²⁵⁶ 把试到太阳熄灭也试不完。安全性来自这个数字的大小，和算法设计得漂不漂亮关系不大。",
+      "at": 37,
+      "detail": "「安全」在 安|全 处断开 …熄灭也试不完。安全性来自这个数…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 6556,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "公钥密码只用一种运算：在模运算里做乘方。往前算很快，往回求指数很慢。这一章讲这个落差，以及它为什么撑得起整个体系。",
+      "at": 47,
+      "detail": "「为什么」在 什|么 处断开 …落差，以及它为什么撑得起整个体…",
+      "fontSize": 19,
+      "lineHeight": 33.25,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 8871,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "反过来：5 的某次方除以 23 余 8，问这个次数是多少。这叫离散对数（discrete logarithm）。p=23 时答案只有 22 个候选，从 1 试到 22 就完了。",
+      "at": 62,
+      "detail": "「答案」在 答|案 处断开 …。p=23 时答案只有 22 …",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 5,
+      "rect": {
+        "x": 24,
+        "y": 10793,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "「难」不等于「无解」。离散对数的答案唯一，只是找到它的代价太高；这个代价还会随算法和硬件变化。",
+      "at": 16,
+      "detail": "「答案」在 答|案 处断开 …」。离散对数的答案唯一，只是找…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 13354,
+        "w": 270
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch03",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "Bob 选 b=15，算出 5¹⁵ mod 23=19，发回来。Alice 用 19⁶ mod 23 得到 2；Bob 用 8¹⁵ mod 23 也得到 2。共享密钥是 2，谁…",
+      "at": 81,
+      "detail": "「密钥」在 密|钥 处断开 …得到 2。共享密钥是 2，谁也…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 14887,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "消息 m=65，加密得到 2790。用 d 解密，2790²⁷⁵³ mod 3233 又回到 65。全程只有整数乘法和取余，没有一步在藏东西。",
+      "at": 22,
+      "detail": "「解密」在 解|密 处断开 …90。用 d 解密，2790²…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 20892,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "先把 65 加密成 2790，再解回去；切到「数字签名」看 588 怎么来；最后点「生成 2048 位密钥」，看看真实密文有多长。",
+      "at": 23,
+      "detail": "「数字」在 数|字 处断开 …解回去；切到「数字签名」看 5…",
+      "fontSize": 15.5,
+      "lineHeight": 26.35,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 21453,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch04",
+      "tag": "dt",
+      "kind": "word-split",
+      "text": "n = p·q · 模数",
+      "at": 10,
+      "detail": "「模数」在 模|数 处断开 … p·q · 模数…",
+      "fontSize": 12,
+      "lineHeight": 22.2,
+      "lines": 2,
+      "rect": {
+        "x": 54,
+        "y": 21950,
+        "w": 109
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "签名、证书、TLS 各管一件事：这条消息是谁发的，这把公钥属于谁，一次连接怎样同时做到加密和验证身份。三件凑齐，才有你每天看到的锁标。",
+      "at": 48,
+      "detail": "「身份」在 身|份 处断开 …做到加密和验证身份。三件凑齐，…",
+      "fontSize": 19,
+      "lineHeight": 33.25,
+      "lines": 5,
+      "rect": {
+        "x": 24,
+        "y": 24688,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch05",
+      "tag": "h3",
+      "kind": "heading-orphan",
+      "text": "证书把名字和公钥绑在一起",
+      "at": -1,
+      "detail": "标题末行只有 1 个字",
+      "fontSize": 24,
+      "lineHeight": 32.4,
+      "lines": 2,
+      "rect": {
+        "x": 67,
+        "y": 25520,
+        "w": 269
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "打开 HTTPS 页面时，TLS 1.3 先做密钥交换。客户端和服务器用 ECDHE 各自算出会话密钥；E 是 ephemeral，临时，每次连接换一对。",
+      "at": 24,
+      "detail": "「密钥交换」在 钥|交 处断开 …1.3 先做密钥交换。客户端和…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 26180,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "服务器随后出示证书，客户端验证签名，确认对面确实是这个域名。握手结束后换成对称加密，AES-GCM 或 ChaCha20-Poly1305，因为对称算法快得多。",
+      "at": 15,
+      "detail": "「签名」在 签|名 处断开 …书，客户端验证签名，确认对面确…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 5,
+      "rect": {
+        "x": 24,
+        "y": 26333,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "跟着握手走一遍，注意哪几步用非对称运算、哪一步之后换成对称加密；最后一步看私钥泄露之后还能不能解开旧流量。",
+      "at": 39,
+      "detail": "「泄露」在 泄|露 处断开 …最后一步看私钥泄露之后还能不能…",
+      "fontSize": 15.5,
+      "lineHeight": 26.35,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 26902,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "ECDHE 的临时密钥用完就丢。就算服务器的长期私钥某天泄露，昨天录下的流量也解不开，因为那一次的会话密钥已经不存在了。这个性质叫前向保密（forward secrecy）。",
+      "at": 18,
+      "detail": "「服务器」在 服|务 处断开 …用完就丢。就算服务器的长期私钥…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 5,
+      "rect": {
+        "x": 24,
+        "y": 28247,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "HTTPS 是加密加身份：中间人看不到内容，也没法冒充域名。这两件事由密钥交换和证书一起提供，少一件都不行。只加密不验身份，等于蒙着眼握手。",
+      "at": 36,
+      "detail": "「密钥交换」在 钥|交 处断开 …。这两件事由密钥交换和证书一起…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 28865,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "密码学的保证有明确边界，边界由攻击成本划定。量子计算正在挪这条线。迁移之所以急，是因为一个不起眼的词：先存后解。",
+      "at": 15,
+      "detail": "「攻击」在 攻|击 处断开 …确边界，边界由攻击成本划定。量…",
+      "fontSize": 19,
+      "lineHeight": 33.25,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 29781,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "意思是：目前最好的通用攻击大约要 2¹¹² 或 2¹²⁸ 次操作。位数只在同一类算法里能比，跨算法直接比位数，得出的结论一定是错的。",
+      "at": 40,
+      "detail": "「算法」在 算|法 处断开 …位数只在同一类算法里能比，跨算…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 30333,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "只要其中一个没被攻破，连接就还安全。紧迫感来自「先存后解」：今天录下的流量，可以等量子计算机成熟了再解。所以迁移不是等威胁出现才做。",
+      "at": 15,
+      "detail": "「安全」在 安|全 处断开 …攻破，连接就还安全。紧迫感来自…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 32071,
+        "w": 312
+      }
+    },
+    {
+      "width": 360,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "先把 TLS 升到 1.3、打开混合密钥交换。能现在做的事，等到威胁出现再做就贵了。",
+      "at": 20,
+      "detail": "「密钥交换」在 交|换 处断开 …、打开混合密钥交换。能现在做的…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 33914,
+        "w": 270
+      }
+    },
+    {
+      "width": 360,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "可以公开分发的密钥，用来上锁或验证签名。它和私钥同一次生成，但从公钥推不出私钥。",
+      "at": 17,
+      "detail": "「签名」在 签|名 处断开 …用来上锁或验证签名。它和私钥同…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 34630,
+        "w": 291
+      }
+    },
+    {
+      "width": 360,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "正向计算容易、反向求解极难的函数。所有公钥密码都建立在某种被广泛相信是单向的运算上。",
+      "at": 35,
+      "detail": "「单向」在 单|向 处断开 …种被广泛相信是单向的运算上。…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 35511,
+        "w": 291
+      }
+    },
+    {
+      "width": 360,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "由 CA 签名的数据结构，把域名或身份与一把公钥绑定。TLS 的信任链就是一张张证书串起来的。",
+      "at": 40,
+      "detail": "「证书」在 证|书 处断开 …任链就是一张张证书串起来的。…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 36685,
+        "w": 291
+      }
+    },
+    {
+      "width": 360,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "受信任的第三方，用自己的私钥为证书签名。根 CA 的私钥是整套信任的根，一旦失守影响全局。",
+      "at": 17,
+      "detail": "「签名」在 签|名 处断开 …己的私钥为证书签名。根 CA …",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 36832,
+        "w": 291
+      }
+    },
+    {
+      "width": 360,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "每次会话用临时密钥。长期私钥日后泄露，也解不开过去录下的流量。",
+      "at": 16,
+      "detail": "「泄露」在 泄|露 处断开 …。长期私钥日后泄露，也解不开过…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 45,
+        "y": 37126,
+        "w": 291
+      }
+    },
+    {
+      "width": 360,
+      "section": "sources",
+      "tag": "a",
+      "kind": "paragraph-widow",
+      "text": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management ↗",
+      "at": -1,
+      "detail": "段落末行只有 2 个字",
+      "fontSize": 16.5,
+      "lineHeight": 28.05,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 40521,
+        "w": 311
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "要求也就两条：没有钥匙时还原不回来，有钥匙时立刻还原。算法可以完全公开，安全性全部押在钥匙上，Kerckhoffs 在 1883 年就这么写了。",
+      "at": 37,
+      "detail": "「安全性」在 全|性 处断开 …以完全公开，安全性全部押在钥匙…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 2668,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "所以要找一种奇怪的办法：两个人在完全公开的信道上说话，旁边有人全程录音，最后却拥有一个只有他俩知道的秘密。第 3 章讲这个办法。",
+      "at": 18,
+      "detail": "「公开」在 公|开 处断开 …：两个人在完全公开的信道上说话…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 6791,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "麻烦在开头。要用同一把钥匙加密，先得让对方拿到它。可怎么安全地送？用另一把钥匙加密再送？那另一把又怎么送？问题原样退后一步。",
+      "at": 37,
+      "detail": "「钥匙」在 钥|匙 处断开 …地送？用另一把钥匙加密再送？那…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 7167,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "有人以为对称加密过时了。加密数据的还是它；公钥算法只在开头协商密钥、验证身份，慢得多。",
+      "at": 36,
+      "detail": "「身份」在 身|份 处断开 …协商密钥、验证身份，慢得多。…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 8259,
+        "w": 300
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "真实参数还要躲别的坑：p−1 不能分解得太干净，子群的阶不能太小，随机数必须真随机。所以没人自己挑参数，都用标准里写好的那些。",
+      "at": 39,
+      "detail": "「随机」在 随|机 处断开 …，随机数必须真随机。所以没人自…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 12422,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch03",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "真实参数下 p 是 2048 位，这一步要试的次数远超任何机器的能力。她并没有破解算法，只是拿不到那么多时间，也凑不出那么多算力。",
+      "at": 41,
+      "detail": "「算法」在 算|法 处断开 …。她并没有破解算法，只是拿不到…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 14976,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch03",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "DH 没有传输密钥。s 是双方各自算出来的，网络上只有 A 和 B。把它当成「交换密钥」，容易忽略这一点。",
+      "at": 41,
+      "detail": "「密钥」在 密|钥 处断开 …把它当成「交换密钥」，容易忽略…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 18152,
+        "w": 300
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "数字一大，差距变成天堑。两个 1024 位质数相乘，笔记本瞬间就能完成；把乘积分解回去，今天最好的算法和机器也做不到，而且已经几十年做不到。",
+      "at": 21,
+      "detail": "「质数」在 质|数 处断开 … 1024 位质数相乘，笔记本…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 19000,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "RSA 生成三样东西：模数 n，是两个大质数的乘积；公开指数 e；私密指数 d。公钥是 (n, e)，私钥是 (n, d)，两把钥匙不能互换。",
+      "at": 20,
+      "detail": "「质数」在 质|数 处断开 … n，是两个大质数的乘积；公开…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 19482,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "RSA 生成三样东西：模数 n，是两个大质数的乘积；公开指数 e；私密指数 d。公钥是 (n, e)，私钥是 (n, d)，两把钥匙不能互换。",
+      "at": 40,
+      "detail": "「公钥」在 公|钥 处断开 …私密指数 d。公钥是 (n, …",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 19482,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "先把 65 加密成 2790，再解回去；切到「数字签名」看 588 怎么来；最后点「生成 2048 位密钥」，看看真实密文有多长。",
+      "at": 25,
+      "detail": "「签名」在 签|名 处断开 …去；切到「数字签名」看 588…",
+      "fontSize": 15.5,
+      "lineHeight": 26.35,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 20746,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "先把 65 加密成 2790，再解回去；切到「数字签名」看 588 怎么来；最后点「生成 2048 位密钥」，看看真实密文有多长。",
+      "at": 51,
+      "detail": "「密钥」在 密|钥 处断开 … 2048 位密钥」，看看真实…",
+      "fontSize": 15.5,
+      "lineHeight": 26.35,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 20746,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "签名时顺序反过来，用私钥 d 处理，用公钥 e 验证。任何拿到 (n, e) 的人都能确认：这条消息来自 d 的持有者，而且没被改过。验证只需要公开的信息。",
+      "at": 19,
+      "detail": "「公钥」在 公|钥 处断开 … d 处理，用公钥 e 验证。…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 22198,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "第二是可乘性：c1 乘 c2 解密后等于 m1 乘 m2，密文能被拼起来做手脚。修法是加随机填充，加密用 OAEP，签名用 PSS，同样输入每次结果都不同。",
+      "at": 44,
+      "detail": "「随机」在 随|机 处断开 …手脚。修法是加随机填充，加密用…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 22908,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "实际做法是先对消息做哈希（hash），得到一段短摘要，再对摘要签名。消息再长，签名都是固定大小，验证时重算一次摘要就行。大文件也签得动。",
+      "at": 39,
+      "detail": "「签名」在 签|名 处断开 …名。消息再长，签名都是固定大小…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 24446,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "打开 HTTPS 页面时，TLS 1.3 先做密钥交换。客户端和服务器用 ECDHE 各自算出会话密钥；E 是 ephemeral，临时，每次连接换一对。",
+      "at": 25,
+      "detail": "「密钥交换」在 交|换 处断开 ….3 先做密钥交换。客户端和服…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 25287,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "打开 HTTPS 页面时，TLS 1.3 先做密钥交换。客户端和服务器用 ECDHE 各自算出会话密钥；E 是 ephemeral，临时，每次连接换一对。",
+      "at": 47,
+      "detail": "「会话」在 会|话 处断开 …HE 各自算出会话密钥；E 是…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 25287,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "服务器随后出示证书，客户端验证签名，确认对面确实是这个域名。握手结束后换成对称加密，AES-GCM 或 ChaCha20-Poly1305，因为对称算法快得多。",
+      "at": 37,
+      "detail": "「对称」在 对|称 处断开 …握手结束后换成对称加密，AES…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 25441,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "TLS 1.3 的握手只要一个往返，证书也在加密通道里走。但 ClientHello 里的 SNI 默认是明文，旁观者通常仍看得出你访问哪个域名，除非启用 ECH。",
+      "at": 22,
+      "detail": "「加密」在 加|密 处断开 …往返，证书也在加密通道里走。但…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 4,
+      "rect": {
+        "x": 46,
+        "y": 25719,
+        "w": 299
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "旧的静态 RSA 密钥交换没有这个性质：私钥一泄露，过去所有流量都能解开。TLS 1.3 直接删掉了这类模式，只留能提供前向保密的交换。",
+      "at": 20,
+      "detail": "「私钥」在 私|钥 处断开 …没有这个性质：私钥一泄露，过去…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 27507,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "但它不保证网站善良。钓鱼站也能申请证书、照样显示锁标。锁标只说明你在和这个域名对话，不说明这个域名值得你把密码和卡号交出去。",
+      "at": 17,
+      "detail": "「证书」在 证|书 处断开 …钓鱼站也能申请证书、照样显示锁…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 4,
+      "rect": {
+        "x": 24,
+        "y": 28069,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "2024 年 8 月，NIST 定稿了三份后量子密码（post-quantum cryptography）标准：FIPS 203 的 ML-KEM 管密钥封装，FIPS 204…",
+      "at": 24,
+      "detail": "「密码」在 密|码 处断开 …稿了三份后量子密码（post-…",
+      "fontSize": 18,
+      "lineHeight": 33.3,
+      "lines": 5,
+      "rect": {
+        "x": 24,
+        "y": 30406,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "对比 112 bit 和 128 bit 的差距，再看 Grover 把对称密钥砍半之后，AES-256 还剩多少。",
+      "at": 36,
+      "detail": "「对称」在 对|称 处断开 …rover 把对称密钥砍半之后…",
+      "fontSize": 15.5,
+      "lineHeight": 26.35,
+      "lines": 2,
+      "rect": {
+        "x": 24,
+        "y": 31353,
+        "w": 342
+      }
+    },
+    {
+      "width": 390,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "加密和解密用同一把密钥，速度快，适合处理大量数据。AES 与 ChaCha20 是现在的常用算法。",
+      "at": 46,
+      "detail": "「算法」在 算|法 处断开 … 是现在的常用算法。…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 33689,
+        "w": 321
+      }
+    },
+    {
+      "width": 390,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "paragraph-widow",
+      "text": "加密和解密用同一把密钥，速度快，适合处理大量数据。AES 与 ChaCha20 是现在的常用算法。",
+      "at": -1,
+      "detail": "段落末行只有 2 个字",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 33689,
+        "w": 321
+      }
+    },
+    {
+      "width": 390,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "只保留除法余数的算术，像钟表到点绕回。密码学用大质数作模数，结果永远落在 0 到 p−1 之间。",
+      "at": 19,
+      "detail": "「密码」在 密|码 处断开 …钟表到点绕回。密码学用大质数作…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 34129,
+        "w": 321
+      }
+    },
+    {
+      "width": 390,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "正向计算容易、反向求解极难的函数。所有公钥密码都建立在某种被广泛相信是单向的运算上。",
+      "at": 19,
+      "detail": "「公钥」在 公|钥 处断开 …难的函数。所有公钥密码都建立在…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 34276,
+        "w": 321
+      }
+    },
+    {
+      "width": 390,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "paragraph-widow",
+      "text": "正向计算容易、反向求解极难的函数。所有公钥密码都建立在某种被广泛相信是单向的运算上。",
+      "at": -1,
+      "detail": "段落末行只有 2 个字",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 34276,
+        "w": 321
+      }
+    },
+    {
+      "width": 390,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "用私钥对消息摘要生成的值，任何人都能用公钥验证来源与完整性。它不隐藏内容。",
+      "at": 19,
+      "detail": "「公钥」在 公|钥 处断开 …，任何人都能用公钥验证来源与完…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 45,
+        "y": 35250,
+        "w": 321
+      }
+    },
+    {
+      "width": 390,
+      "section": "sources",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "第 5 章的依据：1-RTT 握手、以 ECDHE 为基础的密钥交换、以及删掉静态 RSA 密钥交换，都写在这份规范里。",
+      "at": 30,
+      "detail": "「密钥」在 密|钥 处断开 …HE 为基础的密钥交换、以及删…",
+      "fontSize": 14.5,
+      "lineHeight": 24.65,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 38970,
+        "w": 342
+      }
+    },
+    {
+      "width": 768,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "凯撒今天没有安全性。用它演示，只因为三个零件都看得见：钥匙、改写、穷举。决定强度的是钥匙空间的大小；算法看着绕不绕，没什么用。",
+      "at": 42,
+      "detail": "「钥匙」在 钥|匙 处断开 …。决定强度的是钥匙空间的大小；…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 24,
+        "y": 4697,
+        "w": 720
+      }
+    },
+    {
+      "width": 768,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "钥匙空间决定穷举要多久：25 把一眨眼，2²⁵⁶ 把试到太阳熄灭也试不完。安全性来自这个数字的大小，和算法设计得漂不漂亮关系不大。",
+      "at": 38,
+      "detail": "「安全性」在 全|性 处断开 …灭也试不完。安全性来自这个数字…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 2,
+      "rect": {
+        "x": 24,
+        "y": 4946,
+        "w": 680
+      }
+    },
+    {
+      "width": 768,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "模运算里，往前算乘方很便宜，往回求指数很贵。非对称加密就架在这个差价上。",
+      "at": 17,
+      "detail": "「指数」在 指|数 处断开 …很便宜，往回求指数很贵。非对称…",
+      "fontSize": 16.5,
+      "lineHeight": 28.88,
+      "lines": 2,
+      "rect": {
+        "x": 45,
+        "y": 9710,
+        "w": 310
+      }
+    },
+    {
+      "width": 768,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "打开 HTTPS 页面时，TLS 1.3 先做密钥交换。客户端和服务器用 ECDHE 各自算出会话密钥；E 是 ephemeral，临时，每次连接换一对。",
+      "at": 47,
+      "detail": "「会话」在 会|话 处断开 …HE 各自算出会话密钥；E 是…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 2,
+      "rect": {
+        "x": 24,
+        "y": 18752,
+        "w": 720
+      }
+    },
+    {
+      "width": 768,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "只保留除法余数的算术，像钟表到点绕回。密码学用大质数作模数，结果永远落在 0 到 p−1 之间。",
+      "at": 19,
+      "detail": "「密码」在 密|码 处断开 …钟表到点绕回。密码学用大质数作…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 25252,
+        "w": 311
+      }
+    },
+    {
+      "width": 768,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "正向计算容易、反向求解极难的函数。所有公钥密码都建立在某种被广泛相信是单向的运算上。",
+      "at": 19,
+      "detail": "「公钥」在 公|钥 处断开 …难的函数。所有公钥密码都建立在…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 433,
+        "y": 25252,
+        "w": 311
+      }
+    },
+    {
+      "width": 768,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "paragraph-widow",
+      "text": "正向计算容易、反向求解极难的函数。所有公钥密码都建立在某种被广泛相信是单向的运算上。",
+      "at": -1,
+      "detail": "段落末行只有 2 个字",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 433,
+        "y": 25252,
+        "w": 311
+      }
+    },
+    {
+      "width": 768,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "paragraph-widow",
+      "text": "已知 g 和 g 的 x 次方除以 p 的余数，反过来求 x 的问题。参数合适时没有已知的高效解法。",
+      "at": -1,
+      "detail": "段落末行只有 2 个字",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 25399,
+        "w": 311
+      }
+    },
+    {
+      "width": 768,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "paragraph-widow",
+      "text": "确认对面确实是谁，而不只是确认消息没被改。证书与签名负责这件事，DH 本身不提供。",
+      "at": -1,
+      "detail": "段落末行只有 2 个字",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 433,
+        "y": 25546,
+        "w": 311
+      }
+    },
+    {
+      "width": 768,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "用私钥对消息摘要生成的值，任何人都能用公钥验证来源与完整性。它不隐藏内容。",
+      "at": 19,
+      "detail": "「公钥」在 公|钥 处断开 …，任何人都能用公钥验证来源与完…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 45,
+        "y": 25839,
+        "w": 311
+      }
+    },
+    {
+      "width": 768,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "保护网络连接的协议族。TLS 1.3 用 ECDHE 协商会话密钥，用证书认证身份，再用对称算法加密数据。",
+      "at": 46,
+      "detail": "「算法」在 算|法 处断开 …身份，再用对称算法加密数据。…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 433,
+        "y": 25986,
+        "w": 311
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "要求也就两条：没有钥匙时还原不回来，有钥匙时立刻还原。算法可以完全公开，安全性全部押在钥匙上，Kerckhoffs 在 1883 年就这么写了。",
+      "at": 27,
+      "detail": "「算法」在 算|法 处断开 …匙时立刻还原。算法可以完全公开…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 1873,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "安全性不该依赖「别人不知道算法」。算法公开，钥匙保密，这条规矩一百多年前就定下来了。",
+      "at": 19,
+      "detail": "「公开」在 公|开 处断开 …道算法」。算法公开，钥匙保密，…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 654,
+        "y": 1793,
+        "w": 325
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "钥匙空间是所有可能的钥匙。穷举就是把每一把都试一遍，代价随钥匙数量线性增长；而钥匙数量随密钥位数指数增长。",
+      "at": 39,
+      "detail": "「钥匙」在 钥|匙 处断开 …量线性增长；而钥匙数量随密钥位…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 654,
+        "y": 3541,
+        "w": 325
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "钥匙空间决定穷举要多久：25 把一眨眼，2²⁵⁶ 把试到太阳熄灭也试不完。安全性来自这个数字的大小，和算法设计得漂不漂亮关系不大。",
+      "at": 38,
+      "detail": "「安全性」在 全|性 处断开 …灭也试不完。安全性来自这个数字…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 2,
+      "rect": {
+        "x": 24,
+        "y": 4371,
+        "w": 680
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "这就是密钥分发（key distribution）的死结：保护信道要有钥匙，送钥匙又要一条已经保护好的信道。见面交换可以，但网上大多数对话，双方从没见过。",
+      "at": 35,
+      "detail": "「钥匙」在 钥|匙 处断开 …：保护信道要有钥匙，送钥匙又要…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 5176,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "乘法次数大约等于指数的位数。2048 位的指数，也就两千次上下的乘法，任何电脑都做得完。",
+      "at": 21,
+      "detail": "「指数」在 指|数 处断开 …2048 位的指数，也就两千次…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 654,
+        "y": 7020,
+        "w": 325
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "反过来：5 的某次方除以 23 余 8，问这个次数是多少。这叫离散对数（discrete logarithm）。p=23 时答案只有 22 个候选，从 1 试到 22 就完了。",
+      "at": 31,
+      "detail": "「离散」在 离|散 处断开 …数是多少。这叫离散对数（dis…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 7543,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "模运算里，往前算乘方很便宜，往回求指数很贵。非对称加密就架在这个差价上。",
+      "at": 25,
+      "detail": "「加密」在 加|密 处断开 …数很贵。非对称加密就架在这个差…",
+      "fontSize": 16.5,
+      "lineHeight": 28.88,
+      "lines": 2,
+      "rect": {
+        "x": 45,
+        "y": 9083,
+        "w": 438
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch03",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "Alice 以为自己握着和 Bob 的密钥，Bob 也这么想。Mallory 解密、读一遍、再加密发出去，两边都看不出异常。这就是中间人攻击（man-in-the-middle…",
+      "at": 39,
+      "detail": "「解密」在 解|密 处断开 …allory 解密、读一遍、再…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 11949,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "实际做法是先对消息做哈希（hash），得到一段短摘要，再对摘要签名。消息再长，签名都是固定大小，验证时重算一次摘要就行。大文件也签得动。",
+      "at": 29,
+      "detail": "「摘要」在 摘|要 处断开 …段短摘要，再对摘要签名。消息再…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 17146,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "ECDHE 的临时密钥用完就丢。就算服务器的长期私钥某天泄露，昨天录下的流量也解不开，因为那一次的会话密钥已经不存在了。这个性质叫前向保密（forward secrecy）。",
+      "at": 28,
+      "detail": "「泄露」在 泄|露 处断开 …的长期私钥某天泄露，昨天录下的…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 19182,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "Shor 算法（1994）能在多项式时间内分解大整数、求离散对数。一旦有足够大、能容错的量子计算机，RSA、ECC、DH 会一起失效。",
+      "at": 30,
+      "detail": "「对数」在 对|数 处断开 …大整数、求离散对数。一旦有足够…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 21054,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "Grover 算法只开平方：2¹²⁸ 次搜索降到 2⁶⁴ 次。对称加密的强度因此减半，所以把 AES-128 换成 AES-256 就够了，不用换算法。",
+      "at": 36,
+      "detail": "「强度」在 强|度 处断开 …次。对称加密的强度因此减半，所…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 24,
+        "y": 21182,
+        "w": 552
+      }
+    },
+    {
+      "width": 1024,
+      "section": "ch06",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "「量子计算机明天就能破解一切」太乐观：它需要百万级量子比特，还要能容错。但先存后解的威胁已经在那儿了。",
+      "at": 25,
+      "detail": "「量子」在 量|子 处断开 …：它需要百万级量子比特，还要能…",
+      "fontSize": 16.5,
+      "lineHeight": 28.88,
+      "lines": 2,
+      "rect": {
+        "x": 541,
+        "y": 23445,
+        "w": 438
+      }
+    },
+    {
+      "width": 1024,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "paragraph-widow",
+      "text": "用一对钥匙：公钥可以公开，私钥只在自己手里。它要解决的是两个陌生人怎么在公开信道上建立信任，而不是把加密做得更快。",
+      "at": -1,
+      "detail": "段落末行只有 2 个字",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 45,
+        "y": 23805,
+        "w": 439
+      }
+    },
+    {
+      "width": 1024,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "只保存在持有者手里的密钥，用来开锁或生成签名。私钥一泄露，等于把身份交了出去。",
+      "at": 26,
+      "detail": "「泄露」在 泄|露 处断开 …成签名。私钥一泄露，等于把身份…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 45,
+        "y": 23952,
+        "w": 439
+      }
+    },
+    {
+      "width": 1024,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "只保留除法余数的算术，像钟表到点绕回。密码学用大质数作模数，结果永远落在 0 到 p−1 之间。",
+      "at": 27,
+      "detail": "「模数」在 模|数 处断开 …码学用大质数作模数，结果永远落…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 45,
+        "y": 24191,
+        "w": 439
+      }
+    },
+    {
+      "width": 1024,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "保护网络连接的协议族。TLS 1.3 用 ECDHE 协商会话密钥，用证书认证身份，再用对称算法加密数据。",
+      "at": 35,
+      "detail": "「证书」在 证|书 处断开 …商会话密钥，用证书认证身份，再…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 561,
+        "y": 24789,
+        "w": 439
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "安全性不该依赖「别人不知道算法」。算法公开，钥匙保密，这条规矩一百多年前就定下来了。",
+      "at": 19,
+      "detail": "「公开」在 公|开 处断开 …道算法」。算法公开，钥匙保密，…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 902,
+        "y": 1757,
+        "w": 325
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "钥匙空间是所有可能的钥匙。穷举就是把每一把都试一遍，代价随钥匙数量线性增长；而钥匙数量随密钥位数指数增长。",
+      "at": 39,
+      "detail": "「钥匙」在 钥|匙 处断开 …量线性增长；而钥匙数量随密钥位…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 902,
+        "y": 3396,
+        "w": 325
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "钥匙空间决定穷举要多久：25 把一眨眼，2²⁵⁶ 把试到太阳熄灭也试不完。安全性来自这个数字的大小，和算法设计得漂不漂亮关系不大。",
+      "at": 38,
+      "detail": "「安全性」在 全|性 处断开 …灭也试不完。安全性来自这个数字…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 2,
+      "rect": {
+        "x": 192,
+        "y": 4199,
+        "w": 680
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch01",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "这就是密钥分发（key distribution）的死结：保护信道要有钥匙，送钥匙又要一条已经保护好的信道。见面交换可以，但网上大多数对话，双方从没见过。",
+      "at": 39,
+      "detail": "「钥匙」在 钥|匙 处断开 …道要有钥匙，送钥匙又要一条已经…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 192,
+        "y": 4932,
+        "w": 632
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "乘法次数大约等于指数的位数。2048 位的指数，也就两千次上下的乘法，任何电脑都做得完。",
+      "at": 21,
+      "detail": "「指数」在 指|数 处断开 …2048 位的指数，也就两千次…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 3,
+      "rect": {
+        "x": 902,
+        "y": 6632,
+        "w": 325
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch02",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "真实参数还要躲别的坑：p−1 不能分解得太干净，子群的阶不能太小，随机数必须真随机。所以没人自己挑参数，都用标准里写好的那些。",
+      "at": 33,
+      "detail": "「随机」在 随|机 处断开 …的阶不能太小，随机数必须真随机…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 2,
+      "rect": {
+        "x": 192,
+        "y": 8343,
+        "w": 632
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch04",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "RSA 生成三样东西：模数 n，是两个大质数的乘积；公开指数 e；私密指数 d。公钥是 (n, e)，私钥是 (n, d)，两把钥匙不能互换。",
+      "at": 35,
+      "detail": "「指数」在 指|数 处断开 …指数 e；私密指数 d。公钥是…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 2,
+      "rect": {
+        "x": 192,
+        "y": 12879,
+        "w": 632
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "光有公钥，你不知道它是谁的。证书（certificate）就是一份声明，由证书颁发机构（CA）用自己的私钥签名，写明这把公钥属于这个域名。",
+      "at": 37,
+      "detail": "「证书」在 证|书 处断开 …是一份声明，由证书颁发机构（C…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 2,
+      "rect": {
+        "x": 192,
+        "y": 16550,
+        "w": 632
+      }
+    },
+    {
+      "width": 1440,
+      "section": "ch05",
+      "tag": "p",
+      "kind": "word-split",
+      "text": "服务器随后出示证书，客户端验证签名，确认对面确实是这个域名。握手结束后换成对称加密，AES-GCM 或 ChaCha20-Poly1305，因为对称算法快得多。",
+      "at": 74,
+      "detail": "「算法」在 算|法 处断开 …05，因为对称算法快得多。…",
+      "fontSize": 19.5,
+      "lineHeight": 36.08,
+      "lines": 3,
+      "rect": {
+        "x": 192,
+        "y": 17023,
+        "w": 632
+      }
+    },
+    {
+      "width": 1440,
+      "section": "glossary",
+      "tag": "dd",
+      "kind": "word-split",
+      "text": "把每个字母按固定位数平移的替换密码，只有 25 把钥匙。今天毫无安全性，本站只用它展示钥匙、改写和穷举怎么配合。",
+      "at": 32,
+      "detail": "「安全」在 安|全 处断开 …钥匙。今天毫无安全性，本站只用…",
+      "fontSize": 15.5,
+      "lineHeight": 27.13,
+      "lines": 2,
+      "rect": {
+        "x": 769,
+        "y": 22765,
+        "w": 479
+      }
+    }
+  ]
+}
