@@ -102,18 +102,14 @@ test.describe('章节演示 / chapter demos', () => {
     expect(errors).toEqual([]);
   });
 
-  test('ch03：打开中间人攻击 → 出现两把不同密钥 s₁ ≠ s₂', async ({ page }) => {
+  test('ch03：最后两步是中间人攻击 → 两把不同密钥 s₁ ≠ s₂', async ({ page }) => {
     const errors = trackConsoleErrors(page);
     const section = await gotoChapter(page, 'ch03');
 
-    const mitm = section.getByRole('button', { name: '中间人攻击', exact: true });
-    await expect(mitm).toHaveAttribute('aria-pressed', 'false');
-    await mitm.click();
-    await expect(mitm).toHaveAttribute('aria-pressed', 'true');
-    await expect(section.getByText(/Eve 正分别与 Alice、Bob 握手/)).toBeVisible();
-
-    // 第 9 步给出两条链的 s 值。
     await goToLastStep(page, section);
+    await expect(progressText(section)).toContainText(/第 11 \/|Step 11/);
+    await expect(section.getByText(/再冒充 Alice|poses as Alice/)).toBeVisible();
+
     const warning = section.getByText(/s₁ = \d+ ≠ s₂ = \d+/).first();
     await expect(warning).toBeVisible();
 
@@ -121,7 +117,7 @@ test.describe('章节演示 / chapter demos', () => {
     const match = text.match(/s₁ = (\d+) ≠ s₂ = (\d+)/);
     expect(match, `未找到 s₁/s₂ 提示：${text}`).not.toBeNull();
     expect(match?.[1]).not.toBe(match?.[2]);
-    await expect(section.getByText('s₁ ≠ s₂', { exact: true })).toBeVisible();
+    await expect(section.getByText('s₁ ≠ s₂', { exact: true }).first()).toBeVisible();
 
     expect(errors).toEqual([]);
   });

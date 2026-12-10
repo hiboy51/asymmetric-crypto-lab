@@ -39,8 +39,8 @@ export const quiz: QuizQuestion[] = [
     ],
     answerId: 'c',
     explain: {
-      zh: '公钥的设计目的就是公开分发：它只能上锁、验证签名，不能开锁。想从公钥反推私钥，等价于分解大整数或解离散对数。所以贴出去不但没问题，本来就是这么用的。',
-      en: 'The public key is designed to be published. It can lock and verify, never unlock. Recovering the private key from it means factoring a large number or solving a discrete logarithm, so publishing it is the intended use, not a leak.',
+      zh: '公钥本来就是给人看的：它能上锁、能验签，唯独不能开锁。从公钥反推私钥，等于分解大整数或解离散对数。贴出去没有风险，这是它的正常用法。',
+      en: 'The public key is meant to be seen. It locks and verifies, and it cannot unlock. Recovering the private key from it means factoring a large number or solving a discrete logarithm, so publishing it is normal use.',
     },
   },
   {
@@ -81,8 +81,8 @@ export const quiz: QuizQuestion[] = [
     ],
     answerId: 'b',
     explain: {
-      zh: '两者共用同一套模幂运算，所以在教科书例子里看起来很像。但签名不保密：内容仍然公开，只是无法伪造或篡改。实际签名还要先用哈希压缩消息，再加 PSS 之类的填充。',
-      en: 'They share the same modular exponentiation, which is why toy examples look alike. But a signature conceals nothing: the text stays readable and merely cannot be forged or altered. Real signatures hash the message first and add padding such as PSS.',
+      zh: '两者用同一套模幂运算，所以教科书例子里看着很像。但签名不保密：内容照旧公开，只是没法伪造或篡改。实际签名先用哈希压缩消息，再加 PSS 之类的填充。',
+      en: 'They share the same modular exponentiation, which is why textbook examples look alike. But a signature conceals nothing: the text stays readable and merely cannot be forged. Real signatures hash the message first and add padding such as PSS.',
     },
   },
   {
@@ -123,7 +123,7 @@ export const quiz: QuizQuestion[] = [
     ],
     answerId: 'd',
     explain: {
-      zh: 's 从来没有被传输过，所以没有「读出来」这回事；A 乘 B 与 s 也没有关系。唯一的路是从 A 反推 a，也就是解离散对数。演示里 p=23 太小，试 22 次就能得到 a=6。',
+      zh: 's 从来没有被传输过，读不到；A 乘 B 也和 s 没关系。唯一的路是从 A 反推 a，也就是解离散对数。演示里 p=23 太小，试 22 次就能得到 a=6。',
       en: 'The secret s is never transmitted, so there is nothing to read, and A times B has no relation to it. The only route is to recover a from A, which is a discrete logarithm. In the demo p = 23 is so small that 22 tries give a = 6.',
     },
   },
@@ -165,7 +165,7 @@ export const quiz: QuizQuestion[] = [
     ],
     answerId: 'a',
     explain: {
-      zh: '同样的明文永远得到同样的密文，攻击者可以靠比对猜出内容；而密文相乘又对应明文相乘，可以被拼接利用。OAEP 与 PSS 加入随机性，才让同样的输入每次产出不同。模数大小是另一个问题。',
+      zh: '同样的明文永远得到同样的密文，攻击者可以拿猜测去比对；密文相乘又对应明文相乘，能被拼接利用。OAEP 与 PSS 加入随机性，同样输入每次结果都不同。模数大小是另一回事。',
       en: 'Identical plaintexts always give identical ciphertexts, so guesses can be matched, and multiplying ciphertexts multiplies plaintexts. OAEP and PSS add randomness so the same input never repeats. Modulus size is a separate matter.',
     },
   },
@@ -207,7 +207,7 @@ export const quiz: QuizQuestion[] = [
     ],
     answerId: 'c',
     explain: {
-      zh: 'Shor 算法针对大整数分解与离散对数，RSA、ECC、DH 都在射程内；Grover 只提供平方根加速，把对称密钥的有效强度减半。NIST 的三份后量子标准 FIPS 203/204/205 是在 2024 年 8 月定稿的。',
+      zh: 'Shor 攻击的是大整数分解与离散对数，RSA、ECC、DH 都在射程内；Grover 只给平方根加速，把对称强度减半。NIST 的三份后量子标准 FIPS 203/204/205 在 2024 年 8 月定稿。',
       en: 'Shor targets factoring and discrete logarithms, which puts RSA, ECC and DH in range; Grover offers only a square-root speedup, halving symmetric strength. The NIST standards FIPS 203, 204 and 205 were finalised in August 2024.',
     },
   },

@@ -6,11 +6,10 @@ import { CompareColumn } from '../../components/ui/NumberBoard';
 import { NumberCell } from '../../components/ui/NumberCell';
 import { RangeControl } from '../../components/ui/RangeControl';
 import { StatusPill } from '../../components/ui/StatusPill';
-import { Button } from '../../components/ui/Button';
 import { dhTrace } from '../../lib/crypto/dh';
 import { modPow } from '../../lib/crypto/mod';
 import { cn } from '../../lib/cn';
-import type { L10n } from '../../lib/types';
+import type { L10n, TraceStep } from '../../lib/types';
 
 const P = 23n;
 const G = 5n;
@@ -194,16 +193,48 @@ export default function Demo() {
   const { pick } = useLocale();
   const [a, setA] = useState(6);
   const [b, setB] = useState(15);
-  const [mitm, setMitm] = useState(false);
 
-  const steps = useMemo(() => dhTrace(P, G, BigInt(a), BigInt(b)), [a, b]);
-  const playback = useDemoPlayback('ch03', steps.length);
+  const baseSteps = useMemo(() => dhTrace(P, G, BigInt(a), BigInt(b)), [a, b]);
   const mitmValues = useMemo(() => pickMitmValues(BigInt(a), BigInt(b)), [a, b]);
+  const publicA = useMemo(() => modPow(G, BigInt(a), P).toString(), [a]);
+  const publicB = useMemo(() => modPow(G, BigInt(b), P).toString(), [b]);
+
+  // The man in the middle is steps 10–11, not a toggle: the narrative in §3.4
+  // needs something to point at, and the step order must match the section order.
+  const mitmSteps = useMemo<TraceStep[]>(
+    () => [
+      {
+        id: 'ch03-mitm-alice',
+        label: { zh: '⑩ Mallory 冒充 Bob，与 Alice 建一条密钥', en: '10. Mallory poses as Bob and keys with Alice' },
+        detail: {
+          zh: `Mallory 用自己的 e₁ 和 Alice 交换，Alice 算出 s₁ = A^e₁ = ${mitmValues.aliceS}，以为这就是和 Bob 的共享密钥。`,
+          en: `Mallory exchanges with Alice using her own e₁; Alice derives s₁ = A^e₁ = ${mitmValues.aliceS} and believes it is the key she shares with Bob.`,
+        },
+        state: { p: String(P), g: String(G), a: '—', b: '—', A: publicA, B: publicB, s: mitmValues.aliceS.toString() },
+        highlight: ['s'],
+      },
+      {
+        id: 'ch03-mitm-bob',
+        label: { zh: '⑪ 再冒充 Alice，与 Bob 建另一条', en: '11. Then poses as Alice and keys with Bob' },
+        detail: {
+          zh: `Mallory 用 e₂ 与 Bob 算出 s₂ = B^e₂ = ${mitmValues.bobS}。s₁ ≠ s₂，她分别解密、再加密转发，两边都以为在直接对话。DH 不认证身份，证书才补上这一环。`,
+          en: `Mallory derives s₂ = B^e₂ = ${mitmValues.bobS} with Bob. Since s₁ ≠ s₂ she decrypts and re-encrypts each side, while both believe they talk directly. DH does not authenticate; certificates do.`,
+        },
+        state: { p: String(P), g: String(G), a: '—', b: '—', A: publicA, B: publicB, s: mitmValues.bobS.toString() },
+        highlight: ['s'],
+      },
+    ],
+    [mitmValues, publicA, publicB],
+  );
+
+  const steps = useMemo(() => [...baseSteps, ...mitmSteps], [baseSteps, mitmSteps]);
+  const playback = useDemoPlayback('ch03', steps.length);
 
   // The URL step can briefly outrun the trace while a slider changes.
   const index = Math.min(playback.index, steps.length - 1);
   const step = steps[index] ?? steps[steps.length - 1]!;
-  const conclusion = index === steps.length - 1;
+  const mitm = index >= baseSteps.length;
+  const conclusion = index === baseSteps.length - 1;
 
   const hot = (key: string) => step.highlight?.includes(key) === true;
   const paramsHot = hot('p');
@@ -345,25 +376,15 @@ export default function Demo() {
       ) : null}
 
       <div className="border-t border-white/10 pt-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <Button
-            variant={mitm ? 'primary' : 'ghost'}
-            aria-pressed={mitm}
-            onClick={() => setMitm((current) => !current)}
-          >
-            <span
-              aria-hidden="true"
-              className={cn('h-2 w-2 rounded-full', mitm ? 'bg-ink-950' : 'bg-copper')}
-            />
-            {pick(TEXT.mitmTitle)}
-          </Button>
-          <StatusPill tone={mitm ? 'bad' : 'idle'}>
-            {mitm ? pick(TEXT.on) : pick(TEXT.off)}
-          </StatusPill>
-        </div>
-        <p className="mt-1 text-xs leading-relaxed text-paper-dim">
-          {mitm ? mitmStatus : pick(TEXT.mitmHintOff)}
-        </p>
+        {mitm ? (
+          <>
+            <div className="flex flex-wrap items-center gap-2">
+              <StatusPill tone="bad">{pick(TEXT.mitmTitle)}</StatusPill>
+              <span className="font-mono text-[12.5px] text-copper-soft">{pick(TEXT.sDiffer)}</span>
+            </div>
+            <p className="mt-1 text-[15.5px] leading-[1.7] text-paper-dim">{mitmStatus}</p>
+          </>
+        ) : null}
       </div>
     </div>
   );

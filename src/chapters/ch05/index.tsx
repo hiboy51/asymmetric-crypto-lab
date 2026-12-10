@@ -15,6 +15,7 @@ import {
   CERT_SIG_PREVIEW,
   DATA_LANES,
   FINISHED_LANES,
+  LEAK_LANES,
   HELLO_LANES,
   KEY_LANES,
   SESSION_KEY_PREVIEW,
@@ -49,6 +50,7 @@ const LANE_COPY: Record<Exclude<StepId, 'cert'>, { client: LaneCopy; server: Lan
   key: KEY_LANES,
   finished: FINISHED_LANES,
   data: DATA_LANES,
+  leak: LEAK_LANES,
 };
 
 type AddressState = 'pending' | 'secure' | 'broken';
@@ -112,7 +114,7 @@ function Timeline({
   const failedStep = failed ? 2 : -1;
 
   return (
-    <ol className="grid grid-cols-5 gap-1.5" aria-label={pick({ zh: '握手时间线', en: 'Handshake timeline' })}>
+    <ol className="grid grid-cols-6 gap-1.5" aria-label={pick({ zh: '握手时间线', en: 'Handshake timeline' })}>
       {STEPS.map((step, i) => {
         const active = i === index;
         const isFailed = i === failedStep;

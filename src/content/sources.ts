@@ -14,8 +14,8 @@ export const sources: SourceRef[] = [
     },
     url: 'https://doi.org/10.1109/TIT.1976.1055638',
     note: {
-      zh: '第 3 章的源头：密钥交换协议与公钥密码的提法都出自这篇论文。读它能看清「公开信道 + 各自私密」最初是怎么被说清楚的。',
-      en: 'The origin of chapter 3: both key exchange and the public-key idea appear here. Read it to see how public channel plus private choice was first framed.',
+      zh: '第 3 章的源头。密钥交换和公钥密码这两个想法都出自这篇论文，读它能看清「公开信道 + 各自私密」最早是怎么写的。',
+      en: 'Where chapter 3 comes from. Both key exchange and the public-key idea appear here, and it shows how public channel plus private choice was first framed.',
     },
   },
   {
@@ -26,8 +26,8 @@ export const sources: SourceRef[] = [
     },
     url: 'https://doi.org/10.1145/359340.359342',
     note: {
-      zh: 'RSA 的原始论文，加密与签名两种用法同时给出。第 4 章的模数、指数与签名方向都以此为准。',
-      en: 'The original RSA paper, presenting both encryption and signing. Chapter 4 follows its modulus, exponents and signing direction.',
+      zh: 'RSA 的原始论文，加密和签名两种用法一起给出。第 4 章的模数、指数和签名方向都以它为准。',
+      en: 'The original RSA paper, with both encryption and signing. Chapter 4 follows its modulus, exponents and signing direction.',
     },
   },
   {
@@ -38,8 +38,8 @@ export const sources: SourceRef[] = [
     },
     url: 'https://www.rfc-editor.org/rfc/rfc8017.html',
     note: {
-      zh: '第 4 章说的 OAEP 与 PSS 就在这里定义。想知道「加随机填充」具体长什么样，可以直接跳过去看这两节。',
-      en: 'This is where the OAEP and PSS padding from chapter 4 are defined. Jump to those sections for the concrete construction.',
+      zh: 'OAEP 和 PSS 就在这里定义。想知道「加随机填充」具体怎么做，翻到这两节就够了。',
+      en: 'This is where OAEP and PSS are defined. Two sections here cover everything chapter 4 says about randomised padding.',
     },
   },
   {
@@ -50,7 +50,7 @@ export const sources: SourceRef[] = [
     },
     url: 'https://www.rfc-editor.org/rfc/rfc8446.html',
     note: {
-      zh: '第 5 章的依据：1-RTT 握手、以 ECDHE 为基础的密钥交换、「删除静态 RSA 密钥交换」都写在这里。',
+      zh: '第 5 章的依据：1-RTT 握手、以 ECDHE 为基础的密钥交换、以及删掉静态 RSA 密钥交换，都写在这份规范里。',
       en: 'The reference for chapter 5: the 1-RTT handshake, ECDHE-based key exchange, and the removal of static RSA key exchange all live here.',
     },
   },
@@ -62,8 +62,8 @@ export const sources: SourceRef[] = [
     },
     url: 'https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final',
     note: {
-      zh: '第 6 章安全强度对照的来源：RSA-2048 约 112 bit、P-256 约 128 bit 出自其中的对照表，而不是凭印象估算。',
-      en: 'The source for the strength table in chapter 6: RSA-2048 at about 112 bits and P-256 at about 128 come from its comparison table.',
+      zh: '第 6 章对比表的来源。RSA-2048 约 112 bit、P-256 约 128 bit，都出自这份文件里的强度对照表。',
+      en: 'The source for the table in chapter 6: RSA-2048 at about 112 bits and P-256 at about 128 both come from its strength comparison.',
     },
   },
   {
@@ -74,8 +74,8 @@ export const sources: SourceRef[] = [
     },
     url: 'https://csrc.nist.gov/pubs/fips/203/final',
     note: {
-      zh: '2024 年 8 月定稿的后量子密钥封装标准（DOI: 10.6028/NIST.FIPS.203）。第 6 章提到的 ML-KEM-768 就定义在这里。',
-      en: 'The post-quantum key encapsulation standard finalised in August 2024 (DOI: 10.6028/NIST.FIPS.203). ML-KEM-768 from chapter 6 is defined here.',
+      zh: '2024 年 8 月定稿的后量子密钥封装标准（DOI: 10.6028/NIST.FIPS.203），第 6 章提到的 ML-KEM-768 就定义在这里。',
+      en: 'The post-quantum key encapsulation standard finalised in August 2024 (DOI: 10.6028/NIST.FIPS.203). The ML-KEM-768 from chapter 6 is defined here.',
     },
   },
   {
@@ -86,8 +86,8 @@ export const sources: SourceRef[] = [
     },
     url: 'https://csrc.nist.gov/pubs/fips/204/final',
     note: {
-      zh: '后量子签名的主力标准（DOI: 10.6028/NIST.FIPS.204），替代 RSA 签名与 ECDSA 的候选方案，2024 年 8 月定稿。',
-      en: 'The main post-quantum signature standard (DOI: 10.6028/NIST.FIPS.204), the candidate to replace RSA signatures and ECDSA; finalised in August 2024.',
+      zh: '后量子签名的主力标准（DOI: 10.6028/NIST.FIPS.204），用来替代 RSA 签名与 ECDSA 的候选，2024 年 8 月定稿。',
+      en: 'The main post-quantum signature standard (DOI: 10.6028/NIST.FIPS.204), the candidate to replace RSA signatures and ECDSA.',
     },
   },
   {
@@ -98,7 +98,7 @@ export const sources: SourceRef[] = [
     },
     url: 'https://csrc.nist.gov/pubs/fips/205/final',
     note: {
-      zh: '备用的后量子签名标准（DOI: 10.6028/NIST.FIPS.205），安全性只依赖哈希函数。第 6 章说「基于哈希」指的就是它。',
+      zh: '备用的后量子签名标准（DOI: 10.6028/NIST.FIPS.205），安全性只依赖哈希函数。第 6 章说「只靠哈希」指的就是它。',
       en: 'The backup post-quantum signature standard (DOI: 10.6028/NIST.FIPS.205), whose security rests only on hash functions.',
     },
   },
@@ -110,7 +110,7 @@ export const sources: SourceRef[] = [
     },
     url: 'https://doi.org/10.1109/SFCS.1994.365700',
     note: {
-      zh: '第 6 章「RSA/ECC/DH 会同时失效」的出处：多项式时间的量子分解与离散对数算法。',
+      zh: '第 6 章「RSA、ECC、DH 会一起失效」的出处：多项式时间的量子分解与离散对数算法。',
       en: 'The source for the claim that RSA, ECC and DH fail together: polynomial-time quantum factoring and discrete logarithms.',
     },
   },

@@ -5,119 +5,119 @@ const ch01: ChapterCopy = {
   number: '01',
   kicker: { zh: '对称加密 · Symmetric encryption', en: 'Symmetric encryption' },
   title: {
-    zh: '同一把钥匙，怎么交到对方手里',
-    en: 'One key, and no safe way to hand it over',
+    zh: '一把钥匙，两个陌生人',
+    en: 'One key, two strangers',
   },
   lede: {
-    zh: '对称加密又快又稳，是今天真正干活的那一个。它只有一个前提：两个人得先拥有同一把钥匙——而这件事在公开网络上出奇地难。',
-    en: 'Symmetric encryption is fast, sturdy, and does most of the real work today. It has one precondition: both sides must already hold the same key. On a public network, that is the hard part.',
+    zh: '对称加密是今天真正在用的东西：快、便宜、扛得住海量数据。麻烦只有一个，两个人得先有同一把钥匙，而他们往往从没见过面。',
+    en: 'Symmetric encryption does the real work today: fast, cheap, and fine with huge amounts of data. Its one problem is that both sides need the same key first, and they have usually never met.',
   },
   demoAfterSection: 2,
   sections: [
     {
       heading: {
-        zh: '快，但只有一把钥匙',
-        en: 'Fast, with a single key',
+        zh: '一把钥匙，锁也开锁',
+        en: 'One key locks and unlocks',
       },
       body: {
         zh: [
-          '对称加密（symmetric encryption）只有一把钥匙：用它上锁，也用它开锁。AES 和 ChaCha20 都属于这一类，今天网页上的流量绝大部分由它们加密。',
-          '它快得惊人：AES 的每一步都是简单的位运算，现代 CPU 甚至内置了专门指令（AES-NI），手机芯片每秒能处理上 GB 的数据。也正因为如此，真正保护你聊天记录和银行卡号的，一直是对称加密。',
+          '对称加密（symmetric encryption）只有一把钥匙，加密用它，解密也用它。AES 和 ChaCha20 都属于这一类，网页上的流量绝大多数由它们加密。',
+          'AES 的每一轮都是固定的几步替换和移位，CPU 甚至内置了专用指令（AES-NI）。在手机上加密几个 GB 的数据，几乎感觉不到变慢。',
         ],
         en: [
-          'Symmetric encryption uses one key to lock and the same key to unlock. AES and ChaCha20 are the workhorses, and they encrypt the overwhelming majority of the traffic you see online, from bank pages to chat apps, usually without you noticing.',
-          'They are astonishingly fast: AES rounds are simple bit operations, and modern CPUs even ship dedicated instructions (AES-NI), so a phone chip moves gigabytes per second and encryption barely registers in the experience. That is why your messages and card numbers are guarded by symmetric ciphers, not by the public-key maths in later chapters.',
+          'Symmetric encryption has a single key: the same one encrypts and decrypts. AES and ChaCha20 belong to this family, and they protect most of the traffic you load every day, from bank pages to chat apps.',
+          'Each AES round is a fixed sequence of substitutions and shifts, and modern CPUs even ship instructions for it (AES-NI). Encrypting a few gigabytes on a phone barely shows up in the clock or the battery. That speed is why the data itself is never encrypted with a public-key cipher.',
         ],
       },
       aside: {
         label: { zh: '分工 · Division of labour', en: 'Division of labour' },
         text: {
-          zh: '非对称算法（也就是公钥算法）负责开头——协商密钥、验证身份；对称算法负责干活——加密真正的数据。两套东西不是替代关系。',
-          en: 'Public-key algorithms open the conversation: agreeing on a key, checking an identity. Symmetric algorithms carry it. One does not replace the other.',
+          zh: '非对称算法（也就是公钥算法）负责开头：协商密钥、验证身份。对称算法负责后面全部的数据。两者不是替代关系。',
+          en: 'Public-key algorithms handle the opening: agreeing on a key, checking an identity. Symmetric ciphers carry the rest. Neither replaces the other.',
         },
       },
     },
     {
       heading: {
-        zh: '加密是一对互逆的动作',
-        en: 'Encryption is a reversible transformation',
+        zh: '加密就是按规则改写',
+        en: 'Encryption is a rule, run both ways',
       },
       body: {
         zh: [
-          '加密不是把内容藏起来，而是按一条明确的规则，把明文改写成密文；解密就是反过来执行同一条规则。规则里那个可以更换的参数，就是钥匙。',
-          '它只要求两件事：不知道钥匙时还原不了，知道钥匙时能立刻还原。算法本身可以是公开的，安全性全部押在钥匙上。',
-          '对称就是加密与解密共用同一把钥匙。它并不「低级」，只是必须先解决一个问题：怎么把钥匙交给对方。',
+          '加密不藏东西。它按一条明确的规则，把明文改写成密文；解密就是把同一条规则倒过来执行。规则里那个可以更换的参数，就是钥匙。换掉它，整段输出都不一样。',
+          '要求也就两条：没有钥匙时还原不回来，有钥匙时立刻还原。算法可以完全公开，安全性全部押在钥匙上，Kerckhoffs 在 1883 年就这么写了。',
+          '对称的意思是同一把钥匙干两件事。这套办法本身不低级，它只是有个送货问题：钥匙怎么安全送到对方手里？第 4 节再算这笔账，从钥匙的数量说起。',
         ],
         en: [
-          'Encryption does not hide content; it rewrites plaintext into ciphertext by an explicit rule, and decryption runs that rule backwards. The dial inside the rule is the key.',
-          'Two requirements follow: without the key it must be impractical to reverse, and with the key it must be instant. The algorithm itself can be public, because the security rides entirely on the key.',
-          'Symmetric means one key does both jobs. It is not a weaker idea; it simply has a delivery problem: how do you get the key to the other side?',
+          'Encryption does not hide anything. It rewrites plaintext into ciphertext by a stated rule, and decryption runs that rule backwards. The parameter you can change is the key. Swap it and the output changes completely.',
+          'That leaves two requirements: without the key, reversal must be impractical; with it, instant. The algorithm can be fully public, because all the security sits in the key. Kerckhoffs wrote that rule down in 1883.',
+          'Symmetric means one key does both jobs. Nothing about that is crude; it just has a delivery problem. How do you get the key to the other side safely? The next section does the arithmetic.',
         ],
       },
       aside: {
-        label: { zh: '原则 · 算法公开，钥匙保密', en: 'Kerckhoffs’s principle' },
+        label: { zh: 'Kerckhoffs 原则 · 算法公开，钥匙保密', en: 'Kerckhoffs’s principle' },
         text: {
-          zh: '一条密码的安全性不应该依赖「别人不知道算法是什么」。算法可以公开，钥匙必须保密。',
-          en: 'Security should never depend on an attacker not knowing how the cipher works. The algorithm may be public; the key must stay secret.',
+          zh: '安全性不该依赖「别人不知道算法」。算法公开，钥匙保密，这条规矩一百多年前就定下来了。',
+          en: 'Security should not depend on the attacker not knowing the method. Publish the algorithm, keep the key. Auguste Kerckhoffs wrote that down in 1883.',
         },
       },
     },
     {
       heading: {
-        zh: '从凯撒到 AES',
-        en: 'From Caesar to AES',
+        zh: '凯撒位移：25 把钥匙',
+        en: 'Caesar: twenty-five keys',
       },
       body: {
         zh: [
-          '凯撒位移（Caesar cipher）是两千年前的替换密码：每个字母往后挪 k 位，越过 Z 绕回 A。本章用它当教具，因为每一步都能手算、能当场验证，不需要相信黑盒。',
-          '它的钥匙空间很小。字母表只有 26 个字母，位移 0 和 26 都等于没动，所以真正不同的钥匙是 1 到 25 这 25 把。25 次尝试，人眼能试完，计算机只要几微秒。',
+          '凯撒位移（Caesar cipher）把每个字母往后挪 k 位，越过 Z 就回到 A。两千年前的军队用它传令，今天只适合当教具：每一步都能手算。',
+          '钥匙只有 25 把。字母表 26 个字母，挪 0 位和挪 26 位都等于没动，所以真正不同的位移是 1 到 25。25 次尝试，人眨眨眼就试完了。',
         ],
         en: [
-          'The Caesar cipher is a two-thousand-year-old substitution cipher: every letter moves k places forward, wrapping from Z back to A. It is the teaching aid here because each step can be done by hand and checked on the spot, with no black box to trust.',
-          'Its key space is tiny. The alphabet has 26 letters, and shifts 0 and 26 leave the text unchanged, so only the 25 keys from 1 to 25 are distinct. Twenty-five guesses is a glance for a person and microseconds for a machine.',
+          'The Caesar cipher moves every letter k places forward and wraps from Z back to A. Armies used it two thousand years ago. Today it is only good as a teaching aid, because you can check every step by hand.',
+          'There are only 25 keys. With 26 letters, shifting by 0 or by 26 changes nothing, so the distinct shifts are 1 through 25. Twenty-five tries is a coffee break for a person and a microsecond for a machine.',
         ],
       },
       demoStep: {
         step: 2,
         label: {
-          zh: '把位移调到 +3，按一次「加密」',
+          zh: '把位移调到 +3，按「加密」',
           en: 'Set the shift to +3 and press “Encrypt”',
         },
       },
     },
     {
       heading: {
-        zh: '钥匙空间与代价',
-        en: 'Key space and its price',
+        zh: '钥匙多了会怎样',
+        en: 'What more keys buy',
       },
       body: {
         zh: [
-          '把几种密码放进同一张表，差距才会显形。凯撒只有 25 把钥匙，DES 有 2⁵⁶ 把，AES-256 有 2²⁵⁶ 把：密钥每多一位，穷举的代价就翻一倍。',
+          '把几种密码放进一张表，差距一眼就出来。凯撒 25 把钥匙，DES 是 2⁵⁶，AES-256 是 2²⁵⁶。密钥每多一位，穷举的代价就翻一倍。',
         ],
         en: [
-          'Put the ciphers in one table and the gap becomes obvious. Caesar has 25 keys, DES has 2⁵⁶, AES-256 has 2²⁵⁶: every extra key bit doubles the cost of brute force.',
+          'Put a few ciphers side by side and the gap shows. Caesar has 25 keys, DES has 2⁵⁶, AES-256 has 2²⁵⁶. Every extra key bit doubles the work for anyone trying to guess.',
         ],
       },
       aside: {
         label: { zh: '概念 · 钥匙空间 Key space', en: 'Concept · Key space' },
         text: {
-          zh: '钥匙空间是所有可能钥匙的数量。穷举就是把每一把都试一遍：代价随钥匙数量线性增长，而钥匙数量随密钥位数指数增长。',
-          en: 'Key space is the number of possible keys. Brute force tries each one, so its cost grows linearly with the number of keys — while that number grows exponentially with key length.',
+          zh: '钥匙空间是所有可能的钥匙。穷举就是把每一把都试一遍，代价随钥匙数量线性增长；而钥匙数量随密钥位数指数增长。',
+          en: 'Key space is the set of all possible keys. Brute force tries each one, so the cost grows linearly with the number of keys, while that number grows exponentially with key length.',
         },
       },
       table: {
-        caption: { zh: '表 1 · 四种密码的钥匙空间与穷举代价', en: 'Table 1 · Key space and brute-force cost' },
+        caption: { zh: '表 1 · 钥匙空间与穷举代价', en: 'Table 1 · How many keys, and what trying them costs' },
         columns: [
           { zh: '密码', en: 'Cipher' },
-          { zh: '钥匙空间', en: 'Key space' },
-          { zh: '穷举代价', en: 'Cost to brute force' },
+          { zh: '钥匙空间', en: 'Keys' },
+          { zh: '穷举要多久', en: 'Time to try them all' },
         ],
         rows: [
           {
             cells: [
               { zh: '凯撒位移', en: 'Caesar shift' },
               { zh: '25 ≈ 2⁴·⁶', en: '25 ≈ 2⁴·⁶' },
-              { zh: '数秒内试完，今天毫无安全性', en: 'Seconds to exhaust; no security today' },
+              { zh: '几秒钟试完，今天毫无安全性', en: 'Seconds; no security today' },
             ],
             bar: 4.6,
             accent: true,
@@ -126,7 +126,7 @@ const ch01: ChapterCopy = {
             cells: [
               { zh: 'DES', en: 'DES' },
               { zh: '2⁵⁶ ≈ 7.2×10¹⁶', en: '2⁵⁶ ≈ 7.2×10¹⁶' },
-              { zh: '1998 年专用硬件 56 小时破解，已淘汰', en: 'Broken in 56 hours by 1998 hardware; retired' },
+              { zh: '1998 年专用硬件 56 小时破掉，已淘汰', en: 'Broken in 56 hours by 1998 hardware; retired' },
             ],
             bar: 56,
           },
@@ -134,7 +134,7 @@ const ch01: ChapterCopy = {
             cells: [
               { zh: 'AES-128', en: 'AES-128' },
               { zh: '2¹²⁸ ≈ 3.4×10³⁸', en: '2¹²⁸ ≈ 3.4×10³⁸' },
-              { zh: '远超宇宙年龄，今天仍安全', en: 'Far beyond the age of the universe; still safe' },
+              { zh: '比宇宙年龄还长，今天安全', en: 'Longer than the age of the universe' },
             ],
             bar: 128,
           },
@@ -142,101 +142,101 @@ const ch01: ChapterCopy = {
             cells: [
               { zh: 'AES-256', en: 'AES-256' },
               { zh: '2²⁵⁶ ≈ 1.2×10⁷⁷', en: '2²⁵⁶ ≈ 1.2×10⁷⁷' },
-              { zh: '远超太阳寿命，今天仍安全', en: 'Far beyond the sun’s lifetime; still safe' },
+              { zh: '比太阳寿命还长，今天安全', en: 'Longer than the Sun’s lifetime' },
             ],
             bar: 256,
           },
         ],
         note: {
-          zh: '凯撒位移今天毫无安全性；演示它是为了看清「钥匙、变换、穷举」三个零件怎么咬合。安全强度来自钥匙空间的大小，而不是算法看起来有多复杂。',
-          en: 'A Caesar cipher has no security today. It is here to show how key, transformation and brute force fit together: strength comes from the size of the key space, not from how intricate the algorithm looks.',
+          zh: '凯撒今天没有安全性。用它演示，只因为三个零件都看得见：钥匙、改写、穷举。决定强度的是钥匙空间的大小；算法看着绕不绕，没什么用。',
+          en: 'A Caesar cipher has no security today. It is here because the three parts are visible: key, transformation, brute force. Strength comes from the size of the key space, not from how clever the design looks.',
         },
       },
       bodyAfter: {
         zh: [
-          '现代对称加密早已不用位移。AES 把数据切成 128 位一块，做多轮替换与置换；ChaCha20 用加法、异或和移位。它们和凯撒的唯一共同点，是加密解密共用一把钥匙。',
-          '钥匙空间决定了穷举的代价：25 把钥匙一眨眼就试完，2²⁵⁶ 把钥匙试到太阳熄灭也试不完。安全强度来自这个数字，而不是算法看起来有多复杂。',
+          '现代对称加密不再挪字母。AES 把数据切成 128 位一块，做多轮替换和置换；ChaCha20 用加法、异或和移位。和凯撒的共同点只剩一条：一把钥匙。',
+          '钥匙空间决定穷举要多久：25 把一眨眼，2²⁵⁶ 把试到太阳熄灭也试不完。安全性来自这个数字的大小，和算法设计得漂不漂亮关系不大。',
         ],
         en: [
-          'Modern symmetric encryption does not shift letters. AES splits data into 128-bit blocks and runs many rounds of substitution and permutation; ChaCha20 mixes with addition, XOR and rotation. Their only debt to Caesar is the single shared key.',
-          'Key space sets the price of brute force: 25 keys fall in a blink, 2²⁵⁶ keys would outlast the sun. Security strength comes from that number, not from how intricate the algorithm looks.',
+          'Modern ciphers do not shift letters. AES cuts data into 128-bit blocks and runs many rounds of substitution and permutation; ChaCha20 mixes with addition, XOR and rotation. The only thing they share with Caesar is the single key.',
+          'Key space sets the price of brute force: 25 keys fall in a blink, 2²⁵⁶ would outlast the Sun. Security comes from that number, and only loosely from how elegant the design is. A clever design with a small space is still cheap to break.',
         ],
       },
     },
     {
       heading: {
-        zh: 'Eve 就在线上',
-        en: 'Eve is on the wire',
+        zh: 'Eve 在线上听',
+        en: 'Eve is listening',
       },
       body: {
         zh: [
-          '假设你找到一个信使，把钥匙交过去。公共信道上的窃听者（eavesdropper）——传统上叫 Eve——能看到你们传输的一切，包括那把钥匙。她不需要破解算法，复制一份就够了。',
-          '所以我们需要一种奇怪的能力：双方在完全公开的信道上交谈，旁观者听得一清二楚，最后却能拥有一个只有他们知道的秘密。下一章的 Diffie–Hellman 就是干这个的。',
+          '假设你找了个信使，把钥匙交过去。公共信道上有人听着，传统上叫 Eve，她能看见你发的一切，包括那把钥匙。她不用破解，抄一份就够了。',
+          '所以要找一种奇怪的办法：两个人在完全公开的信道上说话，旁边有人全程录音，最后却拥有一个只有他俩知道的秘密。第 3 章讲这个办法。',
         ],
         en: [
-          'Suppose you find a courier and hand the key over. Anyone listening on the public channel — Eve, traditionally — sees everything you transmit, including the key. She does not need to break the cipher; she copies it, and from then on she reads along with your friend.',
-          'So we need something strange: two parties talking in the open, fully overheard, who still end up sharing a secret only they know. Diffie–Hellman, in the next chapter, is exactly that trick — without ever sending the secret.',
+          'Suppose you send the key by courier. Someone is listening on the public channel, traditionally called Eve, and she sees everything you transmit, the key included. She does not need to break anything; she copies it.',
+          'So we need something odd: two people talking in the open, recorded the whole time, who still end up with a secret only they know. Chapter 3 builds that out of paint, then out of numbers.',
         ],
       },
       demoStep: {
         step: 4,
         label: {
-          zh: '切到「被窃听」，看 Eve 抄走什么',
-          en: 'Switch to “Tapped” and watch what Eve copies',
+          zh: '切到「被窃听」，看 Eve 记下了什么',
+          en: 'Switch to “Tapped” and see what Eve writes down',
         },
       },
     },
     {
       heading: {
-        zh: '绕不开的循环',
-        en: 'A circular dependency',
+        zh: '钥匙怎么送过去',
+        en: 'How to deliver the key',
       },
       body: {
         zh: [
-          '麻烦出在开头。你要用同一把钥匙加密，就得先让对方拿到这把钥匙。可你怎么安全地把钥匙送过去？再用另一把钥匙加密？那另一把又怎么送？',
-          '这就是密钥分发（key distribution）的死结：保护信道需要密钥，送密钥又需要一条已经被保护的信道。见面交换当然可以，但互联网上大多数对话，双方从没见过面。',
+          '麻烦在开头。要用同一把钥匙加密，先得让对方拿到它。可怎么安全地送？用另一把钥匙加密再送？那另一把又怎么送？问题原样退后一步。',
+          '这就是密钥分发（key distribution）的死结：保护信道要有钥匙，送钥匙又要一条已经保护好的信道。见面交换可以，但网上大多数对话，双方从没见过。',
         ],
         en: [
-          'The trouble starts at the beginning. To encrypt with one shared key, both sides need that key first. But how do you get it to the other side safely? Encrypt it with another key? Then that key needs delivering too, and the question moves one step back.',
-          'This is the key distribution problem: protecting a channel needs a key, and sending the key needs an already protected channel. Meeting in person works, but most conversations on the internet begin between strangers who will never share a room.',
+          'The trouble is at the start. To encrypt with one shared key, the other side must already have it. How do you send it safely? Encrypt it with another key? Then that key needs sending too, and the problem moves back one step.',
+          'That is the key distribution problem: protecting a channel needs a key, and delivering the key needs a channel that is already protected. Meeting in person works, but most conversations online start between strangers. There is no safe first move.',
         ],
       },
       demoStep: {
         step: 5,
         label: {
-          zh: '看演示的最后一步：死结',
-          en: 'Jump to the demo’s last step: the deadlock',
+          zh: '跳到演示最后一步：死结',
+          en: 'Jump to the last step: the deadlock',
         },
       },
     },
     {
       heading: {
-        zh: '人一多，钥匙就爆炸',
-        en: 'The key count explodes',
+        zh: '人多了，钥匙不够用',
+        en: 'More people, more keys',
       },
       body: {
         zh: [
-          '假设每两个人都需要一把独立的钥匙。3 个人要 3 把，10 个人要 45 把，1000 个人要 499500 把。每个人还得记住属于自己的那 999 把，丢一把就泄露一对对话。',
-          '撤销更麻烦。同事离职、设备丢失、钥匙外泄，你都得通知所有相关的人换新钥匙，而旧密文仍然躺在那儿。规模一大，这套账本本身就成了风险。',
+          '两个人用一把，三个人要三把，十个人要 45 把。一千个人呢？499500 把。每个人还要管住自己那 999 把，丢一把就漏掉一段对话。',
+          '换钥匙更麻烦。有人离职、电脑被偷、钥匙外泄，你都得通知一圈人，挨个换。旧密文还躺在服务器上，换钥匙救不了已经泄露的部分。',
         ],
         en: [
-          'Suppose every pair of people needs its own key. Three people need three keys, ten need forty-five, a thousand need 499,500. Each person must also track their own 999 of them, and losing one leaks exactly one conversation. That is the arithmetic of pairwise trust.',
-          'Revocation is worse. Someone leaves, a laptop is stolen, a key leaks — you must tell everyone to switch, while the old ciphertexts sit there forever. At scale the bookkeeping itself becomes the risk, and it grows faster than the team that maintains it.',
+          'Two people need one key; three need three; ten need forty-five. A thousand people need 499,500. Each of them also has to look after 999 keys, and losing one leaks one conversation. The count grows with the square of the headcount.',
+          'Changing keys is worse. Someone leaves, a laptop is stolen, a key leaks, and you have to tell everyone. Old ciphertexts sit on servers forever, and a new key cannot rescue what already leaked. Rotation is a project, not a click.',
         ],
       },
     },
   ],
   takeaway: {
-    zh: '对称加密又快又好，唯一的前提是：你得先有一次安全的机会，把钥匙交到对方手里。',
-    en: 'Symmetric encryption is fast and sound. Its only precondition is one safe moment in which to hand the key over.',
+    zh: '对称加密又快又便宜，前提是两个人先有同一把钥匙。这件事在公开网络上很难做到。',
+    en: 'Symmetric encryption is fast and cheap, as long as both sides already share a key. On a public network, that is the hard part.',
   },
   misconception: {
-    zh: '「只要算法够复杂就安全」是误解。安全强度取决于钥匙空间与实现，而不是算法看起来有多复杂。',
-    en: 'A common misconception is that a more intricate algorithm is automatically safer. Strength comes from key space and implementation, not from how clever the design looks.',
+    zh: '有人以为对称加密过时了。加密数据的还是它；公钥算法只在开头协商密钥、验证身份，慢得多。',
+    en: 'Some people think symmetric encryption is obsolete. It still encrypts the data; public-key algorithms only agree on keys and check identities at the start, and they are far slower.',
   },
   demoHint: {
-    zh: '把位移从 +3 调到 +25，再切到「被窃听」，看 Eve 怎样在一毫秒内试完整个钥匙空间。',
-    en: 'Move the shift from +3 to +25, then switch to “Tapped” and watch Eve exhaust the whole key space in a millisecond.',
+    zh: '把位移从 +3 拉到 +25，再切到「被窃听」，看 Eve 怎样一下试完整个钥匙空间。',
+    en: 'Drag the shift from +3 to +25, then switch to “Tapped” and watch Eve walk the whole key space in one go.',
   },
 };
 

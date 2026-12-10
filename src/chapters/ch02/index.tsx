@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import { useLocale } from '../../i18n';
 import { useDemoPlayback } from '../../lib/demo';
+import type { TraceStep } from '../../lib/types';
 import { modPow } from '../../lib/crypto/mod';
 import { modPowTrace } from '../../lib/crypto/trace';
 import { groupDigits } from '../../lib/format';
 import { BitStrip, NumberBoard } from '../../components/ui/NumberBoard';
-import { Button } from '../../components/ui/Button';
 import { Callout } from '../../components/ui/Callout';
 import { Formula } from '../../components/ui/Formula';
 import { RangeControl } from '../../components/ui/RangeControl';
@@ -119,12 +119,6 @@ function Clock({ modulus, value, label }: ClockProps) {
   );
 }
 
-interface Reversal {
-  key: string;
-  attempts: number;
-  foundAt: number | null;
-}
-
 /**
  * The deliberately dumb backwards direction: try every exponent in turn.
  * Returns how many tries it took, or `null` if the value never appears.
@@ -147,9 +141,40 @@ export default function Demo() {
   const [base, setBase] = useState(DEFAULT_BASE);
   const [exp, setExp] = useState(DEFAULT_EXP);
   const [modulus, setModulus] = useState(DEFAULT_MOD);
-  const [reversal, setReversal] = useState<Reversal | null>(null);
 
-  const steps = useMemo(() => modPowTrace(BigInt(base), BigInt(exp), BigInt(modulus)), [base, exp, modulus]);
+  const finalResult = useMemo(
+    () => modPow(BigInt(base), BigInt(exp), BigInt(modulus)).toString(10),
+    [base, exp, modulus],
+  );
+
+  const trace = useMemo(() => modPowTrace(BigInt(base), BigInt(exp), BigInt(modulus)), [base, exp, modulus]);
+  const reversal = useMemo(() => bruteForceExponent(base, exp, modulus), [base, exp, modulus]);
+
+  // Backwards is a step in its own right: "hard to reverse" is the point of the
+  // chapter, not a side button the reader may never press.
+  const reverseStep = useMemo<TraceStep>(
+    () => ({
+      id: 'ch02-reverse',
+      label: { zh: '反向：只能逐个试', en: 'Backwards: guess one by one' },
+      detail: {
+        zh: `把指数盖住，只留 ${base}^? mod ${modulus} = ${finalResult}。从 x = 1 逐个试，第 ${reversal.attempts} 次${reversal.foundAt === null ? '也没有命中' : `命中 x = ${reversal.foundAt}`}。表盘只有 ${modulus} 个刻度，试完只是一瞬间。`,
+        en: `Hide the exponent and keep ${base}^? mod ${modulus} = ${finalResult}. Try x = 1, 2, 3… in order; attempt ${reversal.attempts} ${reversal.foundAt === null ? 'still misses' : `hits x = ${reversal.foundAt}`}. A dial with only ${modulus} marks takes no time at all.`,
+      },
+      state: {
+        base: String(base),
+        exp: String(exp),
+        mod: String(modulus),
+        acc: finalResult,
+        result: finalResult,
+        attempts: String(reversal.attempts),
+        foundAt: reversal.foundAt === null ? '—' : String(reversal.foundAt),
+      },
+      highlight: ['result'],
+    }),
+    [base, exp, modulus, finalResult, reversal],
+  );
+
+  const steps = useMemo(() => [...trace, reverseStep], [trace, reverseStep]);
   const playback = useDemoPlayback('ch02', steps.length);
 
   // A shorter trace (after moving a slider) can leave the URL step past the end
@@ -158,6 +183,7 @@ export default function Demo() {
   const step = steps[safeIndex] ?? steps[steps.length - 1]!;
 
   const bits = exp.toString(2);
+  const isReverseStep = safeIndex >= trace.length;
   const isResultStep = safeIndex >= bits.length;
   // After k bits of a most-significant-bit-first walk, the accumulator is
   // base raised to the value of those k bits — so the formula tracks progress.
@@ -167,15 +193,6 @@ export default function Demo() {
   const parsedAcc = Number.parseInt(acc, 10);
   const pointer = Number.isFinite(parsedAcc) ? parsedAcc % modulus : 0;
   const tex = `${base}^{${stageExponent}} \\bmod ${modulus} = ${acc}`;
-
-  const finalResult = useMemo(
-    () => modPow(BigInt(base), BigInt(exp), BigInt(modulus)).toString(10),
-    [base, exp, modulus],
-  );
-
-  const reverseKey = `${base}:${exp}:${modulus}`;
-  const shownReversal = reversal && reversal.key === reverseKey ? reversal : null;
-  const runReverse = () => setReversal({ key: reverseKey, ...bruteForceExponent(base, exp, modulus) });
 
   const items = [
     { key: 'base', label: pick({ zh: '底数 base', en: 'base' }), value: groupDigits(step.state.base ?? '—') },
@@ -271,46 +288,41 @@ export default function Demo() {
         <p className="text-[15.5px] leading-[1.7] text-paper-dim">{step.detail?.[locale]}</p>
       </div>
 
-      <section className="space-y-2 rounded-lg border border-white/10 bg-ink-900/40 p-4">
-        <div className="flex flex-wrap items-center gap-3">
-          <Button variant="primary" onClick={runReverse}>
-            {pick({ zh: '试试反向', en: 'Try reversing' })}
-          </Button>
-          <p className="text-xs text-paper-dim">
-            {pick({
-              zh: `假装指数丢了：已知 ${base}^{?} mod ${modulus} = ${finalResult}，从 x = 1 开始逐个试。`,
-              en: `Pretend the exponent is lost: given ${base}^{?} mod ${modulus} = ${finalResult}, try x = 1, 2, 3… in order.`,
-            })}
-          </p>
-          {shownReversal ? (
-            <StatusPill tone={shownReversal.foundAt === null ? 'bad' : 'ok'}>
-              {pick({ zh: '尝试', en: 'attempts' })} {shownReversal.attempts}
-              {shownReversal.foundAt === null ? '' : ` · x = ${shownReversal.foundAt}`}
+      {isReverseStep ? (
+        <section className="space-y-3 rounded-lg border border-white/10 bg-ink-900/40 p-4">
+          <div className="flex flex-wrap items-center gap-3">
+            <StatusPill tone={reversal.foundAt === null ? 'bad' : 'ok'}>
+              {pick({ zh: '尝试', en: 'attempts' })} {reversal.attempts}
+              {reversal.foundAt === null ? '' : ` · x = ${reversal.foundAt}`}
             </StatusPill>
-          ) : null}
-        </div>
+            <p className="text-[15.5px] leading-[1.7] text-paper-dim">
+              {pick({
+                zh: `假装指数丢了：已知 ${base}^{?} mod ${modulus} = ${finalResult}，从 x = 1 开始逐个试。`,
+                en: `Pretend the exponent is lost: given ${base}^{?} mod ${modulus} = ${finalResult}, try x = 1, 2, 3… in order.`,
+              })}
+            </p>
+          </div>
 
-        {shownReversal ? (
           <p className="text-[15.5px] leading-[1.7] text-paper-dim">
-            {shownReversal.foundAt === null
+            {reversal.foundAt === null
               ? pick({
-                  zh: `把 ${shownReversal.attempts} 个候选指数都试完了，没有撞上 ${finalResult}。`,
-                  en: `All ${shownReversal.attempts} candidate exponents were tried; none produced ${finalResult}.`,
+                  zh: `把 ${reversal.attempts} 个候选指数都试完了，没有撞上 ${finalResult}。`,
+                  en: `All ${reversal.attempts} candidate exponents were tried; none produced ${finalResult}.`,
                 })
               : pick({
-                  zh: `第 ${shownReversal.attempts} 次命中最小的指数 x = ${shownReversal.foundAt}：${base}^{${shownReversal.foundAt}} mod ${modulus} = ${finalResult}。指数会循环，答案可能不止一个。`,
-                  en: `Attempt ${shownReversal.attempts} hits the smallest exponent x = ${shownReversal.foundAt}: ${base}^{${shownReversal.foundAt}} mod ${modulus} = ${finalResult}. Exponents cycle, so the smallest answer need not be the only one.`,
+                  zh: `第 ${reversal.attempts} 次命中最小的指数 x = ${reversal.foundAt}：${base}^{${reversal.foundAt}} mod ${modulus} = ${finalResult}。指数会循环，答案可能不止一个。`,
+                  en: `Attempt ${reversal.attempts} hits the smallest exponent x = ${reversal.foundAt}: ${base}^{${reversal.foundAt}} mod ${modulus} = ${finalResult}. Exponents cycle, so the smallest answer need not be the only one.`,
                 })}
           </p>
-        ) : null}
 
-        <Callout tone="warn" className="py-2">
-          {pick({
-            zh: `小数字可以暴力、大数字不行：${modulus} 个候选一秒试完，p 到 2048 位时枚举次数超过宇宙原子数。`,
-            en: `Brute force works on toys, not on real numbers: ${modulus} candidates take a second; 2048-bit p has more candidates than atoms in the universe.`,
-          })}
-        </Callout>
-      </section>
+          <Callout tone="warn" className="py-2">
+            {pick({
+              zh: `小数字可以暴力、大数字不行：${modulus} 个候选一秒试完，p 到 2048 位时枚举次数超过宇宙原子数。`,
+              en: `Brute force works on toys, not on real numbers: ${modulus} candidates take a second; 2048-bit p has more candidates than atoms in the universe.`,
+            })}
+          </Callout>
+        </section>
+      ) : null}
     </div>
   );
 }

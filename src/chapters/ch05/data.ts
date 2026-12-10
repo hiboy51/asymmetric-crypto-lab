@@ -9,7 +9,7 @@ export const ATTACKS: { id: Attack; label: L10n }[] = [
   { id: 'expired', label: { zh: '证书过期', en: 'Expired' } },
 ];
 
-export type StepId = 'hello' | 'key' | 'cert' | 'finished' | 'data';
+export type StepId = 'hello' | 'key' | 'cert' | 'finished' | 'data' | 'leak';
 export type WireDirection = 'right' | 'left' | 'both';
 
 export interface StepMeta {
@@ -54,6 +54,13 @@ export const STEPS: StepMeta[] = [
     id: 'data',
     short: { zh: '数据', en: 'Data' },
     label: { zh: '应用数据', en: 'Application data' },
+    encrypted: true,
+    direction: 'both',
+  },
+  {
+    id: 'leak',
+    short: { zh: '泄露', en: 'Leak' },
+    label: { zh: '服务器私钥泄露之后', en: 'After the server key leaks' },
     encrypted: true,
     direction: 'both',
   },
@@ -188,6 +195,33 @@ export const FINISHED_LANES: { client: LaneCopy; server: LaneCopy } = {
   },
 };
 
+export const LEAK_LANES: { client: LaneCopy; server: LaneCopy } = {
+  client: {
+    title: { zh: '旧连接', en: 'Past connection' },
+    tag: { zh: '已结束', en: 'closed' },
+    rows: [
+      { label: { zh: '会话密钥', en: 'session key' }, value: '已随连接销毁' },
+      { label: { zh: '录下的流量', en: 'captured traffic' }, value: '仍是密文' },
+    ],
+    note: {
+      zh: '会话密钥用完即弃，硬盘上没有副本。',
+      en: 'The session key was discarded; no copy was ever written to disk.',
+    },
+  },
+  server: {
+    title: { zh: '服务器', en: 'Server' },
+    tag: { zh: '被拖库', en: 'breached' },
+    rows: [
+      { label: { zh: '长期私钥', en: 'long-term key' }, value: '已泄露' },
+      { label: { zh: '旧会话密钥', en: 'old session key' }, value: '从未保存' },
+    ],
+    note: {
+      zh: '拿到长期私钥，也开不了昨天的会话。',
+      en: 'The long-term key does not reopen yesterday’s session.',
+    },
+  },
+};
+
 export const DATA_LANES: { client: LaneCopy; server: LaneCopy } = {
   client: {
     title: { zh: 'HTTP 请求', en: 'HTTP request' },
@@ -315,6 +349,10 @@ export const STEP_DETAILS: L10n[] = [
   {
     zh: '握手完成，HTTP 请求在对称加密的信道里传输。两端看到明文，线路上只有密文；非对称运算只在开头用了一次。',
     en: 'The handshake is done and the HTTP request travels through a symmetric channel. Plaintext at both ends, ciphertext on the wire; the expensive public-key maths happened once, at the start.',
+  },
+  {
+    zh: '服务器的长期私钥泄露了。攻击者拿到它，也解不开已经结束的会话：ECDHE 的会话密钥用完即弃，从未保存。这就是前向保密——一次泄露只影响未来的连接，不追溯过去。',
+    en: 'The server’s long-term private key has leaked. Even so, the attacker cannot open sessions that have already ended: the ECDHE session key was discarded and never stored. This is forward secrecy — one breach does not travel back in time.',
   },
 ];
 
