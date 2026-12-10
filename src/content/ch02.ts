@@ -12,6 +12,7 @@ const ch02: ChapterCopy = {
     zh: '公钥密码的全部原材料，是一种「正着算很容易、反着算极难」的运算。它的舞台是一块很大的表盘，而它的秘密只是一个方向的成本远高于另一个方向。',
     en: 'The raw material of every public-key system is an operation that is cheap to run forward and brutally expensive to run backward. Its stage is a very large clock face, and its secret is a difference in cost.',
   },
+  demoAfterSection: 2,
   sections: [
     {
       heading: {
@@ -42,14 +43,18 @@ const ch02: ChapterCopy = {
       },
     },
     {
+      demoStep: {
+        step: 0,
+        label: { zh: '跟着演示走一遍平方-乘', en: 'Walk the square-and-multiply steps' },
+      },
       heading: {
         zh: '正着算很容易',
         en: 'Forward is cheap',
       },
       body: {
         zh: [
-          '表盘上的乘幂看起来很吓人，其实不难。算 3 的 100 次方，不需要乘 100 次：每乘一次就取一次余数，数字始终不会变大，手算都撑得住。',
-          '平方-乘算法（square-and-multiply）把它做得更漂亮：把指数写成二进制，逐位平方，遇到 1 再乘一次底数。算 3 的 100 次方，只要不到十次乘法。',
+          '表盘上的乘幂看起来很吓人，其实不难。5 的 6 次方，不需要乘 6 次：每乘一次就取一次余数，数字始终不会变大。',
+          '平方-乘算法（square-and-multiply）把它做得更漂亮：把指数写成二进制，逐位平方，遇到 1 再乘一次底数。5⁶ 只要 3 次乘法；就算指数是 3¹⁰⁰，也只有 9 次。',
         ],
         en: [
           'Powers on a dial look intimidating but are not. You can compute 3 to the power 100 without 100 multiplications: reduce modulo after every step and the numbers stay small enough to check by hand. The dial keeps the arithmetic from exploding.',

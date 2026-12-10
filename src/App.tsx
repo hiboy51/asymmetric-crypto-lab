@@ -46,9 +46,11 @@ function Page() {
     window.addEventListener('keydown', markMoved, { once: true });
 
     const scrollToHash = (smooth: boolean) => {
-      const { chapterId } = parseHash(window.location.hash);
+      const { chapterId, hasStep } = parseHash(window.location.hash);
       if (!chapterId) return;
-      const target = document.getElementById(chapterId);
+      const target =
+        (hasStep ? document.getElementById(`demo-${chapterId}`) : null) ??
+        document.getElementById(chapterId);
       if (!target) return;
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       target.scrollIntoView({ behavior: smooth && !reduce ? 'smooth' : 'auto', block: 'start' });

@@ -12,6 +12,7 @@ const ch04: ChapterCopy = {
     zh: 'RSA 把上锁的权利发给全世界，只把开锁的权利留在自己手里。它赌的是一件很朴素的事：乘起来容易，拆回去难。',
     en: 'RSA hands the ability to lock to the whole world and keeps only the ability to open. It bets on something simple: multiplying is easy, pulling apart is not.',
   },
+  demoAfterSection: 2,
   sections: [
     {
       heading: {
@@ -86,6 +87,11 @@ const ch04: ChapterCopy = {
       },
     },
     {
+      demoStep: {
+        step: 0,
+        slot: 'sign',
+        label: { zh: '打开演示的「数字签名」模式', en: 'Open the demo in signature mode' },
+      },
       heading: {
         zh: '签名：把钥匙反过来用',
         en: 'Signing: running the keys backwards',
@@ -102,6 +108,10 @@ const ch04: ChapterCopy = {
       },
     },
     {
+      demoJump: {
+        zh: '回到演示，对照加解密与签名两种模式',
+        en: 'Back to the demo and compare the two modes',
+      },
       heading: {
         zh: '教科书 RSA 不能直接用',
         en: 'Textbook RSA is not enough',

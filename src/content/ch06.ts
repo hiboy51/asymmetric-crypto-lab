@@ -12,8 +12,13 @@ const ch06: ChapterCopy = {
     zh: '密码学给的是有明确边界的保证：边界由攻击成本定义。量子计算正在移动这条边界，而迁移的紧迫感来自一个不太起眼的词——先存后解。',
     en: 'Cryptography gives guarantees with hard edges, and those edges are set by cost. Quantum computing is moving them, and the urgency comes from an unglamorous phrase: harvest now, decrypt later.',
   },
+  demoAfterSection: 3,
   sections: [
     {
+      demoStep: {
+        step: 0,
+        label: { zh: '看安全强度对照表', en: 'See the security-strength table' },
+      },
       heading: {
         zh: '112 bit 是什么意思',
         en: 'What 112 bits means',
@@ -38,6 +43,10 @@ const ch06: ChapterCopy = {
       },
     },
     {
+      demoStep: {
+        step: 3,
+        label: { zh: '看 Grover 把强度砍半', en: 'See Grover halve the strength' },
+      },
       heading: {
         zh: '量子计算的两把刀',
         en: 'Two quantum threats',
@@ -103,8 +112,8 @@ const ch06: ChapterCopy = {
     },
   ],
   takeaway: {
-    zh: '加密给的是有明确边界的保证：边界由攻击成本定义，而量子计算正在移动这条边界。',
-    en: 'Encryption offers guarantees with explicit edges. The edges are set by attack cost, and quantum computing is moving them.',
+    zh: '现在就能做的三件事：升级 TLS、启用混合密钥交换、不要自造加密。',
+    en: 'Three things you can do now: upgrade TLS, enable hybrid key exchange, and never roll your own crypto.',
   },
   misconception: {
     zh: '「量子计算机明天就能破解一切」过于乐观：它需要百万级量子比特并保持容错。但「先存后解」的威胁已经真实存在，所以迁移现在就得开始。',

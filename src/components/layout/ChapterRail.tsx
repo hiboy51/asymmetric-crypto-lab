@@ -15,7 +15,7 @@ export function ChapterRail({ chapters }: { chapters: ChapterCopy[] }) {
           return (
             <li key={chapter.id} className="shrink-0">
               <a
-                href={`#/${chapter.id}/0`}
+                href={`#${chapter.id}`}
                 aria-current={active ? 'true' : undefined}
                 className={cn(
                   'flex items-center gap-2 border-b-2 px-2 py-2 font-mono text-[12.5px] transition-colors',

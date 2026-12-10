@@ -10,11 +10,11 @@ test.describe('导航 / navigation', () => {
     await expect(h1).toBeVisible();
     await expect(h1).toBeInViewport();
 
-    const railLink = page.locator('nav a[href="#/ch01/0"]');
+    const railLink = page.locator('nav a[href="#ch01"]');
     await expect(railLink).toBeVisible();
     await railLink.click();
 
-    await expect(page).toHaveURL(/#\/ch01\/0$/);
+    await expect(page).toHaveURL(/#ch01$/);
     const ch01 = chapterSection(page, 'ch01');
     await expect(ch01).toBeInViewport();
     await expect(progressBar(ch01)).toBeVisible();

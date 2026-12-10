@@ -383,7 +383,7 @@ export default function Demo() {
                           type="button"
                           aria-pressed={isSelected}
                           aria-label={`${item.family} · ${
-                            isSelected ? pick({ zh: '已选', en: 'Selected' }) : pick({ zh: '选中', en: 'Select' })
+                            isSelected ? pick({ zh: '已选', en: 'Selected' }) : pick({ zh: '选择', en: 'Select' })
                           }`}
                           onClick={() => setSelectedRow(index)}
                           className={cn(
@@ -393,7 +393,7 @@ export default function Demo() {
                               : 'border-white/15 text-paper-dim hover:border-copper/50 hover:text-paper',
                           )}
                         >
-                          {isSelected ? pick({ zh: '已选', en: 'Selected' }) : pick({ zh: '选中', en: 'Select' })}
+                          {isSelected ? pick({ zh: '已选', en: 'Selected' }) : pick({ zh: '选择', en: 'Select' })}
                         </button>
                       </td>
                     </tr>

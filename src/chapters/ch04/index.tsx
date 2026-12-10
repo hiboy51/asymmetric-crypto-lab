@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useLocale } from '../../i18n';
 import { useDemoPlayback } from '../../lib/demo';
+import { useDemoSlot } from '../../lib/hashRoute';
 import type { TraceStep } from '../../lib/types';
 import { StepControls } from '../../components/ui/StepControls';
 import { NumberBoard, type NumberItem } from '../../components/ui/NumberBoard';
@@ -166,7 +167,17 @@ export default function Demo() {
   }, [signature, tampered, message]);
 
   const playback = useDemoPlayback('ch04', total);
+  const slot = useDemoSlot('ch04');
   const index = Math.min(playback.index, total - 1);
+
+  // `#/ch04/sign/0` (or any sign/step link) opens the signature mode directly,
+  // so §4.4 does not have to explain "now find the mode switch".
+  useEffect(() => {
+    if (slot !== 'sign') return;
+    setMode('sign');
+    playback.go(0);
+    // Intentionally only react to slot changes; switching mode by hand is local state.
+  }, [slot]);
   const steps = mode === 'crypt' ? cryptSteps : signSteps;
   const activeStep: TraceStep | undefined = steps[index] ?? steps[0];
   // The URL can still hold a step from the other mode for one render; never let

@@ -45,13 +45,13 @@ export function Hero({ copy, demo }: HeroProps) {
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
-              href="#/ch01/0"
+              href="#ch01"
               className="inline-flex h-12 items-center rounded-sm bg-copper px-6 font-mono text-[13px] tracking-[0.1em] text-page uppercase transition-colors hover:bg-copper-soft"
             >
               {t('startChapter')}
             </a>
             <a
-              href="#/ch04/0"
+              href="#ch04"
               className="inline-flex h-12 items-center rounded-sm border border-line px-6 font-mono text-[13px] tracking-[0.1em] text-dim uppercase transition-colors hover:border-line-strong hover:text-strong"
             >
               RSA →

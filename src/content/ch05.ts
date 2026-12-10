@@ -12,6 +12,7 @@ const ch05: ChapterCopy = {
     zh: '签名说清了「是谁发的」，证书说清了「凭什么相信这把钥匙」，TLS 把它们和对称加密拼成一次完整的对话。你每天点开的小锁标，就是这条链的出口。',
     en: 'Signatures answer who sent it. Certificates answer why this key should be believed. TLS assembles both with symmetric encryption into one conversation. The padlock you click every day is the exit of that chain.',
   },
+  demoAfterSection: 2,
   sections: [
     {
       heading: {
@@ -30,6 +31,10 @@ const ch05: ChapterCopy = {
       },
     },
     {
+      demoStep: {
+        step: 2,
+        label: { zh: '看第 3 步的证书与签名', en: 'See the certificate step in the handshake' },
+      },
       heading: {
         zh: '证书：把名字和公钥绑起来',
         en: 'Certificates tie a name to a key',
@@ -46,6 +51,10 @@ const ch05: ChapterCopy = {
       },
     },
     {
+      demoStep: {
+        step: 0,
+        label: { zh: '从 ClientHello 开始走', en: 'Start at ClientHello' },
+      },
       heading: {
         zh: 'TLS 1.3 的一次握手',
         en: 'One TLS 1.3 handshake',

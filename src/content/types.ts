@@ -39,6 +39,10 @@ export interface Section {
   /** Optional inline formula rendered with KaTeX, e.g. "c = m^{e} \\bmod n". */
   formula?: L10n;
   table?: DataTable;
+  /** Inline link that jumps to a specific demo step (e.g. "step 4: tapped"). */
+  demoStep?: { step: number; label: L10n; slot?: string };
+  /** Inline link that scrolls to the demo band without changing the step. */
+  demoJump?: L10n;
 }
 
 export interface ChapterCopy {
@@ -55,6 +59,11 @@ export interface ChapterCopy {
   misconception: L10n;
   /** Short hint shown above the interactive demo. */
   demoHint: L10n;
+  /**
+   * Zero-based section index after which the demo band is rendered. Defaults to
+   * the last section; chapters whose demo explains an early idea move it up.
+   */
+  demoAfterSection?: number;
 }
 
 export interface GlossaryEntry {

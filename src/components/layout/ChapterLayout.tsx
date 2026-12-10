@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import { useLocale } from '../../i18n';
 import type { ChapterCopy, Section } from '../../content/types';
 import { Formula } from '../ui/Formula';
@@ -33,6 +33,34 @@ function Paragraphs({ paragraphs }: { paragraphs: string[] }) {
           {paragraph}
         </p>
       ))}
+    </div>
+  );
+}
+
+function DemoLinks({ copy, section }: { copy: ChapterCopy; section: Section }) {
+  const { pick } = useLocale();
+  if (!section.demoStep && !section.demoJump) return null;
+  return (
+    <div className="mt-5 flex flex-wrap gap-2">
+      {section.demoStep ? (
+        <a
+          href={`#/${copy.id}/${section.demoStep.slot ? `${section.demoStep.slot}/` : ''}${section.demoStep.step}`}
+          className="inline-flex items-center gap-2 rounded-sm border border-line bg-surface px-4 py-2 text-[14.5px] text-dim transition-colors hover:border-line-strong hover:text-strong"
+        >
+          <span className="label-micro text-copper">{pick({ zh: '演示', en: 'demo' })}</span>
+          {pick(section.demoStep.label)}
+          <span aria-hidden="true">→</span>
+        </a>
+      ) : null}
+      {section.demoJump ? (
+        <a
+          href={`#demo-${copy.id}`}
+          className="inline-flex items-center gap-2 rounded-sm border border-line px-4 py-2 text-[14.5px] text-dim transition-colors hover:border-line-strong hover:text-strong"
+        >
+          {pick(section.demoJump)}
+          <span aria-hidden="true">↑</span>
+        </a>
+      ) : null}
     </div>
   );
 }
@@ -133,9 +161,36 @@ function KeySpaceTable({ section }: { section: Section }) {
   );
 }
 
+function DemoBand({ copy, demo, demoFallback }: ChapterLayoutProps) {
+  const { pick, t } = useLocale();
+
+  return (
+    <div id={`demo-${copy.id}`} className="demo-band scroll-mt-24 border-y border-line">
+      <div className="mx-auto max-w-page px-6 py-14">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="label-micro text-copper">
+              {copy.id.toUpperCase()} · {pick({ zh: '实验台', en: 'lab bench' })}
+            </p>
+            <h3 className="mt-2 max-w-measure text-[27px] leading-[1.3] text-strong">{t('demo')}</h3>
+          </div>
+          <p className="label-micro text-faint">
+            {pick({ zh: '本地计算 · 无上传', en: 'local only · nothing uploaded' })}
+          </p>
+        </div>
+        <p className="mt-2 max-w-measure text-note leading-[1.7] text-dim">{pick(copy.demoHint)}</p>
+        <div className="instrument-panel mt-6 p-4 sm:p-6">
+          {demo ?? <p className="text-sm text-paper-dim">{demoFallback ?? t('demoPending')}</p>}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) {
   const { pick, t, locale } = useLocale();
   const minutes = readingMinutes(copy, locale);
+  const demoIndex = Math.min(copy.demoAfterSection ?? copy.sections.length - 1, copy.sections.length - 1);
 
   return (
     <section id={copy.id} aria-labelledby={`${copy.id}-title`} className="scroll-mt-24 border-t border-line">
@@ -173,11 +228,13 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
             className="chapter-numeral pointer-events-none absolute right-0 top-0 hidden select-none lg:block"
           />
         </header>
+      </div>
 
-        {copy.sections.map((section, index) => {
-          const other = locale === 'zh' ? 'en' : 'zh';
-          return (
-            <section key={pick(section.heading)} className="pt-12">
+      {copy.sections.map((section, index) => {
+        const other = locale === 'zh' ? 'en' : 'zh';
+        return (
+          <Fragment key={pick(section.heading)}>
+            <div className="mx-auto max-w-page px-6 pt-12">
               <div className="border-b border-line pb-3">
                 <div className="flex items-baseline gap-4">
                   <span className="font-mono text-[13px] tracking-[0.1em] text-copper">
@@ -191,6 +248,7 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
               <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,680px)_368px] lg:gap-14">
                 <div className="min-w-0">
                   <Paragraphs paragraphs={pick(section.body)} />
+                  <DemoLinks copy={copy} section={section} />
                   {section.formula ? (
                     <div className="mt-5 overflow-x-auto rounded-md border border-line bg-surface px-4 py-3">
                       <Formula tex={pick(section.formula)} block />
@@ -226,28 +284,12 @@ export function ChapterLayout({ copy, demo, demoFallback }: ChapterLayoutProps) 
                   <Paragraphs paragraphs={pick(section.bodyAfter)} />
                 </div>
               ) : null}
-            </section>
-          );
-        })}
-      </div>
-
-      <div className="demo-band mt-16 border-y border-line">
-        <div className="mx-auto max-w-page px-6 py-14">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="label-micro text-copper">
-                {copy.id.toUpperCase()} · {pick({ zh: '实验台', en: 'lab bench' })}
-              </p>
-              <h3 className="mt-2 max-w-measure text-[27px] leading-[1.3] text-strong">{t('demo')}</h3>
             </div>
-            <p className="label-micro text-faint">{pick({ zh: '本地计算 · 无上传', en: 'local only · nothing uploaded' })}</p>
-          </div>
-          <p className="mt-2 max-w-measure text-note leading-[1.7] text-dim">{pick(copy.demoHint)}</p>
-          <div className="instrument-panel mt-6 p-4 sm:p-6">
-            {demo ?? <p className="text-sm text-paper-dim">{demoFallback ?? t('demoPending')}</p>}
-          </div>
-        </div>
-      </div>
+
+            {index === demoIndex ? <DemoBand copy={copy} demo={demo} demoFallback={demoFallback} /> : null}
+          </Fragment>
+        );
+      })}
 
       <div className="mx-auto grid max-w-page gap-4 px-6 py-12 sm:grid-cols-2">
         <div className="rounded-lg border border-line bg-surface p-5">

@@ -12,6 +12,7 @@ const ch03: ChapterCopy = {
     zh: 'Diffie–Hellman 解决的是第 1 章留下的死结：两个从没见过面的人，在所有人都听得见的信道上，算出一个只有他们知道的秘密。',
     en: 'Diffie–Hellman solves the deadlock from chapter 1: two people who have never met, on a channel everyone can hear, end up with a secret only they know.',
   },
+  demoAfterSection: 2,
   sections: [
     {
       heading: {
@@ -38,6 +39,10 @@ const ch03: ChapterCopy = {
       },
     },
     {
+      demoStep: {
+        step: 2,
+        label: { zh: '看 A = g^a 怎么算出来', en: 'Watch A = g^a being computed' },
+      },
       heading: {
         zh: '换成数字，同一套动作',
         en: 'The same trick, in numbers',
@@ -54,6 +59,10 @@ const ch03: ChapterCopy = {
       },
     },
     {
+      demoStep: {
+        step: 8,
+        label: { zh: '看 Eve 手里到底有几个数', en: 'See exactly what Eve holds' },
+      },
       heading: {
         zh: 'Eve 手里只有四个数',
         en: 'Eve holds four numbers',
@@ -78,6 +87,10 @@ const ch03: ChapterCopy = {
       },
     },
     {
+      demoJump: {
+        zh: '回到演示，打开「中间人攻击」开关',
+        en: 'Back to the demo: switch on the man-in-the-middle toggle',
+      },
       heading: {
         zh: '中间人可以各骗一半',
         en: 'A stranger in the middle',

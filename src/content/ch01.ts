@@ -12,6 +12,7 @@ const ch01: ChapterCopy = {
     zh: '对称加密又快又稳，是今天真正干活的那一个。它只有一个前提：两个人得先拥有同一把钥匙——而这件事在公开网络上出奇地难。',
     en: 'Symmetric encryption is fast, sturdy, and does most of the real work today. It has one precondition: both sides must already hold the same key. On a public network, that is the hard part.',
   },
+  demoAfterSection: 2,
   sections: [
     {
       heading: {
@@ -31,7 +32,7 @@ const ch01: ChapterCopy = {
       aside: {
         label: { zh: '分工 · Division of labour', en: 'Division of labour' },
         text: {
-          zh: '非对称算法负责开头——协商密钥、验证身份；对称算法负责干活——加密真正的数据。两套东西不是替代关系。',
+          zh: '非对称算法（也就是公钥算法）负责开头——协商密钥、验证身份；对称算法负责干活——加密真正的数据。两套东西不是替代关系。',
           en: 'Public-key algorithms open the conversation: agreeing on a key, checking an identity. Symmetric algorithms carry it. One does not replace the other.',
         },
       },
@@ -54,10 +55,10 @@ const ch01: ChapterCopy = {
         ],
       },
       aside: {
-        label: { zh: '原则 · Kerckhoffs', en: 'Kerckhoffs’s principle' },
+        label: { zh: '原则 · 算法公开，钥匙保密', en: 'Kerckhoffs’s principle' },
         text: {
-          zh: '算法可以公开，钥匙必须保密。一条密码的安全性不应该依赖「别人不知道算法是什么」。',
-          en: 'The algorithm may be public; the key must stay secret. Security should never depend on an attacker not knowing how the cipher works.',
+          zh: '一条密码的安全性不应该依赖「别人不知道算法是什么」。算法可以公开，钥匙必须保密。',
+          en: 'Security should never depend on an attacker not knowing how the cipher works. The algorithm may be public; the key must stay secret.',
         },
       },
     },
@@ -74,6 +75,27 @@ const ch01: ChapterCopy = {
         en: [
           'The Caesar cipher is a two-thousand-year-old substitution cipher: every letter moves k places forward, wrapping from Z back to A. It is the teaching aid here because each step can be done by hand and checked on the spot, with no black box to trust.',
           'Its key space is tiny. The alphabet has 26 letters, and shifts 0 and 26 leave the text unchanged, so only the 25 keys from 1 to 25 are distinct. Twenty-five guesses is a glance for a person and microseconds for a machine.',
+        ],
+      },
+      demoStep: {
+        step: 2,
+        label: {
+          zh: '把位移调到 +3，按一次「加密」',
+          en: 'Set the shift to +3 and press “Encrypt”',
+        },
+      },
+    },
+    {
+      heading: {
+        zh: '钥匙空间与代价',
+        en: 'Key space and its price',
+      },
+      body: {
+        zh: [
+          '把几种密码放进同一张表，差距才会显形。凯撒只有 25 把钥匙，DES 有 2⁵⁶ 把，AES-256 有 2²⁵⁶ 把：密钥每多一位，穷举的代价就翻一倍。',
+        ],
+        en: [
+          'Put the ciphers in one table and the gap becomes obvious. Caesar has 25 keys, DES has 2⁵⁶, AES-256 has 2²⁵⁶: every extra key bit doubles the cost of brute force.',
         ],
       },
       aside: {
@@ -143,6 +165,29 @@ const ch01: ChapterCopy = {
     },
     {
       heading: {
+        zh: 'Eve 就在线上',
+        en: 'Eve is on the wire',
+      },
+      body: {
+        zh: [
+          '假设你找到一个信使，把钥匙交过去。公共信道上的窃听者（eavesdropper）——传统上叫 Eve——能看到你们传输的一切，包括那把钥匙。她不需要破解算法，复制一份就够了。',
+          '所以我们需要一种奇怪的能力：双方在完全公开的信道上交谈，旁观者听得一清二楚，最后却能拥有一个只有他们知道的秘密。下一章的 Diffie–Hellman 就是干这个的。',
+        ],
+        en: [
+          'Suppose you find a courier and hand the key over. Anyone listening on the public channel — Eve, traditionally — sees everything you transmit, including the key. She does not need to break the cipher; she copies it, and from then on she reads along with your friend.',
+          'So we need something strange: two parties talking in the open, fully overheard, who still end up sharing a secret only they know. Diffie–Hellman, in the next chapter, is exactly that trick — without ever sending the secret.',
+        ],
+      },
+      demoStep: {
+        step: 4,
+        label: {
+          zh: '切到「被窃听」，看 Eve 抄走什么',
+          en: 'Switch to “Tapped” and watch what Eve copies',
+        },
+      },
+    },
+    {
+      heading: {
         zh: '绕不开的循环',
         en: 'A circular dependency',
       },
@@ -155,6 +200,13 @@ const ch01: ChapterCopy = {
           'The trouble starts at the beginning. To encrypt with one shared key, both sides need that key first. But how do you get it to the other side safely? Encrypt it with another key? Then that key needs delivering too, and the question moves one step back.',
           'This is the key distribution problem: protecting a channel needs a key, and sending the key needs an already protected channel. Meeting in person works, but most conversations on the internet begin between strangers who will never share a room.',
         ],
+      },
+      demoStep: {
+        step: 5,
+        label: {
+          zh: '看演示的最后一步：死结',
+          en: 'Jump to the demo’s last step: the deadlock',
+        },
       },
     },
     {
@@ -173,41 +225,18 @@ const ch01: ChapterCopy = {
         ],
       },
     },
-    {
-      heading: {
-        zh: 'Eve 就在线上',
-        en: 'Eve is on the wire',
-      },
-      body: {
-        zh: [
-          '假设你找到一个信使，把钥匙交过去。公共信道上的窃听者（eavesdropper）——传统上叫 Eve——能看到你们传输的一切，包括那把钥匙。她不需要破解算法，复制一份就够了。',
-          '所以我们需要一种奇怪的能力：双方在完全公开的信道上交谈，旁观者听得一清二楚，最后却能拥有一个只有他们知道的秘密。第 3 章的 Diffie–Hellman 就是干这个的。',
-        ],
-        en: [
-          'Suppose you find a courier and hand the key over. Anyone listening on the public channel — Eve, traditionally — sees everything you transmit, including the key. She does not need to break the cipher; she copies it, and from then on she reads along with your friend.',
-          'So we need something strange: two parties talking in the open, fully overheard, who still end up sharing a secret only they know. That sounds like a contradiction, and chapter 3 is about exactly that trick, without ever sending the secret.',
-        ],
-      },
-      aside: {
-        label: { zh: '别误会 · Not obsolete', en: 'Not obsolete' },
-        text: {
-          zh: '对称加密没有被淘汰。它只是需要一个安全的开头，而这个开头由公钥算法提供。后面每一章讲的技术，最终都是为了让对称加密能安全地开始。',
-          en: 'Symmetric encryption is not obsolete. It just needs a safe start, and public-key algorithms provide one. Every technique in the following chapters exists so that symmetric encryption can begin safely.',
-        },
-      },
-    },
   ],
   takeaway: {
     zh: '对称加密又快又好，唯一的前提是：你得先有一次安全的机会，把钥匙交到对方手里。',
     en: 'Symmetric encryption is fast and sound. Its only precondition is one safe moment in which to hand the key over.',
   },
   misconception: {
-    zh: '「对称加密已经过时」是误解。它反而是真正干活的那一个；公钥算法只用来协商密钥和验证身份，代价高、速度慢。',
-    en: 'The idea that symmetric encryption is obsolete is backwards. It does the actual work; public-key algorithms only agree on keys and check identities, at much higher cost.',
+    zh: '「只要算法够复杂就安全」是误解。安全强度取决于钥匙空间与实现，而不是算法看起来有多复杂。',
+    en: 'A common misconception is that a more intricate algorithm is automatically safer. Strength comes from key space and implementation, not from how clever the design looks.',
   },
   demoHint: {
-    zh: '把位移从 +1 调到 +25，再切到「被窃听」，看 Eve 怎样在一毫秒内试完整个钥匙空间。',
-    en: 'Move the shift from +1 to +25, then switch to “Tapped” and watch Eve exhaust the whole key space in a millisecond.',
+    zh: '把位移从 +3 调到 +25，再切到「被窃听」，看 Eve 怎样在一毫秒内试完整个钥匙空间。',
+    en: 'Move the shift from +3 to +25, then switch to “Tapped” and watch Eve exhaust the whole key space in a millisecond.',
   },
 };
 

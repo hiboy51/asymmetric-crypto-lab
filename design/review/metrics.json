@@ -1,0 +1,4128 @@
+{
+  "generatedAt": "2026-12-10T02:15:14.512Z",
+  "url": "http://127.0.0.1:4173/",
+  "note": "Read-only measurements. Positions are absolute document Y in px; screens = px / viewport height.",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "chapters": [
+    {
+      "id": "ch00",
+      "isHero": true,
+      "title": "公开上锁，只有你能开",
+      "desktop": {
+        "viewportHeight": 900,
+        "chapterTop": 99,
+        "chapterHeight": 755,
+        "chapterScreens": 0.84,
+        "demo": {
+          "top": 195,
+          "height": 578,
+          "toChapterTop": 96,
+          "fromChapterTopScreens": 0.11
+        },
+        "sections": [],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": null
+      },
+      "mobile": {
+        "viewportHeight": 844,
+        "chapterTop": 99,
+        "chapterHeight": 1154,
+        "chapterScreens": 1.37,
+        "demo": {
+          "top": 602,
+          "height": 570,
+          "toChapterTop": 503,
+          "fromChapterTopScreens": 0.6
+        },
+        "sections": [],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": null
+      },
+      "steps": {
+        "stepCount": 5,
+        "labels": [
+          "第 1 / 5 步 · 写一句话",
+          "第 2 / 5 步 · 生成一对钥匙",
+          "第 3 / 5 步 · 用公钥上锁",
+          "第 4 / 5 步 · 密文走公开信道",
+          "第 5 / 5 步 · 用私钥开锁"
+        ]
+      },
+      "inventory": {
+        "buttons": [
+          "下一步",
+          "上一步",
+          "下一步"
+        ],
+        "inputs": [
+          {
+            "type": "text",
+            "label": "",
+            "value": "明天下午三点，老地方见。"
+          }
+        ],
+        "sliders": [],
+        "selects": [],
+        "counters": [
+          "第 1 / 5 步 · 写一句话"
+        ]
+      },
+      "rawDesktop": {
+        "id": "ch00",
+        "isHero": true,
+        "chapterTop": 99,
+        "chapterHeight": 755,
+        "headerTop": null,
+        "title": "公开上锁，只有你能开",
+        "demo": {
+          "top": 195,
+          "height": 578,
+          "toChapterTop": 96
+        },
+        "sections": [],
+        "takeaway": null
+      },
+      "rawMobile": {
+        "id": "ch00",
+        "isHero": true,
+        "chapterTop": 99,
+        "chapterHeight": 1154,
+        "headerTop": null,
+        "title": "公开上锁，只有你能开",
+        "demo": {
+          "top": 602,
+          "height": 570,
+          "toChapterTop": 503
+        },
+        "sections": [],
+        "takeaway": null
+      }
+    },
+    {
+      "id": "ch01",
+      "isHero": false,
+      "title": "同一把钥匙，怎么交到对方手里",
+      "desktop": {
+        "viewportHeight": 900,
+        "chapterTop": 854,
+        "chapterHeight": 4573,
+        "chapterScreens": 5.08,
+        "demo": {
+          "top": 4422,
+          "height": 778,
+          "toChapterTop": 3568,
+          "fromChapterTopScreens": 3.96
+        },
+        "sections": [
+          {
+            "number": "1.1",
+            "heading": "快，但只有一把钥匙",
+            "top": 1205,
+            "screensFromChapterTop": 0.39,
+            "paragraphCount": 2
+          },
+          {
+            "number": "1.2",
+            "heading": "加密是一对互逆的动作",
+            "top": 1593,
+            "screensFromChapterTop": 0.82,
+            "paragraphCount": 3
+          },
+          {
+            "number": "1.3",
+            "heading": "从凯撒到 AES",
+            "top": 2001,
+            "screensFromChapterTop": 1.27,
+            "paragraphCount": 4
+          },
+          {
+            "number": "1.4",
+            "heading": "绕不开的循环",
+            "top": 3229,
+            "screensFromChapterTop": 2.64,
+            "paragraphCount": 2
+          },
+          {
+            "number": "1.5",
+            "heading": "人一多，钥匙就爆炸",
+            "top": 3582,
+            "screensFromChapterTop": 3.03,
+            "paragraphCount": 2
+          },
+          {
+            "number": "1.6",
+            "heading": "Eve 就在线上",
+            "top": 3970,
+            "screensFromChapterTop": 3.46,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "mobile": {
+        "viewportHeight": 844,
+        "chapterTop": 1253,
+        "chapterHeight": 6910,
+        "chapterScreens": 8.19,
+        "demo": {
+          "top": 6649,
+          "height": 1121,
+          "toChapterTop": 5396,
+          "fromChapterTopScreens": 6.39
+        },
+        "sections": [
+          {
+            "number": "1.1",
+            "heading": "快，但只有一把钥匙",
+            "top": 1723,
+            "screensFromChapterTop": 0.56,
+            "paragraphCount": 2
+          },
+          {
+            "number": "1.2",
+            "heading": "加密是一对互逆的动作",
+            "top": 2368,
+            "screensFromChapterTop": 1.32,
+            "paragraphCount": 3
+          },
+          {
+            "number": "1.3",
+            "heading": "从凯撒到 AES",
+            "top": 3089,
+            "screensFromChapterTop": 2.18,
+            "paragraphCount": 4
+          },
+          {
+            "number": "1.4",
+            "heading": "绕不开的循环",
+            "top": 4983,
+            "screensFromChapterTop": 4.42,
+            "paragraphCount": 2
+          },
+          {
+            "number": "1.5",
+            "heading": "人一多，钥匙就爆炸",
+            "top": 5448,
+            "screensFromChapterTop": 4.97,
+            "paragraphCount": 2
+          },
+          {
+            "number": "1.6",
+            "heading": "Eve 就在线上",
+            "top": 5913,
+            "screensFromChapterTop": 5.52,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "steps": {
+        "stepCount": 6,
+        "labels": [
+          "第 1 / 6 步 · 明文",
+          "第 2 / 6 步 · 共享密钥",
+          "第 3 / 6 步 · 加密",
+          "第 4 / 6 步 · 密文",
+          "第 5 / 6 步 · 信道",
+          "第 6 / 6 步 · 结论"
+        ]
+      },
+      "inventory": {
+        "buttons": [
+          "安全信道",
+          "被窃听",
+          "加密",
+          "解密",
+          "上一步",
+          "自动播放",
+          "下一步"
+        ],
+        "inputs": [
+          {
+            "type": "text",
+            "label": "要发送的明文",
+            "value": "meet me at the old place at 3pm"
+          }
+        ],
+        "sliders": [
+          "位移量（密钥）"
+        ],
+        "selects": [],
+        "counters": [
+          "尚未加密",
+          "第 1 / 6 步 · 明文"
+        ]
+      },
+      "rawDesktop": {
+        "id": "ch01",
+        "isHero": false,
+        "chapterTop": 854,
+        "chapterHeight": 4573,
+        "headerTop": 919,
+        "title": "同一把钥匙，怎么交到对方手里",
+        "demo": {
+          "top": 4422,
+          "height": 778,
+          "toChapterTop": 3568
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "1.1",
+            "heading": "快，但只有一把钥匙",
+            "top": 1205,
+            "bottom": 1593,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 1357,
+                "text": "对称加密（symmetric encryption）只有一把钥匙：用它上锁，也用它开锁。AES 和 ChaCha20 都属于这一类，今天网页上的流量绝大部分由它们加密。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 1485,
+                "text": "它快得惊人：AES 的每一步都是简单的位运算，现代 CPU 甚至内置了专门指令（AES-NI），手机芯片每秒能处理上 GB 的数据。也正因为如此，真正保护你聊天记录和银行卡号的，一直是对称加密。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 1357,
+              "label": "分工 · DIVISION OF LABOUR"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "1.2",
+            "heading": "加密是一对互逆的动作",
+            "top": 1593,
+            "bottom": 2001,
+            "paragraphCount": 3,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 1745,
+                "text": "加密不是把内容藏起来，而是按一条明确的规则，把明文改写成密文；解密就是反过来执行同一条规则。规则里那个可以更换的参数，就是钥匙。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 1837,
+                "text": "它只要求两件事：不知道钥匙时还原不了，知道钥匙时能立刻还原。算法本身可以是公开的，安全性全部押在钥匙上。",
+                "refWord": null
+              },
+              {
+                "index": 3,
+                "top": 1929,
+                "text": "对称就是加密与解密共用同一把钥匙。它并不「低级」，只是必须先解决一个问题：怎么把钥匙交给对方。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 1745,
+              "label": "原则 · KERCKHOFFS"
+            },
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "1.3",
+            "heading": "从凯撒到 AES",
+            "top": 2001,
+            "bottom": 3229,
+            "paragraphCount": 4,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 2153,
+                "text": "凯撒位移（Caesar cipher）是两千年前的替换密码：每个字母往后挪 k 位，越过 Z 绕回 A。本章用它当教具，因为每一步都能手算、能当场验证，不需要相信黑盒。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 2282,
+                "text": "它的钥匙空间很小。字母表只有 26 个字母，位移 0 和 26 都等于没动，所以真正不同的钥匙是 1 到 25 这 25 把。25 次尝试，人眼能试完，计算机只要几微秒。",
+                "refWord": null
+              },
+              {
+                "index": 3,
+                "top": 3029,
+                "text": "现代对称加密早已不用位移。AES 把数据切成 128 位一块，做多轮替换与置换；ChaCha20 用加法、异或和移位。它们和凯撒的唯一共同点，是加密解密共用一把钥匙。",
+                "refWord": null
+              },
+              {
+                "index": 4,
+                "top": 3157,
+                "text": "钥匙空间决定了穷举的代价：25 把钥匙一眨眼就试完，2²⁵⁶ 把钥匙试到太阳熄灭也试不完。安全强度来自这个数字，而不是算法看起来有多复杂。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 2153,
+              "label": "概念 · 钥匙空间 KEY SPACE"
+            },
+            "table": {
+              "top": 2438,
+              "caption": "表 1 · 四种密码的钥匙空间与穷举代价 横条按指数刻度：25 → 2⁵⁶ → 2¹²⁸ → 2²⁵⁶"
+            }
+          },
+          {
+            "index": 4,
+            "number": "1.4",
+            "heading": "绕不开的循环",
+            "top": 3229,
+            "bottom": 3582,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 3381,
+                "text": "麻烦出在开头。你要用同一把钥匙加密，就得先让对方拿到这把钥匙。可你怎么安全地把钥匙送过去？再用另一把钥匙加密？那另一把又怎么送？",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 3473,
+                "text": "这就是密钥分发（key distribution）的死结：保护信道需要密钥，送密钥又需要一条已经被保护的信道。见面交换当然可以，但互联网上大多数对话，双方从没见过面。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "1.5",
+            "heading": "人一多，钥匙就爆炸",
+            "top": 3582,
+            "bottom": 3970,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 3733,
+                "text": "假设每两个人都需要一把独立的钥匙。3 个人要 3 把，10 个人要 45 把，1000 个人要 499500 把。每个人还得记住属于自己的那 999 把，丢一把就泄露一对对话。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 3862,
+                "text": "撤销更麻烦。同事离职、设备丢失、钥匙外泄，你都得通知所有相关的人换新钥匙，而旧密文仍然躺在那儿。规模一大，这套账本本身就成了风险。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 6,
+            "number": "1.6",
+            "heading": "Eve 就在线上",
+            "top": 3970,
+            "bottom": 4358,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 4122,
+                "text": "假设你找到一个信使，把钥匙交过去。公共信道上的窃听者（eavesdropper）——传统上叫 Eve——能看到你们传输的一切，包括那把钥匙。她不需要破解算法，复制一份就够了。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 4250,
+                "text": "所以我们需要一种奇怪的能力：双方在完全公开的信道上交谈，旁观者听得一清二楚，最后却能拥有一个只有他们知道的秘密。第 3 章的 Diffie–Hellman 就是干这个的。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 4122,
+              "label": "别误会 · NOT OBSOLETE"
+            },
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 5248,
+          "text": "一句话记住 对称加密又快又好，唯一的前提是：你得先有一次安全的机会，把钥匙交到对方手里。"
+        }
+      },
+      "rawMobile": {
+        "id": "ch01",
+        "isHero": false,
+        "chapterTop": 1253,
+        "chapterHeight": 6910,
+        "headerTop": 1318,
+        "title": "同一把钥匙，怎么交到对方手里",
+        "demo": {
+          "top": 6649,
+          "height": 1121,
+          "toChapterTop": 5396
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "1.1",
+            "heading": "快，但只有一把钥匙",
+            "top": 1723,
+            "bottom": 2368,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 1870,
+                "text": "对称加密（symmetric encryption）只有一把钥匙：用它上锁，也用它开锁。AES 和 ChaCha20 都属于这一类，今天网页上的流量绝大部分由它们加密。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 2023,
+                "text": "它快得惊人：AES 的每一步都是简单的位运算，现代 CPU 甚至内置了专门指令（AES-NI），手机芯片每秒能处理上 GB 的数据。也正因为如此，真正保护你聊天记录和银行卡号的，一直是对称加密。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 2221,
+              "label": "分工 · DIVISION OF LABOUR"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "1.2",
+            "heading": "加密是一对互逆的动作",
+            "top": 2368,
+            "bottom": 3089,
+            "paragraphCount": 3,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 2538,
+                "text": "加密不是把内容藏起来，而是按一条明确的规则，把明文改写成密文；解密就是反过来执行同一条规则。规则里那个可以更换的参数，就是钥匙。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 2691,
+                "text": "它只要求两件事：不知道钥匙时还原不了，知道钥匙时能立刻还原。算法本身可以是公开的，安全性全部押在钥匙上。",
+                "refWord": null
+              },
+              {
+                "index": 3,
+                "top": 2811,
+                "text": "对称就是加密与解密共用同一把钥匙。它并不「低级」，只是必须先解决一个问题：怎么把钥匙交给对方。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 2943,
+              "label": "原则 · KERCKHOFFS"
+            },
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "1.3",
+            "heading": "从凯撒到 AES",
+            "top": 3089,
+            "bottom": 4983,
+            "paragraphCount": 4,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 3236,
+                "text": "凯撒位移（Caesar cipher）是两千年前的替换密码：每个字母往后挪 k 位，越过 Z 绕回 A。本章用它当教具，因为每一步都能手算、能当场验证，不需要相信黑盒。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 3389,
+                "text": "它的钥匙空间很小。字母表只有 26 个字母，位移 0 和 26 都等于没动，所以真正不同的钥匙是 1 到 25 这 25 把。25 次尝试，人眼能试完，计算机只要几微秒。",
+                "refWord": null
+              },
+              {
+                "index": 3,
+                "top": 4664,
+                "text": "现代对称加密早已不用位移。AES 把数据切成 128 位一块，做多轮替换与置换；ChaCha20 用加法、异或和移位。它们和凯撒的唯一共同点，是加密解密共用一把钥匙。",
+                "refWord": null
+              },
+              {
+                "index": 4,
+                "top": 4850,
+                "text": "钥匙空间决定了穷举的代价：25 把钥匙一眨眼就试完，2²⁵⁶ 把钥匙试到太阳熄灭也试不完。安全强度来自这个数字，而不是算法看起来有多复杂。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 3554,
+              "label": "概念 · 钥匙空间 KEY SPACE"
+            },
+            "table": {
+              "top": 3748,
+              "caption": "表 1 · 四种密码的钥匙空间与穷举代价 横条按指数刻度：25 → 2⁵⁶ → 2¹²⁸ → 2²⁵⁶"
+            }
+          },
+          {
+            "index": 4,
+            "number": "1.4",
+            "heading": "绕不开的循环",
+            "top": 4983,
+            "bottom": 5448,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 5130,
+                "text": "麻烦出在开头。你要用同一把钥匙加密，就得先让对方拿到这把钥匙。可你怎么安全地把钥匙送过去？再用另一把钥匙加密？那另一把又怎么送？",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 5283,
+                "text": "这就是密钥分发（key distribution）的死结：保护信道需要密钥，送密钥又需要一条已经被保护的信道。见面交换当然可以，但互联网上大多数对话，双方从没见过面。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "1.5",
+            "heading": "人一多，钥匙就爆炸",
+            "top": 5448,
+            "bottom": 5913,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 5595,
+                "text": "假设每两个人都需要一把独立的钥匙。3 个人要 3 把，10 个人要 45 把，1000 个人要 499500 把。每个人还得记住属于自己的那 999 把，丢一把就泄露一对对话。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 5748,
+                "text": "撤销更麻烦。同事离职、设备丢失、钥匙外泄，你都得通知所有相关的人换新钥匙，而旧密文仍然躺在那儿。规模一大，这套账本本身就成了风险。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 6,
+            "number": "1.6",
+            "heading": "Eve 就在线上",
+            "top": 5913,
+            "bottom": 6585,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 6060,
+                "text": "假设你找到一个信使，把钥匙交过去。公共信道上的窃听者（eavesdropper）——传统上叫 Eve——能看到你们传输的一切，包括那把钥匙。她不需要破解算法，复制一份就够了。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 6246,
+                "text": "所以我们需要一种奇怪的能力：双方在完全公开的信道上交谈，旁观者听得一清二楚，最后却能拥有一个只有他们知道的秘密。第 3 章的 Diffie–Hellman 就是干这个的。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 6411,
+              "label": "别误会 · NOT OBSOLETE"
+            },
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 7818,
+          "text": "一句话记住 对称加密又快又好，唯一的前提是：你得先有一次安全的机会，把钥匙交到对方手里。"
+        }
+      }
+    },
+    {
+      "id": "ch02",
+      "isHero": false,
+      "title": "时钟上的算术，和一条单行道",
+      "desktop": {
+        "viewportHeight": 900,
+        "chapterTop": 5427,
+        "chapterHeight": 3274,
+        "chapterScreens": 3.64,
+        "demo": {
+          "top": 7523,
+          "height": 952,
+          "toChapterTop": 2096,
+          "fromChapterTopScreens": 2.33
+        },
+        "sections": [
+          {
+            "number": "2.1",
+            "heading": "12 点之后是 1 点",
+            "top": 5814,
+            "screensFromChapterTop": 0.43,
+            "paragraphCount": 2
+          },
+          {
+            "number": "2.2",
+            "heading": "正着算很容易",
+            "top": 6284,
+            "screensFromChapterTop": 0.95,
+            "paragraphCount": 2
+          },
+          {
+            "number": "2.3",
+            "heading": "反着算，只能一个个试",
+            "top": 6754,
+            "screensFromChapterTop": 1.47,
+            "paragraphCount": 2
+          },
+          {
+            "number": "2.4",
+            "heading": "小数字只是教具",
+            "top": 7142,
+            "screensFromChapterTop": 1.91,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [
+          {
+            "section": "2.4",
+            "para": 1,
+            "word": "演示",
+            "top": 7294,
+            "text": "本站演示里的 23、61、53，都是教学用的小数字，一台笔记本瞬间就能算穿。它们的价值在于让你看清结构，而不在于让你相信强度。"
+          }
+        ],
+        "firstDemoReference": {
+          "section": "2.4",
+          "para": 1,
+          "word": "演示",
+          "top": 7294,
+          "text": "本站演示里的 23、61、53，都是教学用的小数字，一台笔记本瞬间就能算穿。它们的价值在于让你看清结构，而不在于让你相信强度。",
+          "pxToDemo": 229,
+          "screensToDemo": 0.25
+        },
+        "lastSectionToDemoPx": 64
+      },
+      "mobile": {
+        "viewportHeight": 844,
+        "chapterTop": 8164,
+        "chapterHeight": 5021,
+        "chapterScreens": 5.95,
+        "demo": {
+          "top": 11237,
+          "height": 1527,
+          "toChapterTop": 3073,
+          "fromChapterTopScreens": 3.64
+        },
+        "sections": [
+          {
+            "number": "2.1",
+            "heading": "12 点之后是 1 点",
+            "top": 8605,
+            "screensFromChapterTop": 0.52,
+            "paragraphCount": 2
+          },
+          {
+            "number": "2.2",
+            "heading": "正着算很容易",
+            "top": 9334,
+            "screensFromChapterTop": 1.39,
+            "paragraphCount": 2
+          },
+          {
+            "number": "2.3",
+            "heading": "反着算，只能一个个试",
+            "top": 10063,
+            "screensFromChapterTop": 2.25,
+            "paragraphCount": 2
+          },
+          {
+            "number": "2.4",
+            "heading": "小数字只是教具",
+            "top": 10561,
+            "screensFromChapterTop": 2.84,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [
+          {
+            "section": "2.4",
+            "para": 1,
+            "word": "演示",
+            "top": 10708,
+            "text": "本站演示里的 23、61、53，都是教学用的小数字，一台笔记本瞬间就能算穿。它们的价值在于让你看清结构，而不在于让你相信强度。"
+          }
+        ],
+        "firstDemoReference": {
+          "section": "2.4",
+          "para": 1,
+          "word": "演示",
+          "top": 10708,
+          "text": "本站演示里的 23、61、53，都是教学用的小数字，一台笔记本瞬间就能算穿。它们的价值在于让你看清结构，而不在于让你相信强度。",
+          "pxToDemo": 529,
+          "screensToDemo": 0.63
+        },
+        "lastSectionToDemoPx": 64
+      },
+      "steps": {
+        "stepCount": 4,
+        "labels": [
+          "第 1 / 4 步 · 第 1/3 位：bit = 1",
+          "第 2 / 4 步 · 第 2/3 位：bit = 1",
+          "第 3 / 4 步 · 第 3/3 位：bit = 0",
+          "第 4 / 4 步 · 结果"
+        ]
+      },
+      "inventory": {
+        "buttons": [
+          "上一步",
+          "自动播放",
+          "下一步",
+          "试试反向"
+        ],
+        "inputs": [],
+        "sliders": [
+          "底数 base",
+          "指数 exp",
+          "表盘 mod"
+        ],
+        "selects": [],
+        "counters": [
+          "第 1 / 4 步 · 第 1/3 位：bit = 1"
+        ]
+      },
+      "rawDesktop": {
+        "id": "ch02",
+        "isHero": false,
+        "chapterTop": 5427,
+        "chapterHeight": 3274,
+        "headerTop": 5492,
+        "title": "时钟上的算术，和一条单行道",
+        "demo": {
+          "top": 7523,
+          "height": 952,
+          "toChapterTop": 2096
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "2.1",
+            "heading": "12 点之后是 1 点",
+            "top": 5814,
+            "bottom": 6284,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 5966,
+                "text": "模运算（modular arithmetic）就是钟表算术。现在是 17 点，也可以说下午 5 点，因为 17 除以 12 余 5。我们只关心余数，不关心绕了几圈。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 6058,
+                "text": "密码学通常挑一个大质数 p 当表盘，盘上有 p 个刻度，从 0 到 p−1。所有加减乘除都在这个圈里进行，结果永远不会溢出表盘；换一个 p，整套参数都得重算。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 5966,
+              "label": "为什么偏偏用质数"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "2.2",
+            "heading": "正着算很容易",
+            "top": 6284,
+            "bottom": 6754,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 6436,
+                "text": "表盘上的乘幂看起来很吓人，其实不难。算 3 的 100 次方，不需要乘 100 次：每乘一次就取一次余数，数字始终不会变大，手算都撑得住。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 6528,
+                "text": "平方-乘算法（square-and-multiply）把它做得更漂亮：把指数写成二进制，逐位平方，遇到 1 再乘一次底数。算 3 的 100 次方，只要不到十次乘法。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 6436,
+              "label": "代价随位数增长"
+            },
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "2.3",
+            "heading": "反着算，只能一个个试",
+            "top": 6754,
+            "bottom": 7142,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 6906,
+                "text": "现在反过来：已知 5 的某次方除以 23 余 8，求那个次数。这叫离散对数（discrete logarithm）。p=23 时只有 22 个可能的答案，从 1 试到 22 就完了。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 7034,
+                "text": "真实的 p 有几百到几千比特（2048 比特约合 617 位十进制数字）。候选答案的数量比宇宙里的原子还多，逐个试是不可能的。所谓「难」，指的是没有已知的高效算法，而不是没人试过。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "2.4",
+            "heading": "小数字只是教具",
+            "top": 7142,
+            "bottom": 7459,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 7294,
+                "text": "本站演示里的 23、61、53，都是教学用的小数字，一台笔记本瞬间就能算穿。它们的价值在于让你看清结构，而不在于让你相信强度。",
+                "refWord": "演示"
+              },
+              {
+                "index": 2,
+                "top": 7386,
+                "text": "真实系统还要躲开别的坑：p−1 不能分解得太干净，子群的阶不能太小，随机数必须真随机。所以没人自己挑参数，大家都用标准里写好的那些。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 7294,
+              "label": "难，不等于安全"
+            },
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 8522,
+          "text": "一句话记住 在模运算里，往前算（乘幂）一步一个脚印，往回算（求指数）只能硬试——非对称加密就建在这个不对称上。"
+        }
+      },
+      "rawMobile": {
+        "id": "ch02",
+        "isHero": false,
+        "chapterTop": 8164,
+        "chapterHeight": 5021,
+        "headerTop": 8229,
+        "title": "时钟上的算术，和一条单行道",
+        "demo": {
+          "top": 11237,
+          "height": 1527,
+          "toChapterTop": 3073
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "2.1",
+            "heading": "12 点之后是 1 点",
+            "top": 8605,
+            "bottom": 9334,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 8751,
+                "text": "模运算（modular arithmetic）就是钟表算术。现在是 17 点，也可以说下午 5 点，因为 17 除以 12 余 5。我们只关心余数，不关心绕了几圈。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 8905,
+                "text": "密码学通常挑一个大质数 p 当表盘，盘上有 p 个刻度，从 0 到 p−1。所有加减乘除都在这个圈里进行，结果永远不会溢出表盘；换一个 p，整套参数都得重算。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 9187,
+              "label": "为什么偏偏用质数"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "2.2",
+            "heading": "正着算很容易",
+            "top": 9334,
+            "bottom": 10063,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 9480,
+                "text": "表盘上的乘幂看起来很吓人，其实不难。算 3 的 100 次方，不需要乘 100 次：每乘一次就取一次余数，数字始终不会变大，手算都撑得住。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 9633,
+                "text": "平方-乘算法（square-and-multiply）把它做得更漂亮：把指数写成二进制，逐位平方，遇到 1 再乘一次底数。算 3 的 100 次方，只要不到十次乘法。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 9917,
+              "label": "代价随位数增长"
+            },
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "2.3",
+            "heading": "反着算，只能一个个试",
+            "top": 10063,
+            "bottom": 10561,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 10210,
+                "text": "现在反过来：已知 5 的某次方除以 23 余 8，求那个次数。这叫离散对数（discrete logarithm）。p=23 时只有 22 个可能的答案，从 1 试到 22 就完了。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 10363,
+                "text": "真实的 p 有几百到几千比特（2048 比特约合 617 位十进制数字）。候选答案的数量比宇宙里的原子还多，逐个试是不可能的。所谓「难」，指的是没有已知的高效算法，而不是没人试过。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "2.4",
+            "heading": "小数字只是教具",
+            "top": 10561,
+            "bottom": 11173,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 10708,
+                "text": "本站演示里的 23、61、53，都是教学用的小数字，一台笔记本瞬间就能算穿。它们的价值在于让你看清结构，而不在于让你相信强度。",
+                "refWord": "演示"
+              },
+              {
+                "index": 2,
+                "top": 10861,
+                "text": "真实系统还要躲开别的坑：p−1 不能分解得太干净，子群的阶不能太小，随机数必须真随机。所以没人自己挑参数，大家都用标准里写好的那些。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 11026,
+              "label": "难，不等于安全"
+            },
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 12811,
+          "text": "一句话记住 在模运算里，往前算（乘幂）一步一个脚印，往回算（求指数）只能硬试——非对称加密就建在这个不对称上。"
+        }
+      }
+    },
+    {
+      "id": "ch03",
+      "isHero": false,
+      "title": "两种颜色，一桶没人能分开的颜料",
+      "desktop": {
+        "viewportHeight": 900,
+        "chapterTop": 8701,
+        "chapterHeight": 3356,
+        "chapterScreens": 3.73,
+        "demo": {
+          "top": 10949,
+          "height": 882,
+          "toChapterTop": 2248,
+          "fromChapterTopScreens": 2.5
+        },
+        "sections": [
+          {
+            "number": "3.1",
+            "heading": "混色容易，分色难",
+            "top": 9052,
+            "screensFromChapterTop": 0.39,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.2",
+            "heading": "换成数字，同一套动作",
+            "top": 9440,
+            "screensFromChapterTop": 0.82,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.3",
+            "heading": "Eve 手里只有四个数",
+            "top": 9828,
+            "screensFromChapterTop": 1.25,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.4",
+            "heading": "中间人可以各骗一半",
+            "top": 10180,
+            "screensFromChapterTop": 1.64,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.5",
+            "heading": "所以还需要认证",
+            "top": 10533,
+            "screensFromChapterTop": 2.04,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "mobile": {
+        "viewportHeight": 844,
+        "chapterTop": 13184,
+        "chapterHeight": 5318,
+        "chapterScreens": 6.3,
+        "demo": {
+          "top": 16440,
+          "height": 1642,
+          "toChapterTop": 3256,
+          "fromChapterTopScreens": 3.86
+        },
+        "sections": [
+          {
+            "number": "3.1",
+            "heading": "混色容易，分色难",
+            "top": 13626,
+            "screensFromChapterTop": 0.52,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.2",
+            "heading": "换成数字，同一套动作",
+            "top": 14304,
+            "screensFromChapterTop": 1.33,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.3",
+            "heading": "Eve 手里只有四个数",
+            "top": 14768,
+            "screensFromChapterTop": 1.88,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.4",
+            "heading": "中间人可以各骗一半",
+            "top": 15413,
+            "screensFromChapterTop": 2.64,
+            "paragraphCount": 2
+          },
+          {
+            "number": "3.5",
+            "heading": "所以还需要认证",
+            "top": 15878,
+            "screensFromChapterTop": 3.19,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "steps": {
+        "stepCount": 9,
+        "labels": [
+          "第 1 / 9 步 · ① 公开参数 p、g",
+          "第 2 / 9 步 · ② Alice 选私钥 a",
+          "第 3 / 9 步 · ③ Alice 算出 A = g^a mod p",
+          "第 4 / 9 步 · ④ Bob 选私钥 b",
+          "第 5 / 9 步 · ⑤ Bob 算出 B = g^b mod p",
+          "第 6 / 9 步 · ⑥ 交换 A 与 B",
+          "第 7 / 9 步 · ⑦ Alice 算 s = B^a mod p",
+          "第 8 / 9 步 · ⑧ Bob 算 s = A^b mod p",
+          "第 9 / 9 步 · ⑨ 结论：两把 s 相同"
+        ]
+      },
+      "inventory": {
+        "buttons": [
+          "上一步",
+          "自动播放",
+          "下一步",
+          "中间人攻击"
+        ],
+        "inputs": [],
+        "sliders": [
+          "Alice 的私钥 a",
+          "Bob 的私钥 b"
+        ],
+        "selects": [],
+        "counters": [
+          "第 1 / 9 步 · ① 公开参数 p、g"
+        ]
+      },
+      "rawDesktop": {
+        "id": "ch03",
+        "isHero": false,
+        "chapterTop": 8701,
+        "chapterHeight": 3356,
+        "headerTop": 8766,
+        "title": "两种颜色，一桶没人能分开的颜料",
+        "demo": {
+          "top": 10949,
+          "height": 882,
+          "toChapterTop": 2248
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "3.1",
+            "heading": "混色容易，分色难",
+            "top": 9052,
+            "bottom": 9440,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 9204,
+                "text": "Diffie–Hellman 密钥交换（key exchange）常用颜料打比方。黄色是公开的，谁都能取一桶。Alice 偷偷加一点蓝，Bob 偷偷加一点红，然后两人当众交换手里的混合色。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 9332,
+                "text": "Alice 收到橙（黄加红），再加上自己的蓝；Bob 收到绿（黄加蓝），再加上自己的红。两人都得到黄加蓝加红，颜色一模一样。旁观者只有橙和绿，分不出里面各有什么。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 9204,
+              "label": "类比的边界"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "3.2",
+            "heading": "换成数字，同一套动作",
+            "top": 9440,
+            "bottom": 9828,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 9592,
+                "text": "数字版用一个质数 p 和一个底数 g，两者都公开。取教学尺寸 p=23、g=5。Alice 选秘密的 a=6，算出 5 的 6 次方除以 23 余 8，把 8 发出去。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 9720,
+                "text": "Bob 选 b=15，算出 5 的 15 次方除以 23 余 19，发回来。Alice 用 19 的 6 次方得到 2；Bob 用 8 的 15 次方也得到 2。共享密钥 s=2，谁也没有把它发出去过。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "3.3",
+            "heading": "Eve 手里只有四个数",
+            "top": 9828,
+            "bottom": 10180,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 9980,
+                "text": "窃听者能拿到 p=23、g=5、A=8、B=19。想算出 s，她得从 8 反推出 a=6，也就是解一次离散对数。在 23 这个表盘上，她一秒就做到了。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 10072,
+                "text": "真实参数下 p 约 2048 比特（617 位十进制数字），逐个试的代价大得没有意义。注意她并没有「破解算法」，只是没有足够的时间把候选逐一试完，而这正是设计者唯一指望的东西。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 9980,
+              "label": "演示里 EVE 一定会赢"
+            },
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "3.4",
+            "heading": "中间人可以各骗一半",
+            "top": 10180,
+            "bottom": 10533,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 10332,
+                "text": "DH 只保证双方算出同一个密钥，不保证对面是谁。Mallory 可以分别和 Alice、Bob 各做一次 DH，得到两把不同的密钥，然后坐在中间转发。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 10424,
+                "text": "Alice 以为自己握着和 Bob 的密钥，Bob 也这么以为。Mallory 解密、读一遍、再加密发出去，两边都看不出异常。这就是中间人攻击（man-in-the-middle attack）。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "3.5",
+            "heading": "所以还需要认证",
+            "top": 10533,
+            "bottom": 10885,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 10685,
+                "text": "补丁不在 DH 本身，而在身份认证（authentication）：Alice 必须能确认那个「B=19」真的来自 Bob，而不是来自坐在中间的某个人。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 10777,
+                "text": "办法是让 Bob 用私钥签名，或者出示一张由证书颁发机构（certificate authority）签发的证书。密钥交换解决「怎么有共同秘密」，认证解决「和谁共享」，两件事缺一不可。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 11878,
+          "text": "一句话记住 Diffie–Hellman 让两个陌生人在公开信道上算出同一个秘密，但它不会告诉你对面是谁。"
+        }
+      },
+      "rawMobile": {
+        "id": "ch03",
+        "isHero": false,
+        "chapterTop": 13184,
+        "chapterHeight": 5318,
+        "headerTop": 13249,
+        "title": "两种颜色，一桶没人能分开的颜料",
+        "demo": {
+          "top": 16440,
+          "height": 1642,
+          "toChapterTop": 3256
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "3.1",
+            "heading": "混色容易，分色难",
+            "top": 13626,
+            "bottom": 14304,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 13772,
+                "text": "Diffie–Hellman 密钥交换（key exchange）常用颜料打比方。黄色是公开的，谁都能取一桶。Alice 偷偷加一点蓝，Bob 偷偷加一点红，然后两人当众交换手里的混合色。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 13959,
+                "text": "Alice 收到橙（黄加红），再加上自己的蓝；Bob 收到绿（黄加蓝），再加上自己的红。两人都得到黄加蓝加红，颜色一模一样。旁观者只有橙和绿，分不出里面各有什么。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 14157,
+              "label": "类比的边界"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "3.2",
+            "heading": "换成数字，同一套动作",
+            "top": 14304,
+            "bottom": 14768,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 14450,
+                "text": "数字版用一个质数 p 和一个底数 g，两者都公开。取教学尺寸 p=23、g=5。Alice 选秘密的 a=6，算出 5 的 6 次方除以 23 余 8，把 8 发出去。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 14603,
+                "text": "Bob 选 b=15，算出 5 的 15 次方除以 23 余 19，发回来。Alice 用 19 的 6 次方得到 2；Bob 用 8 的 15 次方也得到 2。共享密钥 s=2，谁也没有把它发出去过。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "3.3",
+            "heading": "Eve 手里只有四个数",
+            "top": 14768,
+            "bottom": 15413,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 14915,
+                "text": "窃听者能拿到 p=23、g=5、A=8、B=19。想算出 s，她得从 8 反推出 a=6，也就是解一次离散对数。在 23 这个表盘上，她一秒就做到了。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 15068,
+                "text": "真实参数下 p 约 2048 比特（617 位十进制数字），逐个试的代价大得没有意义。注意她并没有「破解算法」，只是没有足够的时间把候选逐一试完，而这正是设计者唯一指望的东西。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 15267,
+              "label": "演示里 EVE 一定会赢"
+            },
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "3.4",
+            "heading": "中间人可以各骗一半",
+            "top": 15413,
+            "bottom": 15878,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 15560,
+                "text": "DH 只保证双方算出同一个密钥，不保证对面是谁。Mallory 可以分别和 Alice、Bob 各做一次 DH，得到两把不同的密钥，然后坐在中间转发。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 15713,
+                "text": "Alice 以为自己握着和 Bob 的密钥，Bob 也这么以为。Mallory 解密、读一遍、再加密发出去，两边都看不出异常。这就是中间人攻击（man-in-the-middle attack）。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "3.5",
+            "heading": "所以还需要认证",
+            "top": 15878,
+            "bottom": 16376,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 16025,
+                "text": "补丁不在 DH 本身，而在身份认证（authentication）：Alice 必须能确认那个「B=19」真的来自 Bob，而不是来自坐在中间的某个人。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 16178,
+                "text": "办法是让 Bob 用私钥签名，或者出示一张由证书颁发机构（certificate authority）签发的证书。密钥交换解决「怎么有共同秘密」，认证解决「和谁共享」，两件事缺一不可。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 18130,
+          "text": "一句话记住 Diffie–Hellman 让两个陌生人在公开信道上算出同一个秘密，但它不会告诉你对面是谁。"
+        }
+      }
+    },
+    {
+      "id": "ch04",
+      "isHero": false,
+      "title": "一把谁都能扣上的锁",
+      "desktop": {
+        "viewportHeight": 900,
+        "chapterTop": 12057,
+        "chapterHeight": 3540,
+        "chapterScreens": 3.93,
+        "demo": {
+          "top": 14470,
+          "height": 900,
+          "toChapterTop": 2413,
+          "fromChapterTopScreens": 2.68
+        },
+        "sections": [
+          {
+            "number": "4.1",
+            "heading": "乘法容易，分解难",
+            "top": 12408,
+            "screensFromChapterTop": 0.39,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.2",
+            "heading": "公钥上锁，私钥开锁",
+            "top": 12796,
+            "screensFromChapterTop": 0.82,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.3",
+            "heading": "用玩具数字走一遍",
+            "top": 13303,
+            "screensFromChapterTop": 1.38,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.4",
+            "heading": "签名：把钥匙反过来用",
+            "top": 13737,
+            "screensFromChapterTop": 1.87,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.5",
+            "heading": "教科书 RSA 不能直接用",
+            "top": 14054,
+            "screensFromChapterTop": 2.22,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "mobile": {
+        "viewportHeight": 844,
+        "chapterTop": 18503,
+        "chapterHeight": 5261,
+        "chapterScreens": 6.23,
+        "demo": {
+          "top": 21932,
+          "height": 1411,
+          "toChapterTop": 3430,
+          "fromChapterTopScreens": 4.06
+        },
+        "sections": [
+          {
+            "number": "4.1",
+            "heading": "乘法容易，分解难",
+            "top": 18868,
+            "screensFromChapterTop": 0.43,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.2",
+            "heading": "公钥上锁，私钥开锁",
+            "top": 19479,
+            "screensFromChapterTop": 1.16,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.3",
+            "heading": "用玩具数字走一遍",
+            "top": 20062,
+            "screensFromChapterTop": 1.85,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.4",
+            "heading": "签名：把钥匙反过来用",
+            "top": 20792,
+            "screensFromChapterTop": 2.71,
+            "paragraphCount": 2
+          },
+          {
+            "number": "4.5",
+            "heading": "教科书 RSA 不能直接用",
+            "top": 21257,
+            "screensFromChapterTop": 3.26,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "steps": {
+        "stepCount": 11,
+        "labels": [
+          "第 1 / 11 步 · ① 选两个素数 p、q",
+          "第 2 / 11 步 · ② 计算 n = p·q",
+          "第 3 / 11 步 · ③ 计算欧拉函数 φ = (p−1)(q−1)",
+          "第 4 / 11 步 · ④ 选公钥指数 e",
+          "第 5 / 11 步 · ⑤ 用扩展欧几里得求 d",
+          "第 6 / 11 步 · ⑥ 公开公钥 (n, e)",
+          "第 7 / 11 步 · ⑦ 用公钥加密 c = m^e mod n",
+          "第 8 / 11 步 · ⑧ 保存私钥 (n, d)",
+          "第 9 / 11 步 · ⑨ 用私钥解密 m′ = c^d mod n",
+          "第 10 / 11 步 · ⑩ 验证 m′ = m",
+          "第 11 / 11 步 · ⑪ 外人为什么做不到"
+        ]
+      },
+      "inventory": {
+        "buttons": [
+          "加解密",
+          "数字签名",
+          "上一步",
+          "自动播放",
+          "下一步",
+          "生成 2048 位密钥并加密一句话"
+        ],
+        "inputs": [],
+        "sliders": [
+          "消息 m"
+        ],
+        "selects": [
+          "",
+          "",
+          ""
+        ],
+        "counters": [
+          "第 1 / 11 步 · ① 选两个素数 p、q"
+        ]
+      },
+      "rawDesktop": {
+        "id": "ch04",
+        "isHero": false,
+        "chapterTop": 12057,
+        "chapterHeight": 3540,
+        "headerTop": 12122,
+        "title": "一把谁都能扣上的锁",
+        "demo": {
+          "top": 14470,
+          "height": 900,
+          "toChapterTop": 2413
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "4.1",
+            "heading": "乘法容易，分解难",
+            "top": 12408,
+            "bottom": 12796,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 12560,
+                "text": "61 乘 53 等于 3233，心算几秒。反过来，给你 3233，问它是哪两个质数乘出来的，就只能一个个试。这两个方向的不对称，就是 RSA 的全部地基。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 12688,
+                "text": "数字一大，差距变成天堑。两个 1024 位的质数相乘，笔记本瞬间完成；把乘积分解回去，用今天最好的算法和机器也做不到，而且这件事已经难了几十年。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 12560,
+              "label": "靠的是成本，不是证明"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "4.2",
+            "heading": "公钥上锁，私钥开锁",
+            "top": 12796,
+            "bottom": 13303,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 12948,
+                "text": "RSA 生成三样东西：公开的模数 n（两个大质数的乘积）、公开的指数 e、私密的指数 d。公钥是 (n, e)，私钥是 (n, d)，两把钥匙分工明确，不能互换。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 13076,
+                "text": "加密时把消息当成数字 m，算 m 的 e 次方除以 n 的余数，得到密文 c。只有掌握 d 的人能还原回去。d 由那两个质数算出，所以谁分解了 n，谁就拿到了钥匙。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "4.3",
+            "heading": "用玩具数字走一遍",
+            "top": 13303,
+            "bottom": 13737,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 13455,
+                "text": "取 p=61、q=53，得到 n=3233，而 φ(n)=60×52=3120。选 e=17，它和 3120 互质；再算出 d=2753，恰好满足 17×2753 除以 3120 余 1。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 13547,
+                "text": "消息 m=65，加密得到 2790。用 d 解密，2790 的 2753 次方除以 3233 又回到 65。整个过程只有整数乘法和取余，没有任何「藏」的动作。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 13455,
+              "label": "3233 一秒钟就没了"
+            },
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "4.4",
+            "heading": "签名：把钥匙反过来用",
+            "top": 13737,
+            "bottom": 14054,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 13889,
+                "text": "签名时顺序颠倒：用私钥 d 处理，用公钥 e 验证。任何拿到 (n, e) 的人都能确认：这条消息确实由 d 的持有者发出，而且内容没有被改过。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 13981,
+                "text": "在这组数字里，65 用 d 处理得到 588；把 588 用 e 处理，又回到 65。别人算不出 588，因为那需要 d。签名不隐藏内容，它只证明来源。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "4.5",
+            "heading": "教科书 RSA 不能直接用",
+            "top": 14054,
+            "bottom": 14406,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 14205,
+                "text": "上面这套叫教科书 RSA（textbook RSA），它有两个致命毛病。第一是确定性：同样的 m 永远得到同样的 c，攻击者可以拿猜测去比对密文。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 14298,
+                "text": "第二是可乘性：c1 乘 c2 解密后正好是 m1 乘 m2，攻击者能把密文拼起来做手脚。修法是加随机填充：加密用 OAEP，签名用 PSS，让同样的输入每次产出都不同。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 14205,
+              "label": "真实的 2048 位有多长"
+            },
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 15418,
+          "text": "一句话记住 RSA 把上锁的权利交给所有人，把开锁的权利留给私钥；它的安全性押在「分解 n 很难」上。"
+        }
+      },
+      "rawMobile": {
+        "id": "ch04",
+        "isHero": false,
+        "chapterTop": 18503,
+        "chapterHeight": 5261,
+        "headerTop": 18568,
+        "title": "一把谁都能扣上的锁",
+        "demo": {
+          "top": 21932,
+          "height": 1411,
+          "toChapterTop": 3430
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "4.1",
+            "heading": "乘法容易，分解难",
+            "top": 18868,
+            "bottom": 19479,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 19014,
+                "text": "61 乘 53 等于 3233，心算几秒。反过来，给你 3233，问它是哪两个质数乘出来的，就只能一个个试。这两个方向的不对称，就是 RSA 的全部地基。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 19167,
+                "text": "数字一大，差距变成天堑。两个 1024 位的质数相乘，笔记本瞬间完成；把乘积分解回去，用今天最好的算法和机器也做不到，而且这件事已经难了几十年。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 19332,
+              "label": "靠的是成本，不是证明"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "4.2",
+            "heading": "公钥上锁，私钥开锁",
+            "top": 19479,
+            "bottom": 20062,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 19625,
+                "text": "RSA 生成三样东西：公开的模数 n（两个大质数的乘积）、公开的指数 e、私密的指数 d。公钥是 (n, e)，私钥是 (n, d)，两把钥匙分工明确，不能互换。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 19779,
+                "text": "加密时把消息当成数字 m，算 m 的 e 次方除以 n 的余数，得到密文 c。只有掌握 d 的人能还原回去。d 由那两个质数算出，所以谁分解了 n，谁就拿到了钥匙。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "4.3",
+            "heading": "用玩具数字走一遍",
+            "top": 20062,
+            "bottom": 20792,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 20209,
+                "text": "取 p=61、q=53，得到 n=3233，而 φ(n)=60×52=3120。选 e=17，它和 3120 互质；再算出 d=2753，恰好满足 17×2753 除以 3120 余 1。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 20362,
+                "text": "消息 m=65，加密得到 2790。用 d 解密，2790 的 2753 次方除以 3233 又回到 65。整个过程只有整数乘法和取余，没有任何「藏」的动作。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 20646,
+              "label": "3233 一秒钟就没了"
+            },
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "4.4",
+            "heading": "签名：把钥匙反过来用",
+            "top": 20792,
+            "bottom": 21257,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 20939,
+                "text": "签名时顺序颠倒：用私钥 d 处理，用公钥 e 验证。任何拿到 (n, e) 的人都能确认：这条消息确实由 d 的持有者发出，而且内容没有被改过。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 21092,
+                "text": "在这组数字里，65 用 d 处理得到 588；把 588 用 e 处理，又回到 65。别人算不出 588，因为那需要 d。签名不隐藏内容，它只证明来源。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "4.5",
+            "heading": "教科书 RSA 不能直接用",
+            "top": 21257,
+            "bottom": 21868,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 21403,
+                "text": "上面这套叫教科书 RSA（textbook RSA），它有两个致命毛病。第一是确定性：同样的 m 永远得到同样的 c，攻击者可以拿猜测去比对密文。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 21557,
+                "text": "第二是可乘性：c1 乘 c2 解密后正好是 m1 乘 m2，攻击者能把密文拼起来做手脚。修法是加随机填充：加密用 OAEP，签名用 PSS，让同样的输入每次产出都不同。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 21722,
+              "label": "真实的 2048 位有多长"
+            },
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 23391,
+          "text": "一句话记住 RSA 把上锁的权利交给所有人，把开锁的权利留给私钥；它的安全性押在「分解 n 很难」上。"
+        }
+      }
+    },
+    {
+      "id": "ch05",
+      "isHero": false,
+      "title": "从一把锁，到整个互联网",
+      "desktop": {
+        "viewportHeight": 900,
+        "chapterTop": 15597,
+        "chapterHeight": 3327,
+        "chapterScreens": 3.7,
+        "demo": {
+          "top": 17882,
+          "height": 816,
+          "toChapterTop": 2285,
+          "fromChapterTopScreens": 2.54
+        },
+        "sections": [
+          {
+            "number": "5.1",
+            "heading": "签名证明两件事",
+            "top": 15984,
+            "screensFromChapterTop": 0.43,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.2",
+            "heading": "证书：把名字和公钥绑起来",
+            "top": 16337,
+            "screensFromChapterTop": 0.82,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.3",
+            "heading": "TLS 1.3 的一次握手",
+            "top": 16689,
+            "screensFromChapterTop": 1.21,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.4",
+            "heading": "前向保密",
+            "top": 17077,
+            "screensFromChapterTop": 1.64,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.5",
+            "heading": "HTTPS 到底保证了什么",
+            "top": 17465,
+            "screensFromChapterTop": 2.08,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "mobile": {
+        "viewportHeight": 844,
+        "chapterTop": 23764,
+        "chapterHeight": 4888,
+        "chapterScreens": 5.79,
+        "demo": {
+          "top": 26928,
+          "height": 1303,
+          "toChapterTop": 3164,
+          "fromChapterTopScreens": 3.75
+        },
+        "sections": [
+          {
+            "number": "5.1",
+            "heading": "签名证明两件事",
+            "top": 24205,
+            "screensFromChapterTop": 0.52,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.2",
+            "heading": "证书：把名字和公钥绑起来",
+            "top": 24670,
+            "screensFromChapterTop": 1.07,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.3",
+            "heading": "TLS 1.3 的一次握手",
+            "top": 25168,
+            "screensFromChapterTop": 1.66,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.4",
+            "heading": "前向保密",
+            "top": 25900,
+            "screensFromChapterTop": 2.53,
+            "paragraphCount": 2
+          },
+          {
+            "number": "5.5",
+            "heading": "HTTPS 到底保证了什么",
+            "top": 26399,
+            "screensFromChapterTop": 3.12,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [],
+        "firstDemoReference": null,
+        "lastSectionToDemoPx": 64
+      },
+      "steps": {
+        "stepCount": 5,
+        "labels": [
+          "第 1 / 5 步 · ClientHello + key_share",
+          "第 2 / 5 步 · ServerHello + key_share",
+          "第 3 / 5 步 · 证书 + 签名",
+          "第 4 / 5 步 · Finished",
+          "第 5 / 5 步 · 应用数据"
+        ]
+      },
+      "inventory": {
+        "buttons": [
+          "正常",
+          "中间人",
+          "证书过期",
+          "01 问候",
+          "02 密钥",
+          "03 证书",
+          "04 完成",
+          "05 数据",
+          "上一步",
+          "自动播放",
+          "下一步"
+        ],
+        "inputs": [],
+        "sliders": [],
+        "selects": [],
+        "counters": [
+          "第 1 / 5 步 · ClientHello + key_share"
+        ]
+      },
+      "rawDesktop": {
+        "id": "ch05",
+        "isHero": false,
+        "chapterTop": 15597,
+        "chapterHeight": 3327,
+        "headerTop": 15662,
+        "title": "从一把锁，到整个互联网",
+        "demo": {
+          "top": 17882,
+          "height": 816,
+          "toChapterTop": 2285
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "5.1",
+            "heading": "签名证明两件事",
+            "top": 15984,
+            "bottom": 16337,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 16136,
+                "text": "数字签名（digital signature）证明两件事：这条消息来自私钥持有者，并且内容没有被改动。它不是加密——签名之后的内容依然公开，谁都能读。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 16264,
+                "text": "实际做法是先对消息做哈希（hash），得到一个短摘要，再对摘要签名。这样无论消息多长，签名都是固定长度，验证时重算摘要即可。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "5.2",
+            "heading": "证书：把名字和公钥绑起来",
+            "top": 16337,
+            "bottom": 16689,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 16488,
+                "text": "光有一个公钥，你不知道它是谁的。证书（certificate）就是一份声明：由证书颁发机构（CA）用自己的私钥签名，写明这把公钥属于这个域名。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 16581,
+                "text": "浏览器和操作系统预装了一批根证书（root certificate）。信任沿着签名链一路上溯到某个根，链条完整，域名才显示正常的锁标。CA 的私钥一旦泄露，整条链都会动摇。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "5.3",
+            "heading": "TLS 1.3 的一次握手",
+            "top": 16689,
+            "bottom": 17077,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 16841,
+                "text": "打开一个 HTTPS 页面时，TLS 1.3 先做密钥交换：客户端和服务器用 ECDHE（临时椭圆曲线 Diffie–Hellman）各自算出会话密钥。这里的 E 是 ephemeral，临时——每次连接都换一对。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 16969,
+                "text": "接着服务器出示证书，客户端验证签名，确认对面确实是这个域名。握手结束后，双方换成对称加密传输数据，因为对称算法快得多，AES-GCM 与 ChaCha20-Poly1305 是常见选择。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 16841,
+              "label": "一个往返就够"
+            },
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "5.4",
+            "heading": "前向保密",
+            "top": 17077,
+            "bottom": 17465,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 17229,
+                "text": "ECDHE 的临时密钥用完就丢。即使服务器的长期私钥某天泄露，攻击者也无法解开昨天录下的流量，因为那次的会话密钥已经不存在了。这个性质叫前向保密（forward secrecy）。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 17357,
+                "text": "旧的静态 RSA 密钥交换没有这个性质：一旦私钥泄露，过去所有流量都能被解开。TLS 1.3 干脆删掉了这类模式，只保留能提供前向保密的密钥交换。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "5.5",
+            "heading": "HTTPS 到底保证了什么",
+            "top": 17465,
+            "bottom": 17818,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 17617,
+                "text": "HTTPS 等于加密加身份：中间人看不到内容，也无法冒充域名。这两点由前面的密钥交换和证书共同提供，缺一不可；只加密不验身份，等于蒙着眼握手。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 17745,
+                "text": "但它不保证网站善良。钓鱼站同样可以申请证书、显示锁标。锁标的意思是「你确实在和这个域名对话」，不是「这个域名值得信任」。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 18745,
+          "text": "一句话记住 签名解决「是谁发的」，证书解决「凭什么是你」，TLS 把两者与对称加密拼成一次安全的对话。"
+        }
+      },
+      "rawMobile": {
+        "id": "ch05",
+        "isHero": false,
+        "chapterTop": 23764,
+        "chapterHeight": 4888,
+        "headerTop": 23829,
+        "title": "从一把锁，到整个互联网",
+        "demo": {
+          "top": 26928,
+          "height": 1303,
+          "toChapterTop": 3164
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "5.1",
+            "heading": "签名证明两件事",
+            "top": 24205,
+            "bottom": 24670,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 24352,
+                "text": "数字签名（digital signature）证明两件事：这条消息来自私钥持有者，并且内容没有被改动。它不是加密——签名之后的内容依然公开，谁都能读。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 24505,
+                "text": "实际做法是先对消息做哈希（hash），得到一个短摘要，再对摘要签名。这样无论消息多长，签名都是固定长度，验证时重算摘要即可。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "5.2",
+            "heading": "证书：把名字和公钥绑起来",
+            "top": 24670,
+            "bottom": 25168,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 24817,
+                "text": "光有一个公钥，你不知道它是谁的。证书（certificate）就是一份声明：由证书颁发机构（CA）用自己的私钥签名，写明这把公钥属于这个域名。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 24970,
+                "text": "浏览器和操作系统预装了一批根证书（root certificate）。信任沿着签名链一路上溯到某个根，链条完整，域名才显示正常的锁标。CA 的私钥一旦泄露，整条链都会动摇。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "5.3",
+            "heading": "TLS 1.3 的一次握手",
+            "top": 25168,
+            "bottom": 25900,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 25315,
+                "text": "打开一个 HTTPS 页面时，TLS 1.3 先做密钥交换：客户端和服务器用 ECDHE（临时椭圆曲线 Diffie–Hellman）各自算出会话密钥。这里的 E 是 ephemeral，临时——每次连接都换一对。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 25501,
+                "text": "接着服务器出示证书，客户端验证签名，确认对面确实是这个域名。握手结束后，双方换成对称加密传输数据，因为对称算法快得多，AES-GCM 与 ChaCha20-Poly1305 是常见选择。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 25700,
+              "label": "一个往返就够"
+            },
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "5.4",
+            "heading": "前向保密",
+            "top": 25900,
+            "bottom": 26399,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 26047,
+                "text": "ECDHE 的临时密钥用完就丢。即使服务器的长期私钥某天泄露，攻击者也无法解开昨天录下的流量，因为那次的会话密钥已经不存在了。这个性质叫前向保密（forward secrecy）。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 26233,
+                "text": "旧的静态 RSA 密钥交换没有这个性质：一旦私钥泄露，过去所有流量都能被解开。TLS 1.3 干脆删掉了这类模式，只保留能提供前向保密的密钥交换。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "5.5",
+            "heading": "HTTPS 到底保证了什么",
+            "top": 26399,
+            "bottom": 26864,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 26545,
+                "text": "HTTPS 等于加密加身份：中间人看不到内容，也无法冒充域名。这两点由前面的密钥交换和证书共同提供，缺一不可；只加密不验身份，等于蒙着眼握手。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 26698,
+                "text": "但它不保证网站善良。钓鱼站同样可以申请证书、显示锁标。锁标的意思是「你确实在和这个域名对话」，不是「这个域名值得信任」。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 28279,
+          "text": "一句话记住 签名解决「是谁发的」，证书解决「凭什么是你」，TLS 把两者与对称加密拼成一次安全的对话。"
+        }
+      }
+    },
+    {
+      "id": "ch06",
+      "isHero": false,
+      "title": "保证到哪里为止",
+      "desktop": {
+        "viewportHeight": 900,
+        "chapterTop": 18924,
+        "chapterHeight": 3292,
+        "chapterScreens": 3.66,
+        "demo": {
+          "top": 21136,
+          "height": 825,
+          "toChapterTop": 2212,
+          "fromChapterTopScreens": 2.46
+        },
+        "sections": [
+          {
+            "number": "6.1",
+            "heading": "112 bit 是什么意思",
+            "top": 19275,
+            "screensFromChapterTop": 0.39,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.2",
+            "heading": "量子计算的两把刀",
+            "top": 19591,
+            "screensFromChapterTop": 0.74,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.3",
+            "heading": "后量子标准已经落地",
+            "top": 19943,
+            "screensFromChapterTop": 1.13,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.4",
+            "heading": "混合迁移",
+            "top": 20331,
+            "screensFromChapterTop": 1.56,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.5",
+            "heading": "不要自造加密",
+            "top": 20720,
+            "screensFromChapterTop": 2,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [
+          {
+            "section": "6.5",
+            "para": 2,
+            "word": "演示",
+            "top": 21000,
+            "text": "本站的所有数字都是教具。我们演示的是原理，不是可以拿去保护真实数据的实现。真正的系统里，一个错误的随机数就能让上面所有数学白费。"
+          }
+        ],
+        "firstDemoReference": {
+          "section": "6.5",
+          "para": 2,
+          "word": "演示",
+          "top": 21000,
+          "text": "本站的所有数字都是教具。我们演示的是原理，不是可以拿去保护真实数据的实现。真正的系统里，一个错误的随机数就能让上面所有数学白费。",
+          "pxToDemo": 136,
+          "screensToDemo": 0.15
+        },
+        "lastSectionToDemoPx": 64
+      },
+      "mobile": {
+        "viewportHeight": 844,
+        "chapterTop": 28652,
+        "chapterHeight": 4455,
+        "chapterScreens": 5.28,
+        "demo": {
+          "top": 31685,
+          "height": 1001,
+          "toChapterTop": 3033,
+          "fromChapterTopScreens": 3.59
+        },
+        "sections": [
+          {
+            "number": "6.1",
+            "heading": "112 bit 是什么意思",
+            "top": 29050,
+            "screensFromChapterTop": 0.47,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.2",
+            "heading": "量子计算的两把刀",
+            "top": 29661,
+            "screensFromChapterTop": 1.2,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.3",
+            "heading": "后量子标准已经落地",
+            "top": 30126,
+            "screensFromChapterTop": 1.75,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.4",
+            "heading": "混合迁移",
+            "top": 30624,
+            "screensFromChapterTop": 2.34,
+            "paragraphCount": 2
+          },
+          {
+            "number": "6.5",
+            "heading": "不要自造加密",
+            "top": 31122,
+            "screensFromChapterTop": 2.93,
+            "paragraphCount": 2
+          }
+        ],
+        "demoReferences": [
+          {
+            "section": "6.5",
+            "para": 2,
+            "word": "演示",
+            "top": 31455,
+            "text": "本站的所有数字都是教具。我们演示的是原理，不是可以拿去保护真实数据的实现。真正的系统里，一个错误的随机数就能让上面所有数学白费。"
+          }
+        ],
+        "firstDemoReference": {
+          "section": "6.5",
+          "para": 2,
+          "word": "演示",
+          "top": 31455,
+          "text": "本站的所有数字都是教具。我们演示的是原理，不是可以拿去保护真实数据的实现。真正的系统里，一个错误的随机数就能让上面所有数学白费。",
+          "pxToDemo": 230,
+          "screensToDemo": 0.27
+        },
+        "lastSectionToDemoPx": 64
+      },
+      "steps": {
+        "stepCount": 6,
+        "labels": [
+          "第 1 / 6 步 · 安全强度不是位数",
+          "第 2 / 6 步 · RSA 位数与分解成本",
+          "第 3 / 6 步 · Shor：三条路一起断",
+          "第 4 / 6 步 · Grover：强度减半",
+          "第 5 / 6 步 · 2024-08：标准已定稿",
+          "第 6 / 6 步 · 现在能做的三件事"
+        ]
+      },
+      "inventory": {
+        "buttons": [
+          "RSA-2048 · 已选",
+          "RSA-3072 · 选中",
+          "P-256 · 选中",
+          "AES-128 · 选中",
+          "上一步",
+          "自动播放",
+          "下一步"
+        ],
+        "inputs": [],
+        "sliders": [],
+        "selects": [],
+        "counters": [
+          "第 1 / 6 步 · 安全强度不是位数"
+        ]
+      },
+      "rawDesktop": {
+        "id": "ch06",
+        "isHero": false,
+        "chapterTop": 18924,
+        "chapterHeight": 3292,
+        "headerTop": 18989,
+        "title": "保证到哪里为止",
+        "demo": {
+          "top": 21136,
+          "height": 825,
+          "toChapterTop": 2212
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "6.1",
+            "heading": "112 bit 是什么意思",
+            "top": 19275,
+            "bottom": 19591,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 19427,
+                "text": "安全强度（security strength）不等于密钥长度。NIST 的对照表里，RSA-2048 大约相当于 112 bit，P-256 椭圆曲线大约相当于 128 bit。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 19519,
+                "text": "意思是：目前最好的通用攻击大约需要 2^112 或 2^128 次基本操作。位数只能在同一类算法内部比较，跨算法直接比位数会得出错误结论。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 19427,
+              "label": "2048 位不等于 2048 BIT 安全"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "6.2",
+            "heading": "量子计算的两把刀",
+            "top": 19591,
+            "bottom": 19943,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 19743,
+                "text": "Shor 算法（1994）能在多项式时间内分解大整数、求离散对数。一旦有足够大、足够容错的量子计算机，RSA、ECC、DH 会同时失效——不是变弱，是失效。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 19871,
+                "text": "Grover 算法只开平方：把 2^128 次搜索降到 2^64。对称加密的强度因此减半，所以把 AES-128 换成 AES-256 就够了，不用换算法。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "6.3",
+            "heading": "后量子标准已经落地",
+            "top": 19943,
+            "bottom": 20331,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 20095,
+                "text": "2024 年 8 月，NIST 定稿了三份后量子密码（post-quantum cryptography）标准：FIPS 203 的 ML-KEM 负责密钥封装，FIPS 204 的 ML-DSA 和 FIPS 205 …",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 20223,
+                "text": "它们不再依赖分解或离散对数，主要建立在格（lattice）上的难题，以及哈希函数的安全性上。名字换了，角色没变：一个用来协商密钥，两个用来签名。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "6.4",
+            "heading": "混合迁移",
+            "top": 20331,
+            "bottom": 20720,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 20483,
+                "text": "迁移已经在发生。浏览器与 CDN 之间开始使用混合密钥交换（hybrid key exchange）：X25519 和 ML-KEM-768 同时跑，两把密钥混成一个会话密钥。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 20611,
+                "text": "这样只要其中一个没被攻破，连接就仍然安全。紧迫感来自「先存后解」：今天录下的流量，可能等量子计算机成熟之后再来解开。迁移不是等威胁出现才做，而是趁现在做。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "6.5",
+            "heading": "不要自造加密",
+            "top": 20720,
+            "bottom": 21072,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 20872,
+                "text": "最后一条最实用：不要自己发明加密方案，也不要用自己挑的参数。用 TLS、libsodium、经过审计的标准库，把填充、随机数、时序这些坑交给维护了十几年的人。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 21000,
+                "text": "本站的所有数字都是教具。我们演示的是原理，不是可以拿去保护真实数据的实现。真正的系统里，一个错误的随机数就能让上面所有数学白费。",
+                "refWord": "演示"
+              }
+            ],
+            "aside": null,
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 22009,
+          "text": "一句话记住 加密给的是有明确边界的保证：边界由攻击成本定义，而量子计算正在移动这条边界。"
+        }
+      },
+      "rawMobile": {
+        "id": "ch06",
+        "isHero": false,
+        "chapterTop": 28652,
+        "chapterHeight": 4455,
+        "headerTop": 28717,
+        "title": "保证到哪里为止",
+        "demo": {
+          "top": 31685,
+          "height": 1001,
+          "toChapterTop": 3033
+        },
+        "sections": [
+          {
+            "index": 1,
+            "number": "6.1",
+            "heading": "112 bit 是什么意思",
+            "top": 29050,
+            "bottom": 29661,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 29196,
+                "text": "安全强度（security strength）不等于密钥长度。NIST 的对照表里，RSA-2048 大约相当于 112 bit，P-256 椭圆曲线大约相当于 128 bit。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 29349,
+                "text": "意思是：目前最好的通用攻击大约需要 2^112 或 2^128 次基本操作。位数只能在同一类算法内部比较，跨算法直接比位数会得出错误结论。",
+                "refWord": null
+              }
+            ],
+            "aside": {
+              "top": 29515,
+              "label": "2048 位不等于 2048 BIT 安全"
+            },
+            "table": null
+          },
+          {
+            "index": 2,
+            "number": "6.2",
+            "heading": "量子计算的两把刀",
+            "top": 29661,
+            "bottom": 30126,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 29808,
+                "text": "Shor 算法（1994）能在多项式时间内分解大整数、求离散对数。一旦有足够大、足够容错的量子计算机，RSA、ECC、DH 会同时失效——不是变弱，是失效。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 29961,
+                "text": "Grover 算法只开平方：把 2^128 次搜索降到 2^64。对称加密的强度因此减半，所以把 AES-128 换成 AES-256 就够了，不用换算法。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 3,
+            "number": "6.3",
+            "heading": "后量子标准已经落地",
+            "top": 30126,
+            "bottom": 30624,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 30273,
+                "text": "2024 年 8 月，NIST 定稿了三份后量子密码（post-quantum cryptography）标准：FIPS 203 的 ML-KEM 负责密钥封装，FIPS 204 的 ML-DSA 和 FIPS 205 …",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 30459,
+                "text": "它们不再依赖分解或离散对数，主要建立在格（lattice）上的难题，以及哈希函数的安全性上。名字换了，角色没变：一个用来协商密钥，两个用来签名。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 4,
+            "number": "6.4",
+            "heading": "混合迁移",
+            "top": 30624,
+            "bottom": 31122,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 30771,
+                "text": "迁移已经在发生。浏览器与 CDN 之间开始使用混合密钥交换（hybrid key exchange）：X25519 和 ML-KEM-768 同时跑，两把密钥混成一个会话密钥。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 30924,
+                "text": "这样只要其中一个没被攻破，连接就仍然安全。紧迫感来自「先存后解」：今天录下的流量，可能等量子计算机成熟之后再来解开。迁移不是等威胁出现才做，而是趁现在做。",
+                "refWord": null
+              }
+            ],
+            "aside": null,
+            "table": null
+          },
+          {
+            "index": 5,
+            "number": "6.5",
+            "heading": "不要自造加密",
+            "top": 31122,
+            "bottom": 31621,
+            "paragraphCount": 2,
+            "paragraphs": [
+              {
+                "index": 1,
+                "top": 31269,
+                "text": "最后一条最实用：不要自己发明加密方案，也不要用自己挑的参数。用 TLS、libsodium、经过审计的标准库，把填充、随机数、时序这些坑交给维护了十几年的人。",
+                "refWord": null
+              },
+              {
+                "index": 2,
+                "top": 31455,
+                "text": "本站的所有数字都是教具。我们演示的是原理，不是可以拿去保护真实数据的实现。真正的系统里，一个错误的随机数就能让上面所有数学白费。",
+                "refWord": "演示"
+              }
+            ],
+            "aside": null,
+            "table": null
+          }
+        ],
+        "takeaway": {
+          "top": 32734,
+          "text": "一句话记住 加密给的是有明确边界的保证：边界由攻击成本定义，而量子计算正在移动这条边界。"
+        }
+      }
+    }
+  ],
+  "demoInventory": {
+    "ch00": {
+      "buttons": [
+        "下一步",
+        "上一步",
+        "下一步"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "label": "",
+          "value": "明天下午三点，老地方见。"
+        }
+      ],
+      "sliders": [],
+      "selects": [],
+      "counters": [
+        "第 1 / 5 步 · 写一句话"
+      ]
+    },
+    "ch01": {
+      "buttons": [
+        "安全信道",
+        "被窃听",
+        "加密",
+        "解密",
+        "上一步",
+        "自动播放",
+        "下一步"
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "label": "要发送的明文",
+          "value": "meet me at the old place at 3pm"
+        }
+      ],
+      "sliders": [
+        "位移量（密钥）"
+      ],
+      "selects": [],
+      "counters": [
+        "尚未加密",
+        "第 1 / 6 步 · 明文"
+      ]
+    },
+    "ch02": {
+      "buttons": [
+        "上一步",
+        "自动播放",
+        "下一步",
+        "试试反向"
+      ],
+      "inputs": [],
+      "sliders": [
+        "底数 base",
+        "指数 exp",
+        "表盘 mod"
+      ],
+      "selects": [],
+      "counters": [
+        "第 1 / 4 步 · 第 1/3 位：bit = 1"
+      ]
+    },
+    "ch03": {
+      "buttons": [
+        "上一步",
+        "自动播放",
+        "下一步",
+        "中间人攻击"
+      ],
+      "inputs": [],
+      "sliders": [
+        "Alice 的私钥 a",
+        "Bob 的私钥 b"
+      ],
+      "selects": [],
+      "counters": [
+        "第 1 / 9 步 · ① 公开参数 p、g"
+      ]
+    },
+    "ch04": {
+      "buttons": [
+        "加解密",
+        "数字签名",
+        "上一步",
+        "自动播放",
+        "下一步",
+        "生成 2048 位密钥并加密一句话"
+      ],
+      "inputs": [],
+      "sliders": [
+        "消息 m"
+      ],
+      "selects": [
+        "",
+        "",
+        ""
+      ],
+      "counters": [
+        "第 1 / 11 步 · ① 选两个素数 p、q"
+      ]
+    },
+    "ch05": {
+      "buttons": [
+        "正常",
+        "中间人",
+        "证书过期",
+        "01 问候",
+        "02 密钥",
+        "03 证书",
+        "04 完成",
+        "05 数据",
+        "上一步",
+        "自动播放",
+        "下一步"
+      ],
+      "inputs": [],
+      "sliders": [],
+      "selects": [],
+      "counters": [
+        "第 1 / 5 步 · ClientHello + key_share"
+      ]
+    },
+    "ch06": {
+      "buttons": [
+        "RSA-2048 · 已选",
+        "RSA-3072 · 选中",
+        "P-256 · 选中",
+        "AES-128 · 选中",
+        "上一步",
+        "自动播放",
+        "下一步"
+      ],
+      "inputs": [],
+      "sliders": [],
+      "selects": [],
+      "counters": [
+        "第 1 / 6 步 · 安全强度不是位数"
+      ]
+    }
+  },
+  "steps": {
+    "ch00": {
+      "stepCount": 5,
+      "labels": [
+        "第 1 / 5 步 · 写一句话",
+        "第 2 / 5 步 · 生成一对钥匙",
+        "第 3 / 5 步 · 用公钥上锁",
+        "第 4 / 5 步 · 密文走公开信道",
+        "第 5 / 5 步 · 用私钥开锁"
+      ]
+    },
+    "ch01": {
+      "stepCount": 6,
+      "labels": [
+        "第 1 / 6 步 · 明文",
+        "第 2 / 6 步 · 共享密钥",
+        "第 3 / 6 步 · 加密",
+        "第 4 / 6 步 · 密文",
+        "第 5 / 6 步 · 信道",
+        "第 6 / 6 步 · 结论"
+      ]
+    },
+    "ch02": {
+      "stepCount": 4,
+      "labels": [
+        "第 1 / 4 步 · 第 1/3 位：bit = 1",
+        "第 2 / 4 步 · 第 2/3 位：bit = 1",
+        "第 3 / 4 步 · 第 3/3 位：bit = 0",
+        "第 4 / 4 步 · 结果"
+      ]
+    },
+    "ch03": {
+      "stepCount": 9,
+      "labels": [
+        "第 1 / 9 步 · ① 公开参数 p、g",
+        "第 2 / 9 步 · ② Alice 选私钥 a",
+        "第 3 / 9 步 · ③ Alice 算出 A = g^a mod p",
+        "第 4 / 9 步 · ④ Bob 选私钥 b",
+        "第 5 / 9 步 · ⑤ Bob 算出 B = g^b mod p",
+        "第 6 / 9 步 · ⑥ 交换 A 与 B",
+        "第 7 / 9 步 · ⑦ Alice 算 s = B^a mod p",
+        "第 8 / 9 步 · ⑧ Bob 算 s = A^b mod p",
+        "第 9 / 9 步 · ⑨ 结论：两把 s 相同"
+      ]
+    },
+    "ch04": {
+      "stepCount": 11,
+      "labels": [
+        "第 1 / 11 步 · ① 选两个素数 p、q",
+        "第 2 / 11 步 · ② 计算 n = p·q",
+        "第 3 / 11 步 · ③ 计算欧拉函数 φ = (p−1)(q−1)",
+        "第 4 / 11 步 · ④ 选公钥指数 e",
+        "第 5 / 11 步 · ⑤ 用扩展欧几里得求 d",
+        "第 6 / 11 步 · ⑥ 公开公钥 (n, e)",
+        "第 7 / 11 步 · ⑦ 用公钥加密 c = m^e mod n",
+        "第 8 / 11 步 · ⑧ 保存私钥 (n, d)",
+        "第 9 / 11 步 · ⑨ 用私钥解密 m′ = c^d mod n",
+        "第 10 / 11 步 · ⑩ 验证 m′ = m",
+        "第 11 / 11 步 · ⑪ 外人为什么做不到"
+      ]
+    },
+    "ch05": {
+      "stepCount": 5,
+      "labels": [
+        "第 1 / 5 步 · ClientHello + key_share",
+        "第 2 / 5 步 · ServerHello + key_share",
+        "第 3 / 5 步 · 证书 + 签名",
+        "第 4 / 5 步 · Finished",
+        "第 5 / 5 步 · 应用数据"
+      ]
+    },
+    "ch06": {
+      "stepCount": 6,
+      "labels": [
+        "第 1 / 6 步 · 安全强度不是位数",
+        "第 2 / 6 步 · RSA 位数与分解成本",
+        "第 3 / 6 步 · Shor：三条路一起断",
+        "第 4 / 6 步 · Grover：强度减半",
+        "第 5 / 6 步 · 2024-08：标准已定稿",
+        "第 6 / 6 步 · 现在能做的三件事"
+      ]
+    }
+  },
+  "mapping": {
+    "ch01": [
+      {
+        "step": 1,
+        "label": "明文",
+        "section": 2,
+        "para": 1,
+        "note": "1.2 ¶1「加密是改写规则」— 明文/密文的概念对"
+      },
+      {
+        "step": 2,
+        "label": "共享密钥",
+        "section": 3,
+        "para": 2,
+        "note": "1.3 ¶2 钥匙空间 25 把"
+      },
+      {
+        "step": 3,
+        "label": "加密",
+        "section": 3,
+        "para": 1,
+        "note": "1.3 ¶1 凯撒位移规则"
+      },
+      {
+        "step": 4,
+        "label": "密文",
+        "section": 3,
+        "para": 2,
+        "note": "1.3 ¶2 穷举 25 次"
+      },
+      {
+        "step": 5,
+        "label": "信道",
+        "section": 6,
+        "para": 1,
+        "note": "1.6 ¶1 Eve 抄走密文"
+      },
+      {
+        "step": 6,
+        "label": "结论",
+        "section": 4,
+        "para": 1,
+        "note": "1.4 ¶1 循环依赖（小节顺序在 1.6 之前）"
+      }
+    ],
+    "ch02": [
+      {
+        "step": 1,
+        "label": "第 1/3 位",
+        "section": 2,
+        "para": 2,
+        "note": "2.2 ¶2 平方-乘逐位"
+      },
+      {
+        "step": 2,
+        "label": "第 2/3 位",
+        "section": 2,
+        "para": 2,
+        "note": "2.2 ¶2"
+      },
+      {
+        "step": 3,
+        "label": "第 3/3 位",
+        "section": 2,
+        "para": 2,
+        "note": "2.2 ¶2"
+      },
+      {
+        "step": 4,
+        "label": "结果",
+        "section": 2,
+        "para": 2,
+        "note": "2.2 ¶2"
+      },
+      {
+        "step": null,
+        "label": "「试试反向」（非步骤控件）",
+        "section": 3,
+        "para": 1,
+        "note": "2.3 ¶1 从 1 试到 22 — 只是按钮，不在步骤轨上"
+      }
+    ],
+    "ch03": [
+      {
+        "step": 1,
+        "label": "公开参数 p、g",
+        "section": 2,
+        "para": 1,
+        "note": "3.2 ¶1"
+      },
+      {
+        "step": 2,
+        "label": "Alice 选私钥 a",
+        "section": 2,
+        "para": 1,
+        "note": "3.2 ¶1"
+      },
+      {
+        "step": 3,
+        "label": "A = g^a",
+        "section": 2,
+        "para": 1,
+        "note": "3.2 ¶1 算出 8"
+      },
+      {
+        "step": 4,
+        "label": "Bob 选私钥 b",
+        "section": 2,
+        "para": 2,
+        "note": "3.2 ¶2"
+      },
+      {
+        "step": 5,
+        "label": "B = g^b",
+        "section": 2,
+        "para": 2,
+        "note": "3.2 ¶2 算出 19"
+      },
+      {
+        "step": 6,
+        "label": "交换 A 与 B",
+        "section": 2,
+        "para": 2,
+        "note": "3.2 ¶2"
+      },
+      {
+        "step": 7,
+        "label": "s = B^a",
+        "section": 2,
+        "para": 2,
+        "note": "3.2 ¶2"
+      },
+      {
+        "step": 8,
+        "label": "s = A^b",
+        "section": 2,
+        "para": 2,
+        "note": "3.2 ¶2"
+      },
+      {
+        "step": 9,
+        "label": "两把 s 相同",
+        "section": 3,
+        "para": 1,
+        "note": "3.3 ¶1 Eve 只有四个数"
+      },
+      {
+        "step": null,
+        "label": "「中间人攻击」开关",
+        "section": 4,
+        "para": 1,
+        "note": "3.4 ¶1 — 开关不在步骤轨上"
+      }
+    ],
+    "ch04": [
+      {
+        "step": 1,
+        "label": "选两个素数",
+        "section": 3,
+        "para": 1,
+        "note": "4.3 ¶1 p=61 q=53"
+      },
+      {
+        "step": 2,
+        "label": "n = p·q",
+        "section": 3,
+        "para": 1,
+        "note": "4.3 ¶1 3233"
+      },
+      {
+        "step": 3,
+        "label": "φ = (p−1)(q−1)",
+        "section": 3,
+        "para": 1,
+        "note": "4.3 ¶1 3120"
+      },
+      {
+        "step": 4,
+        "label": "选公钥指数 e",
+        "section": 3,
+        "para": 1,
+        "note": "4.3 ¶1 e=17"
+      },
+      {
+        "step": 5,
+        "label": "求 d",
+        "section": 3,
+        "para": 1,
+        "note": "4.3 ¶1 d=2753"
+      },
+      {
+        "step": 6,
+        "label": "公开 (n, e)",
+        "section": 2,
+        "para": 1,
+        "note": "4.2 ¶1 公钥/私钥分工"
+      },
+      {
+        "step": 7,
+        "label": "加密 c = m^e",
+        "section": 3,
+        "para": 2,
+        "note": "4.3 ¶2 65 → 2790"
+      },
+      {
+        "step": 8,
+        "label": "保存 (n, d)",
+        "section": 2,
+        "para": 1,
+        "note": "4.2 ¶1"
+      },
+      {
+        "step": 9,
+        "label": "解密 m′ = c^d",
+        "section": 3,
+        "para": 2,
+        "note": "4.3 ¶2"
+      },
+      {
+        "step": 10,
+        "label": "验证 m′ = m",
+        "section": 3,
+        "para": 2,
+        "note": "4.3 ¶2"
+      },
+      {
+        "step": 11,
+        "label": "外人为什么做不到",
+        "section": 1,
+        "para": 2,
+        "note": "4.1 ¶2 分解成本"
+      },
+      {
+        "step": null,
+        "label": "签名模式 5 步",
+        "section": 4,
+        "para": 1,
+        "note": "4.4 ¶1-2 — 需切换 mode，默认不可见"
+      },
+      {
+        "step": null,
+        "label": "4.5 教科书 RSA",
+        "section": 5,
+        "para": 1,
+        "note": "4.5 两个毛病 — 演示里没有任何对应步骤"
+      }
+    ],
+    "ch05": [
+      {
+        "step": 1,
+        "label": "ClientHello + key_share",
+        "section": 3,
+        "para": 1,
+        "note": "5.3 ¶1 ECDHE"
+      },
+      {
+        "step": 2,
+        "label": "ServerHello + key_share",
+        "section": 3,
+        "para": 1,
+        "note": "5.3 ¶1"
+      },
+      {
+        "step": 3,
+        "label": "证书 + 签名",
+        "section": 2,
+        "para": 1,
+        "note": "5.2 ¶1 证书 / 5.3 ¶2 验证"
+      },
+      {
+        "step": 4,
+        "label": "Finished",
+        "section": 3,
+        "para": 2,
+        "note": "5.3 ¶2 握手结束"
+      },
+      {
+        "step": 5,
+        "label": "应用数据",
+        "section": 3,
+        "para": 2,
+        "note": "5.3 ¶2 换成对称加密"
+      },
+      {
+        "step": null,
+        "label": "前向保密",
+        "section": 4,
+        "para": 1,
+        "note": "5.4 ¶1 — 演示无对应步骤，只在「临时密钥」里隐含"
+      },
+      {
+        "step": null,
+        "label": "5.5 HTTPS 边界",
+        "section": 5,
+        "para": 1,
+        "note": "5.5 不保证网站善良 — 演示无对应"
+      }
+    ],
+    "ch06": [
+      {
+        "step": 1,
+        "label": "安全强度不是位数",
+        "section": 1,
+        "para": 1,
+        "note": "6.1 ¶1 112 / 128"
+      },
+      {
+        "step": 2,
+        "label": "RSA 位数与分解成本",
+        "section": 1,
+        "para": 2,
+        "note": "6.1 ¶2 位数只能同类比"
+      },
+      {
+        "step": 3,
+        "label": "Shor：三条路一起断",
+        "section": 2,
+        "para": 1,
+        "note": "6.2 ¶1"
+      },
+      {
+        "step": 4,
+        "label": "Grover：强度减半",
+        "section": 2,
+        "para": 2,
+        "note": "6.2 ¶2"
+      },
+      {
+        "step": 5,
+        "label": "2024-08 标准已定稿",
+        "section": 3,
+        "para": 1,
+        "note": "6.3 ¶1"
+      },
+      {
+        "step": 6,
+        "label": "现在能做的三件事",
+        "section": 4,
+        "para": 2,
+        "note": "6.4 ¶2 先存后解 / 6.5 迁移"
+      }
+    ]
+  },
+  "analysis": {
+    "ch00": {
+      "demoTopPx": 195,
+      "demoFromChapterTopScreens": 0.11,
+      "demoFromChapterTopScreensMobile": 0.6,
+      "steps": 5,
+      "mappedSteps": 0,
+      "stepsWithNoMatch": 0,
+      "medianGapScreens": null,
+      "maxGapScreens": null,
+      "worstOffender": null,
+      "prosePointersToDemo": 0,
+      "pointerDetail": [],
+      "rows": []
+    },
+    "ch01": {
+      "demoTopPx": 4422,
+      "demoFromChapterTopScreens": 3.96,
+      "demoFromChapterTopScreensMobile": 6.39,
+      "steps": 6,
+      "mappedSteps": 6,
+      "stepsWithNoMatch": 0,
+      "medianGapScreens": 2.38,
+      "maxGapScreens": 2.97,
+      "worstOffender": {
+        "step": 1,
+        "label": "明文",
+        "section": 2,
+        "screens": 2.97
+      },
+      "prosePointersToDemo": 0,
+      "pointerDetail": [],
+      "rows": [
+        {
+          "step": 1,
+          "label": "明文",
+          "section": 2,
+          "para": 1,
+          "note": "1.2 ¶1「加密是改写规则」— 明文/密文的概念对",
+          "paraTopPx": 1745,
+          "gapPx": 2677,
+          "gapScreens": 2.97,
+          "gapPxMobile": 4111,
+          "gapScreensMobile": 4.87
+        },
+        {
+          "step": 2,
+          "label": "共享密钥",
+          "section": 3,
+          "para": 2,
+          "note": "1.3 ¶2 钥匙空间 25 把",
+          "paraTopPx": 2282,
+          "gapPx": 2140,
+          "gapScreens": 2.38,
+          "gapPxMobile": 3260,
+          "gapScreensMobile": 3.86
+        },
+        {
+          "step": 3,
+          "label": "加密",
+          "section": 3,
+          "para": 1,
+          "note": "1.3 ¶1 凯撒位移规则",
+          "paraTopPx": 2153,
+          "gapPx": 2269,
+          "gapScreens": 2.52,
+          "gapPxMobile": 3413,
+          "gapScreensMobile": 4.04
+        },
+        {
+          "step": 4,
+          "label": "密文",
+          "section": 3,
+          "para": 2,
+          "note": "1.3 ¶2 穷举 25 次",
+          "paraTopPx": 2282,
+          "gapPx": 2140,
+          "gapScreens": 2.38,
+          "gapPxMobile": 3260,
+          "gapScreensMobile": 3.86
+        },
+        {
+          "step": 5,
+          "label": "信道",
+          "section": 6,
+          "para": 1,
+          "note": "1.6 ¶1 Eve 抄走密文",
+          "paraTopPx": 4122,
+          "gapPx": 300,
+          "gapScreens": 0.33,
+          "gapPxMobile": 589,
+          "gapScreensMobile": 0.7
+        },
+        {
+          "step": 6,
+          "label": "结论",
+          "section": 4,
+          "para": 1,
+          "note": "1.4 ¶1 循环依赖（小节顺序在 1.6 之前）",
+          "paraTopPx": 3381,
+          "gapPx": 1041,
+          "gapScreens": 1.16,
+          "gapPxMobile": 1519,
+          "gapScreensMobile": 1.8
+        }
+      ]
+    },
+    "ch02": {
+      "demoTopPx": 7523,
+      "demoFromChapterTopScreens": 2.33,
+      "demoFromChapterTopScreensMobile": 3.64,
+      "steps": 4,
+      "mappedSteps": 4,
+      "stepsWithNoMatch": 1,
+      "medianGapScreens": 1.11,
+      "maxGapScreens": 1.11,
+      "worstOffender": {
+        "step": 1,
+        "label": "第 1/3 位",
+        "section": 2,
+        "screens": 1.11
+      },
+      "prosePointersToDemo": 1,
+      "pointerDetail": [
+        {
+          "section": "2.4",
+          "para": 1,
+          "top": 7294,
+          "text": "本站演示里的 23、61、53，都是教学用的小数字，一台笔记本瞬间就能算穿。它们的价值在于让你看清结构，而不在于让你相信强度。"
+        }
+      ],
+      "rows": [
+        {
+          "step": 1,
+          "label": "第 1/3 位",
+          "section": 2,
+          "para": 2,
+          "note": "2.2 ¶2 平方-乘逐位",
+          "paraTopPx": 6528,
+          "gapPx": 995,
+          "gapScreens": 1.11,
+          "gapPxMobile": 1604,
+          "gapScreensMobile": 1.9
+        },
+        {
+          "step": 2,
+          "label": "第 2/3 位",
+          "section": 2,
+          "para": 2,
+          "note": "2.2 ¶2",
+          "paraTopPx": 6528,
+          "gapPx": 995,
+          "gapScreens": 1.11,
+          "gapPxMobile": 1604,
+          "gapScreensMobile": 1.9
+        },
+        {
+          "step": 3,
+          "label": "第 3/3 位",
+          "section": 2,
+          "para": 2,
+          "note": "2.2 ¶2",
+          "paraTopPx": 6528,
+          "gapPx": 995,
+          "gapScreens": 1.11,
+          "gapPxMobile": 1604,
+          "gapScreensMobile": 1.9
+        },
+        {
+          "step": 4,
+          "label": "结果",
+          "section": 2,
+          "para": 2,
+          "note": "2.2 ¶2",
+          "paraTopPx": 6528,
+          "gapPx": 995,
+          "gapScreens": 1.11,
+          "gapPxMobile": 1604,
+          "gapScreensMobile": 1.9
+        },
+        {
+          "step": null,
+          "label": "「试试反向」（非步骤控件）",
+          "section": 3,
+          "para": 1,
+          "note": "2.3 ¶1 从 1 试到 22 — 只是按钮，不在步骤轨上",
+          "paraTopPx": 6906,
+          "gapPx": 617,
+          "gapScreens": 0.69,
+          "gapPxMobile": 1027,
+          "gapScreensMobile": 1.22
+        }
+      ]
+    },
+    "ch03": {
+      "demoTopPx": 10949,
+      "demoFromChapterTopScreens": 2.5,
+      "demoFromChapterTopScreensMobile": 3.86,
+      "steps": 9,
+      "mappedSteps": 9,
+      "stepsWithNoMatch": 1,
+      "medianGapScreens": 1.37,
+      "maxGapScreens": 1.51,
+      "worstOffender": {
+        "step": 1,
+        "label": "公开参数 p、g",
+        "section": 2,
+        "screens": 1.51
+      },
+      "prosePointersToDemo": 0,
+      "pointerDetail": [],
+      "rows": [
+        {
+          "step": 1,
+          "label": "公开参数 p、g",
+          "section": 2,
+          "para": 1,
+          "note": "3.2 ¶1",
+          "paraTopPx": 9592,
+          "gapPx": 1357,
+          "gapScreens": 1.51,
+          "gapPxMobile": 1990,
+          "gapScreensMobile": 2.36
+        },
+        {
+          "step": 2,
+          "label": "Alice 选私钥 a",
+          "section": 2,
+          "para": 1,
+          "note": "3.2 ¶1",
+          "paraTopPx": 9592,
+          "gapPx": 1357,
+          "gapScreens": 1.51,
+          "gapPxMobile": 1990,
+          "gapScreensMobile": 2.36
+        },
+        {
+          "step": 3,
+          "label": "A = g^a",
+          "section": 2,
+          "para": 1,
+          "note": "3.2 ¶1 算出 8",
+          "paraTopPx": 9592,
+          "gapPx": 1357,
+          "gapScreens": 1.51,
+          "gapPxMobile": 1990,
+          "gapScreensMobile": 2.36
+        },
+        {
+          "step": 4,
+          "label": "Bob 选私钥 b",
+          "section": 2,
+          "para": 2,
+          "note": "3.2 ¶2",
+          "paraTopPx": 9720,
+          "gapPx": 1229,
+          "gapScreens": 1.37,
+          "gapPxMobile": 1837,
+          "gapScreensMobile": 2.18
+        },
+        {
+          "step": 5,
+          "label": "B = g^b",
+          "section": 2,
+          "para": 2,
+          "note": "3.2 ¶2 算出 19",
+          "paraTopPx": 9720,
+          "gapPx": 1229,
+          "gapScreens": 1.37,
+          "gapPxMobile": 1837,
+          "gapScreensMobile": 2.18
+        },
+        {
+          "step": 6,
+          "label": "交换 A 与 B",
+          "section": 2,
+          "para": 2,
+          "note": "3.2 ¶2",
+          "paraTopPx": 9720,
+          "gapPx": 1229,
+          "gapScreens": 1.37,
+          "gapPxMobile": 1837,
+          "gapScreensMobile": 2.18
+        },
+        {
+          "step": 7,
+          "label": "s = B^a",
+          "section": 2,
+          "para": 2,
+          "note": "3.2 ¶2",
+          "paraTopPx": 9720,
+          "gapPx": 1229,
+          "gapScreens": 1.37,
+          "gapPxMobile": 1837,
+          "gapScreensMobile": 2.18
+        },
+        {
+          "step": 8,
+          "label": "s = A^b",
+          "section": 2,
+          "para": 2,
+          "note": "3.2 ¶2",
+          "paraTopPx": 9720,
+          "gapPx": 1229,
+          "gapScreens": 1.37,
+          "gapPxMobile": 1837,
+          "gapScreensMobile": 2.18
+        },
+        {
+          "step": 9,
+          "label": "两把 s 相同",
+          "section": 3,
+          "para": 1,
+          "note": "3.3 ¶1 Eve 只有四个数",
+          "paraTopPx": 9980,
+          "gapPx": 969,
+          "gapScreens": 1.08,
+          "gapPxMobile": 1525,
+          "gapScreensMobile": 1.81
+        },
+        {
+          "step": null,
+          "label": "「中间人攻击」开关",
+          "section": 4,
+          "para": 1,
+          "note": "3.4 ¶1 — 开关不在步骤轨上",
+          "paraTopPx": 10332,
+          "gapPx": 617,
+          "gapScreens": 0.69,
+          "gapPxMobile": 880,
+          "gapScreensMobile": 1.04
+        }
+      ]
+    },
+    "ch04": {
+      "demoTopPx": 14470,
+      "demoFromChapterTopScreens": 2.68,
+      "demoFromChapterTopScreensMobile": 4.06,
+      "steps": 11,
+      "mappedSteps": 11,
+      "stepsWithNoMatch": 2,
+      "medianGapScreens": 1.13,
+      "maxGapScreens": 1.98,
+      "worstOffender": {
+        "step": 11,
+        "label": "外人为什么做不到",
+        "section": 1,
+        "screens": 1.98
+      },
+      "prosePointersToDemo": 0,
+      "pointerDetail": [],
+      "rows": [
+        {
+          "step": 1,
+          "label": "选两个素数",
+          "section": 3,
+          "para": 1,
+          "note": "4.3 ¶1 p=61 q=53",
+          "paraTopPx": 13455,
+          "gapPx": 1015,
+          "gapScreens": 1.13,
+          "gapPxMobile": 1723,
+          "gapScreensMobile": 2.04
+        },
+        {
+          "step": 2,
+          "label": "n = p·q",
+          "section": 3,
+          "para": 1,
+          "note": "4.3 ¶1 3233",
+          "paraTopPx": 13455,
+          "gapPx": 1015,
+          "gapScreens": 1.13,
+          "gapPxMobile": 1723,
+          "gapScreensMobile": 2.04
+        },
+        {
+          "step": 3,
+          "label": "φ = (p−1)(q−1)",
+          "section": 3,
+          "para": 1,
+          "note": "4.3 ¶1 3120",
+          "paraTopPx": 13455,
+          "gapPx": 1015,
+          "gapScreens": 1.13,
+          "gapPxMobile": 1723,
+          "gapScreensMobile": 2.04
+        },
+        {
+          "step": 4,
+          "label": "选公钥指数 e",
+          "section": 3,
+          "para": 1,
+          "note": "4.3 ¶1 e=17",
+          "paraTopPx": 13455,
+          "gapPx": 1015,
+          "gapScreens": 1.13,
+          "gapPxMobile": 1723,
+          "gapScreensMobile": 2.04
+        },
+        {
+          "step": 5,
+          "label": "求 d",
+          "section": 3,
+          "para": 1,
+          "note": "4.3 ¶1 d=2753",
+          "paraTopPx": 13455,
+          "gapPx": 1015,
+          "gapScreens": 1.13,
+          "gapPxMobile": 1723,
+          "gapScreensMobile": 2.04
+        },
+        {
+          "step": 6,
+          "label": "公开 (n, e)",
+          "section": 2,
+          "para": 1,
+          "note": "4.2 ¶1 公钥/私钥分工",
+          "paraTopPx": 12948,
+          "gapPx": 1522,
+          "gapScreens": 1.69,
+          "gapPxMobile": 2307,
+          "gapScreensMobile": 2.73
+        },
+        {
+          "step": 7,
+          "label": "加密 c = m^e",
+          "section": 3,
+          "para": 2,
+          "note": "4.3 ¶2 65 → 2790",
+          "paraTopPx": 13547,
+          "gapPx": 923,
+          "gapScreens": 1.03,
+          "gapPxMobile": 1570,
+          "gapScreensMobile": 1.86
+        },
+        {
+          "step": 8,
+          "label": "保存 (n, d)",
+          "section": 2,
+          "para": 1,
+          "note": "4.2 ¶1",
+          "paraTopPx": 12948,
+          "gapPx": 1522,
+          "gapScreens": 1.69,
+          "gapPxMobile": 2307,
+          "gapScreensMobile": 2.73
+        },
+        {
+          "step": 9,
+          "label": "解密 m′ = c^d",
+          "section": 3,
+          "para": 2,
+          "note": "4.3 ¶2",
+          "paraTopPx": 13547,
+          "gapPx": 923,
+          "gapScreens": 1.03,
+          "gapPxMobile": 1570,
+          "gapScreensMobile": 1.86
+        },
+        {
+          "step": 10,
+          "label": "验证 m′ = m",
+          "section": 3,
+          "para": 2,
+          "note": "4.3 ¶2",
+          "paraTopPx": 13547,
+          "gapPx": 923,
+          "gapScreens": 1.03,
+          "gapPxMobile": 1570,
+          "gapScreensMobile": 1.86
+        },
+        {
+          "step": 11,
+          "label": "外人为什么做不到",
+          "section": 1,
+          "para": 2,
+          "note": "4.1 ¶2 分解成本",
+          "paraTopPx": 12688,
+          "gapPx": 1782,
+          "gapScreens": 1.98,
+          "gapPxMobile": 2765,
+          "gapScreensMobile": 3.28
+        },
+        {
+          "step": null,
+          "label": "签名模式 5 步",
+          "section": 4,
+          "para": 1,
+          "note": "4.4 ¶1-2 — 需切换 mode，默认不可见",
+          "paraTopPx": 13889,
+          "gapPx": 581,
+          "gapScreens": 0.65,
+          "gapPxMobile": 993,
+          "gapScreensMobile": 1.18
+        },
+        {
+          "step": null,
+          "label": "4.5 教科书 RSA",
+          "section": 5,
+          "para": 1,
+          "note": "4.5 两个毛病 — 演示里没有任何对应步骤",
+          "paraTopPx": 14205,
+          "gapPx": 265,
+          "gapScreens": 0.29,
+          "gapPxMobile": 529,
+          "gapScreensMobile": 0.63
+        }
+      ]
+    },
+    "ch05": {
+      "demoTopPx": 17882,
+      "demoFromChapterTopScreens": 2.54,
+      "demoFromChapterTopScreensMobile": 3.75,
+      "steps": 5,
+      "mappedSteps": 5,
+      "stepsWithNoMatch": 2,
+      "medianGapScreens": 1.16,
+      "maxGapScreens": 1.55,
+      "worstOffender": {
+        "step": 3,
+        "label": "证书 + 签名",
+        "section": 2,
+        "screens": 1.55
+      },
+      "prosePointersToDemo": 0,
+      "pointerDetail": [],
+      "rows": [
+        {
+          "step": 1,
+          "label": "ClientHello + key_share",
+          "section": 3,
+          "para": 1,
+          "note": "5.3 ¶1 ECDHE",
+          "paraTopPx": 16841,
+          "gapPx": 1041,
+          "gapScreens": 1.16,
+          "gapPxMobile": 1613,
+          "gapScreensMobile": 1.91
+        },
+        {
+          "step": 2,
+          "label": "ServerHello + key_share",
+          "section": 3,
+          "para": 1,
+          "note": "5.3 ¶1",
+          "paraTopPx": 16841,
+          "gapPx": 1041,
+          "gapScreens": 1.16,
+          "gapPxMobile": 1613,
+          "gapScreensMobile": 1.91
+        },
+        {
+          "step": 3,
+          "label": "证书 + 签名",
+          "section": 2,
+          "para": 1,
+          "note": "5.2 ¶1 证书 / 5.3 ¶2 验证",
+          "paraTopPx": 16488,
+          "gapPx": 1394,
+          "gapScreens": 1.55,
+          "gapPxMobile": 2111,
+          "gapScreensMobile": 2.5
+        },
+        {
+          "step": 4,
+          "label": "Finished",
+          "section": 3,
+          "para": 2,
+          "note": "5.3 ¶2 握手结束",
+          "paraTopPx": 16969,
+          "gapPx": 913,
+          "gapScreens": 1.01,
+          "gapPxMobile": 1427,
+          "gapScreensMobile": 1.69
+        },
+        {
+          "step": 5,
+          "label": "应用数据",
+          "section": 3,
+          "para": 2,
+          "note": "5.3 ¶2 换成对称加密",
+          "paraTopPx": 16969,
+          "gapPx": 913,
+          "gapScreens": 1.01,
+          "gapPxMobile": 1427,
+          "gapScreensMobile": 1.69
+        },
+        {
+          "step": null,
+          "label": "前向保密",
+          "section": 4,
+          "para": 1,
+          "note": "5.4 ¶1 — 演示无对应步骤，只在「临时密钥」里隐含",
+          "paraTopPx": 17229,
+          "gapPx": 653,
+          "gapScreens": 0.73,
+          "gapPxMobile": 881,
+          "gapScreensMobile": 1.04
+        },
+        {
+          "step": null,
+          "label": "5.5 HTTPS 边界",
+          "section": 5,
+          "para": 1,
+          "note": "5.5 不保证网站善良 — 演示无对应",
+          "paraTopPx": 17617,
+          "gapPx": 265,
+          "gapScreens": 0.29,
+          "gapPxMobile": 383,
+          "gapScreensMobile": 0.45
+        }
+      ]
+    },
+    "ch06": {
+      "demoTopPx": 21136,
+      "demoFromChapterTopScreens": 2.46,
+      "demoFromChapterTopScreensMobile": 3.59,
+      "steps": 6,
+      "mappedSteps": 6,
+      "stepsWithNoMatch": 0,
+      "medianGapScreens": 1.55,
+      "maxGapScreens": 1.9,
+      "worstOffender": {
+        "step": 1,
+        "label": "安全强度不是位数",
+        "section": 1,
+        "screens": 1.9
+      },
+      "prosePointersToDemo": 1,
+      "pointerDetail": [
+        {
+          "section": "6.5",
+          "para": 2,
+          "top": 21000,
+          "text": "本站的所有数字都是教具。我们演示的是原理，不是可以拿去保护真实数据的实现。真正的系统里，一个错误的随机数就能让上面所有数学白费。"
+        }
+      ],
+      "rows": [
+        {
+          "step": 1,
+          "label": "安全强度不是位数",
+          "section": 1,
+          "para": 1,
+          "note": "6.1 ¶1 112 / 128",
+          "paraTopPx": 19427,
+          "gapPx": 1709,
+          "gapScreens": 1.9,
+          "gapPxMobile": 2489,
+          "gapScreensMobile": 2.95
+        },
+        {
+          "step": 2,
+          "label": "RSA 位数与分解成本",
+          "section": 1,
+          "para": 2,
+          "note": "6.1 ¶2 位数只能同类比",
+          "paraTopPx": 19519,
+          "gapPx": 1617,
+          "gapScreens": 1.8,
+          "gapPxMobile": 2336,
+          "gapScreensMobile": 2.77
+        },
+        {
+          "step": 3,
+          "label": "Shor：三条路一起断",
+          "section": 2,
+          "para": 1,
+          "note": "6.2 ¶1",
+          "paraTopPx": 19743,
+          "gapPx": 1393,
+          "gapScreens": 1.55,
+          "gapPxMobile": 1877,
+          "gapScreensMobile": 2.22
+        },
+        {
+          "step": 4,
+          "label": "Grover：强度减半",
+          "section": 2,
+          "para": 2,
+          "note": "6.2 ¶2",
+          "paraTopPx": 19871,
+          "gapPx": 1265,
+          "gapScreens": 1.41,
+          "gapPxMobile": 1724,
+          "gapScreensMobile": 2.04
+        },
+        {
+          "step": 5,
+          "label": "2024-08 标准已定稿",
+          "section": 3,
+          "para": 1,
+          "note": "6.3 ¶1",
+          "paraTopPx": 20095,
+          "gapPx": 1041,
+          "gapScreens": 1.16,
+          "gapPxMobile": 1412,
+          "gapScreensMobile": 1.67
+        },
+        {
+          "step": 6,
+          "label": "现在能做的三件事",
+          "section": 4,
+          "para": 2,
+          "note": "6.4 ¶2 先存后解 / 6.5 迁移",
+          "paraTopPx": 20611,
+          "gapPx": 525,
+          "gapScreens": 0.58,
+          "gapPxMobile": 761,
+          "gapScreensMobile": 0.9
+        }
+      ]
+    }
+  },
+  "deepLinkCheck": {
+    "note": "Hash step index is 0-based; App.tsx scrolls to the chapter section, not the demo band.",
+    "results": [
+      {
+        "hash": "#/ch01/4",
+        "scrollY": 758,
+        "chapterTop": 854,
+        "demoTop": 4422,
+        "demoVisible": false,
+        "visibleStep": "第 5 / 6 步 · 信道"
+      },
+      {
+        "hash": "#/ch04/7",
+        "scrollY": 12166,
+        "chapterTop": 12057,
+        "demoTop": 14470,
+        "demoVisible": false,
+        "visibleStep": "第 8 / 11 步 · ⑧ 保存私钥 (n, d)"
+      },
+      {
+        "hash": "#/ch05/2",
+        "scrollY": 15501,
+        "chapterTop": 15597,
+        "demoTop": 17882,
+        "demoVisible": false,
+        "visibleStep": "第 3 / 5 步 · 证书 + 签名"
+      }
+    ]
+  }
+}
